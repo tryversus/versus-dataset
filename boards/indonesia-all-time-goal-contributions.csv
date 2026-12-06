@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Indonesia all-time goal contributions (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/indonesia-all-time-goal-contributions/
+# Source: files/board-indonesia-all-time-goal-contributions.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,goals,goals_variant,assists,assists_sourcing,goal_contributions,sourcing_state,note
+confirmed,1,Bambang Pamungkas,86,69,38,29,1,single_source_labelled,30,confirmed,games: both figures carried (86 / 69) goals: both figures carried (38 / 29)
+confirmed,2,Boaz Solossa,,,,,7,single_source_labelled,20,confirmed,games: . 49 apps from S3 only; no second games print. goals: . 13 goals from S3 only; no second goals print.
+confirmed,3,Witan,,,,,8,single_source_labelled,17,confirmed,games: . 47 apps from S3 only. goals: . 9 goals from S3 only.
+confirmed,4,Budi Sudarsono,49,37,15,,0,single_source_labelled,15,confirmed,games: both figures carried (49 / 37)
+confirmed,5,Kurniawan Dwi Yulianto,59,28,33,15,0,single_source_labelled,15,confirmed,games: both figures carried (59 / 28) goals: both figures carried (33 / 15)
+confirmed,6,Irfan Bachdim,,,,,1,single_source_labelled,13,confirmed,games: . 37 apps from S3 only; S1 caps open (UNRESOLVED). goals: . 12 goals from S3 only.
+confirmed,7,Ilham Jaya Kesuma,,,,,0,single_source_labelled,13,confirmed,games: . 17 apps from S3 only. goals: . 13 goals from S3 only.
+confirmed,8,Cristian Gonzáles,,,,,1,single_source_labelled,13,confirmed,games: . 28 apps from S3 only. goals: . 12 goals from S3 only; S1 goals UNRESOLVED.
+confirmed,9,Ole Romeny,,,,,6,single_source_labelled,13,confirmed,games: . 14 apps from S3 only. goals: . 7 goals from S3 only.
+confirmed,10,Pratama Arhan,,,,,9,single_source_labelled,12,confirmed,games: . 50 apps from S3 only. goals: . 3 goals from S3 only.
+confirmed,11,Ricky Kambuaya,,,5,,7,single_source_labelled,12,confirmed,games: CANNOT VERIFY
+confirmed,12,Evan Dimas,42,,9,,3,single_source_labelled,12,confirmed,

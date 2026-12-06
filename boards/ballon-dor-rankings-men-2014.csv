@@ -1,0 +1,27 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2014 final standings (men) | As of: 2014 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2014
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2014.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Cristiano Ronaldo,Portugal,Real Madrid,37.66%,confirmed,
+2,Lionel Messi,Argentina,Barcelona,15.76%,confirmed,
+3,Manuel Neuer,Germany,Bayern Munich,15.72%,confirmed,
+4,Arjen Robben,Netherlands,Bayern Munich,7.17%,confirmed,
+5,Thomas Müller,Germany,Bayern Munich,5.42%,confirmed,
+6,Philipp Lahm,Germany,Bayern Munich,2.90%,confirmed,
+7,Neymar,Brazil,Barcelona,2.21%,confirmed,
+8,James Rodríguez,Colombia,Monaco / Real Madrid,1.47%,confirmed,
+9,Toni Kroos,Germany,Bayern Munich / Real Madrid,1.43%,confirmed,
+10,Ángel Di María,Argentina,Real Madrid / Manchester United,1.29%,confirmed,
+11,Diego Costa,Spain,Atlético Madrid / Chelsea,1.02%,confirmed,
+12,Gareth Bale,Wales,Real Madrid,1.00%,confirmed,
+13,Zlatan Ibrahimović,Sweden,Paris Saint-Germain,1.00%,confirmed,
+14,Yaya Touré,Ivory Coast,Manchester City,0.86%,confirmed,
+15,Mario Götze,Germany,Bayern Munich,0.84%,confirmed,
+16,Karim Benzema,France,Real Madrid,0.75%,confirmed,
+17,Andrés Iniesta,Spain,Barcelona,0.67%,confirmed,
+18,Bastian Schweinsteiger,Germany,Bayern Munich,0.57%,confirmed,
+19,Javier Mascherano,Argentina,Barcelona,0.55%,confirmed,
+20,Thibaut Courtois,Belgium,Atlético Madrid / Chelsea,0.51%,confirmed,
+21,Eden Hazard,Belgium,Chelsea,0.47%,confirmed,
+22,Paul Pogba,France,Juventus,0.40%,confirmed,
+23,Sergio Ramos,Spain,Real Madrid,0.33%,confirmed,

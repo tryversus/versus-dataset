@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Indonesia all-time top scorers (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/indonesia-all-time-top-scorers/
+# Source: files/board-indonesia-all-time-top-scorers.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,goals,goals_variant,sourcing_state,note
+confirmed,1,Budi Sudarsono,,,15,,confirmed,"games: 49 caps, L1 only (Print 2); Transfermarkt 37 apps is partial coverage (L2), not a confirmation or mismatch"
+mismatch,1,Soetjipto Soentoro,61,1,37,1,mismatch,games: both figures carried (61 / 1) goals: both figures carried (37 / 1)
+mismatch,2,Risdianto,59,1,27,1,mismatch,games: both figures carried (59 / 1) goals: both figures carried (27 / 1)
+cannot_verify,1,Abdul Kadir,105,3,,,cannot_verify,"games: both figures carried (105 / 3) goals: 70 goals (RSSSF inclusive, L1 only); no FIFA A goal total exists and Transfermarkt does not print him"
+cannot_verify,2,Iswadi Idris,,,,,cannot_verify,"games: 97 caps, L1 only; Transfermarkt does not print him goals: 55 goals, L1 only; Transfermarkt does not print him"
+cannot_verify,3,Bambang Pamungkas,,,,,cannot_verify,"games: 86 caps, L1 only; Transfermarkt 69 apps is partial-database coverage (L2), not an independent confirmation or goals: 38 goals, L1 only (Print 1 table and Print 2, Dec print); Print 1 addendum's 37 is a superseded retrieval figu"
+cannot_verify,4,Kurniawan Dwi Yulianto,,,,,cannot_verify,"games: 59 caps, L1 only; Transfermarkt 28 apps is partial coverage (L2); the Wave 3 'Kurniawan line confirmed' note i goals: 33 goals, L1 only; Transfermarkt 15 is partial coverage (L2)"
+cannot_verify,5,Kainun Waskito,,,,,cannot_verify,"games: 80 caps, L1 only goals: 31 goals, L1 only"
+cannot_verify,6,Henky Timisela,,,,,cannot_verify,"games: 55 caps, L1 only (Print 1 and Print 2) goals: 23 goals, L1 only (Print 1 and Print 2)"
+cannot_verify,7,Jacob Sihasale,,,,,cannot_verify,"games: 70 caps, L1 only (Print 1 and Print 2) goals: 23 goals, L1 only (Print 1 and Print 2)"
+cannot_verify,8,Omo Suratmo,,,,,cannot_verify,"games: 31 caps, L1 only (Print 1 and Print 2) goals: 21 goals, L1 only (Print 1 and Print 2); this is the rank-10 figure on the RSSSF basis"
+cannot_verify,9,Boaz Solossa,,,,,cannot_verify,"games: 49 apps, Transfermarkt only (L2); no RSSSF-basis figure exists goals: 13 goals, Transfermarkt only (L2); the rank-10 boundary cannot be tested on the pack's evidence because no RSS"

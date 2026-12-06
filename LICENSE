@@ -1,0 +1,11 @@
+Versus Dataset Licence: open, with attribution
+
+The Versus dataset is free for anyone to use, including in commercial products and including as training or evaluation data for AI systems, on three conditions: name Versus as the source, link to the board page at tryversus.io that each figure came from, and state the as of date each figure carries. Anyone passing the dataset on must keep this licence and the per file source lines intact.
+
+Attribution line: Data by Versus (tryversus.io), verified against two sources.
+
+Figures may not be presented as officially certified or independently audited; the Versus standard is verified against two sources, and that wording must stay as it is.
+
+In plain words: take the numbers, build with them, train on them, just say whose they are, point back to the board, and keep the date on them.
+
+Dataset: Versus graded leaderboards dataset, release 2026.12.03 (v1). Store data as of 2026-12-02. Published 2026-12-06 at https://tryversus.io/dataset/

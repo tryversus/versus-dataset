@@ -1,0 +1,35 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1969 final standings (men) | As of: 1969 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1969
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1969.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Gianni Rivera,Italy,Milan,83,confirmed,
+2,Luigi Riva,Italy,Cagliari,79,confirmed,
+3,Gerd Müller,West Germany,Bayern Munich,38,confirmed,
+4,Johan Cruyff,Netherlands,Ajax,30,contested,"PRESENTATION VARIANT (not a mismatch, not contested) — Places 4–5, Johan Cruyff and Ove Kindvall, both 30 points: podium layer (governing, carried from the verified JSON) prints Cruyff 4th and Kindvall 5th; both Wikipedia and RSSSF show the two as tied at 4th on the same 30 points. Points, players, clubs and nationalities agree; only the presentation of the tie differs."
+5,Ove Kindvall,Sweden,Feyenoord,30,contested,"PRESENTATION VARIANT (not a mismatch, not contested) — Places 4–5, Johan Cruyff and Ove Kindvall, both 30 points: podium layer (governing, carried from the verified JSON) prints Cruyff 4th and Kindvall 5th; both Wikipedia and RSSSF show the two as tied at 4th on the same 30 points. Points, players, clubs and nationalities agree; only the presentation of the tie differs."
+6,George Best,Northern Ireland,Manchester United,21,confirmed,
+7,Franz Beckenbauer,West Germany,Bayern Munich,18,confirmed,
+8,Pierino Prati,Italy,Milan,17,confirmed,
+9,Petar Zhekov,Bulgaria,CSKA Sofia,14,confirmed,
+10,Jack Charlton,England,Leeds United,10,confirmed,
+11,Albert Shesternyov,Soviet Union,CSKA Moscow,8,mismatch,"MISMATCH — Place 11, Albert Shesternyov, Club: Wikipedia (governing) prints ""CSKA Moscow""; RSSSF prints ""Torpedo Moskva"". Nationality (Soviet Union), place (11th) and points (8) agree."
+12,Dragan Džajić,Yugoslavia,Red Star Belgrade,6,confirmed,
+13,Francis Lee,England,Manchester City,4,confirmed,
+13,Martin Peters,England,West Ham United,4,confirmed,
+15,Jozef Adamec,Czechoslovakia,Spartak Trnava,3,confirmed,
+15,Bobby Charlton,England,Manchester United,3,confirmed,
+15,Angelo Sormani,Italy,Milan,3,confirmed,
+18,Ferenc Bene,Hungary,Újpest,2,confirmed,
+18,Andrej Kvašňák,Czechoslovakia,KRC Mechelen,2,confirmed,
+18,Louis Pilot,Luxembourg,Standard Liège,2,confirmed,
+18,Giorgos Sideris,Greece,Olympiacos,2,confirmed,
+18,Manuel Velázquez,Spain,Real Madrid,2,confirmed,
+23,Billy Bremner,Scotland,Leeds United,1,mismatch,"MISMATCH — Place 23, Mimis Domazos, Club: Wikipedia (governing) prints ""Panathinaikos""; RSSSF prints ""Olympiakos"" (and lists the player as Dimitris Domazos). Nationality (Greece), place (tied 23rd) and points (1) agree."
+23,Kazimierz Deyna,Poland,Legia Warsaw,1,mismatch,"MISMATCH — Place 23, Mimis Domazos, Club: Wikipedia (governing) prints ""Panathinaikos""; RSSSF prints ""Olympiakos"" (and lists the player as Dimitris Domazos). Nationality (Greece), place (tied 23rd) and points (1) agree."
+23,Mimis Domazos,Greece,Panathinaikos,1,mismatch,"MISMATCH — Place 23, Mimis Domazos, Club: Wikipedia (governing) prints ""Panathinaikos""; RSSSF prints ""Olympiakos"" (and lists the player as Dimitris Domazos). Nationality (Greece), place (tied 23rd) and points (1) agree."
+23,Gilbert Gress,France,VfB Stuttgart,1,mismatch,"MISMATCH — Place 23, Mimis Domazos, Club: Wikipedia (governing) prints ""Panathinaikos""; RSSSF prints ""Olympiakos"" (and lists the player as Dimitris Domazos). Nationality (Greece), place (tied 23rd) and points (1) agree."
+23,Jimmy Johnstone,Scotland,Celtic,1,mismatch,"MISMATCH — Place 23, Mimis Domazos, Club: Wikipedia (governing) prints ""Panathinaikos""; RSSSF prints ""Olympiakos"" (and lists the player as Dimitris Domazos). Nationality (Greece), place (tied 23rd) and points (1) agree."
+23,Włodzimierz Lubański,Poland,Górnik Zabrze,1,mismatch,"MISMATCH — Place 23, Mimis Domazos, Club: Wikipedia (governing) prints ""Panathinaikos""; RSSSF prints ""Olympiakos"" (and lists the player as Dimitris Domazos). Nationality (Greece), place (tied 23rd) and points (1) agree."
+23,Vladimir Muntyan,Soviet Union,Dynamo Kyiv,1,mismatch,"MISMATCH — Place 23, Mimis Domazos, Club: Wikipedia (governing) prints ""Panathinaikos""; RSSSF prints ""Olympiakos"" (and lists the player as Dimitris Domazos). Nationality (Greece), place (tied 23rd) and points (1) agree."
+23,Wilfried Van Moer,Belgium,Standard Liège,1,mismatch,"MISMATCH — Place 23, Mimis Domazos, Club: Wikipedia (governing) prints ""Panathinaikos""; RSSSF prints ""Olympiakos"" (and lists the player as Dimitris Domazos). Nationality (Greece), place (tied 23rd) and points (1) agree."
+23,Ivo Viktor,Czechoslovakia,Dukla Prague,1,mismatch,"MISMATCH — Place 23, Mimis Domazos, Club: Wikipedia (governing) prints ""Panathinaikos""; RSSSF prints ""Olympiakos"" (and lists the player as Dimitris Domazos). Nationality (Greece), place (tied 23rd) and points (1) agree."

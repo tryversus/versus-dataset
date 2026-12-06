@@ -1,0 +1,14 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most goals in calendar year 2018 (men) | As of: 2018-12-31 | Board page: https://tryversus.io/leaderboards/calendar-year/goals/2018
+# Source: files/board-calendar-goals-2018.md | Data by Versus (tryversus.io), verified against two sources.
+rank,player,nation_club,goals,games,sourcing_state,variant_note
+1,Baghdad Bounedjah,Algeria / Al Sadd,58,40,mismatch,"Bounedjah 58 — MISMATCH (adopted 58; the other lineage reads 59). IFFHS #1 at 58; Soccer365 58 (52 club + 6 country, 40 games); BabaGol's component breakdown also sums to 58 (Qatar Stars League 39 + AFC Champions League 13 + Algeria 6 + 0 in two Crown Prince Cup games — the AFC's own records confirm him as the 2018 AFC Champions League top scorer). Against that, a Chinese year-end report (Laitimes) prints 59 in 40 games, and the Algeria by-year table credits him with 7 international goals in 9 games in 2018 against the 6 both 58-chains carry — the one-goal Algeria component is exactly the gap between 58 and 59. The board adopts 58 (three chains, including the official IFFHS ranking) and carries 59 here. Games also disagree: 40 (Soccer365, adopted) vs 42 (BabaGol; its own components sum to 41 appearances). Goals are boarded; the games figure is the Soccer365 figure with this note attached."
+2,Lionel Messi,Argentina / Barcelona,51,54,confirmed,
+3,Cristiano Ronaldo,Portugal / Real Madrid & Juventus,49,53,confirmed,
+4,Robert Lewandowski,Poland / Bayern Munich,46,56,confirmed,
+5,Mohamed Salah,Egypt / Liverpool,44,55,confirmed,
+=6,Emanuel Herrera,Argentina / Sporting Cristal,43,44,confirmed,
+=6,Diogo,Brazil / Buriram United,43,51,mismatch,"Diogo 43 — MISMATCH (adopted 43; the other lineage reads 37). Goal's top-20 (43 in 51, published 16 Nov — and final for Diogo, because Buriram's Thai season ended in October and their AFC Champions League run ended in September, so no December increment exists) + MLS Soccer's global chart (43 in 51, club-only — Diogo was uncapped by Brazil, so club = combined). Against that, Soccer365 prints 37 in 28 games; its games figure alone shows it misses Buriram's Thai cup competitions (Diogo scored 34 in Thai League 1 alone, per the league's own season record). The board adopts 43 in 51 (two lineages, identical) and carries Soccer365's 37 here."
+8,Harry Kane,England / Tottenham Hotspur,42,63,confirmed,
+=9,David Turpel,Luxembourg / F91 Dudelange,40,49,confirmed,
+=9,Antoine Griezmann,France / Atlético Madrid,40,71,confirmed,

@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Japan all-time top assisters (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/japan-all-time-top-assisters/
+# Source: files/board-japan-all-time-top-assisters.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,assists,sourcing_state,note
+confirmed,1,Junya Ito,,,,confirmed,"games: , 79 is printed only in Print 3 (Transfermarkt); no second-lineage print. assists: (SINGLE-SOURCE LABELLED, Transfermarkt basis only), 29"
+confirmed,2,Yasuhito Endo,,,,confirmed,"games: , 152 assists: (SINGLE-SOURCE LABELLED, Transfermarkt basis only), 28"
+confirmed,3,Yuto Nagatomo,142,146,,confirmed,"games: both figures carried (142 / 146) assists: (SINGLE-SOURCE LABELLED, Transfermarkt basis only), 28"
+confirmed,4,Shunsuke Nakamura,,,,confirmed,"games: , 98 assists: (SINGLE-SOURCE LABELLED, Transfermarkt basis only), 25"
+confirmed,5,Keisuke Honda,,,,confirmed,"games: , 98 assists: (SINGLE-SOURCE LABELLED, Transfermarkt basis only), 23"
+confirmed,6,Alex,,,,confirmed,"games: , 82 is printed only in Print 3 (Transfermarkt); no second-lineage print. assists: (SINGLE-SOURCE LABELLED, Transfermarkt basis only), 21"
+confirmed,7,Shinji Kagawa,,,,confirmed,"games: , 97 assists: (SINGLE-SOURCE LABELLED, Transfermarkt basis only), 20"
+confirmed,8,Takefusa Kubo,,,,confirmed,"games: , 56 is printed only in Print 3 (Transfermarkt); Print 1 and Print 2 carry no caps figure for Kubo. assists: (SINGLE-SOURCE LABELLED, Transfermarkt basis only), 19"
+confirmed,9,Kengo Nakamura,,,,confirmed,"games: , 68 is printed only in Print 3 (Transfermarkt); no second-lineage print. assists: (SINGLE-SOURCE LABELLED, Transfermarkt basis only), 17"
+confirmed,10,Shinji Okazaki,,,,confirmed,"games: , 119 assists: (SINGLE-SOURCE LABELLED, Transfermarkt basis only), 12"
+cannot_verify,1,Hiroshi Kiyotake,,,,cannot_verify,"identity cannot verify (packet label) games: , not printed in any print in the pack. assists: , not printed in any print in the pack; not carried from memory."
+cannot_verify,2,Hiroki Sakai,,,,cannot_verify,"identity cannot verify (packet label) games: , not printed in any print in the pack. assists: , not printed in any print in the pack."

@@ -1,0 +1,23 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1982 final standings (men) | As of: 1982 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1982
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1982.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Paolo Rossi,Italy,Juventus,115,confirmed,
+2,Alain Giresse,France,Bordeaux,64,mismatch,"MISMATCH (points, 2nd, Alain Giresse): both full lists print the recount figure 64 carried in the podium-layer JSON, and both note that France Football's own published total was 68 (a 2nd-place vote for Rummenigge was added to Giresse's count in error, per the RSSSF note). Governing row carries the JSON figure, 64."
+3,Zbigniew Boniek,Poland,Juventus,53,contested,"Cell marked CONTESTED PENDING RULING in the packet. CONTESTED PENDING RULING (points, 3rd, Zbigniew Boniek): podium-layer JSON carries 53 (RSSSF figure); Wikipedia prints 39. Governing row carries the JSON figure, 53, unresolved per the binding instruction."
+4,Karl-Heinz Rummenigge,West Germany,Bayern Munich,51,mismatch,"MISMATCH (points, 4th, Karl-Heinz Rummenigge): both full lists print the recount figure 51 carried in the podium-layer JSON, and both note that France Football's own published total was 47 (see the Giresse note above). Governing row carries the JSON figure, 51."
+5,Bruno Conti,Italy,Roma,48,confirmed,
+6,Rinat Dasayev,Soviet Union,Spartak Moscow,17,confirmed,
+7,Pierre Littbarski,West Germany,1. FC Köln,10,confirmed,
+8,Dino Zoff,Italy,Juventus,9,confirmed,
+9,Michel Platini,France,Juventus,5,confirmed,
+10,Bernd Schuster,West Germany,Barcelona,4,confirmed,
+11,Giancarlo Antognoni,Italy,Fiorentina,3,confirmed,
+12,Bruno Pezzey,Austria,Eintracht Frankfurt,2,confirmed,
+12,Gaetano Scirea,Italy,Juventus,2,confirmed,
+12,Eric Gerets,Belgium,Standard Liège,2,confirmed,
+15,Paul Breitner,West Germany,Bayern Munich,1,confirmed,
+15,Torbjörn Nilsson,Sweden,IFK Göteborg,1,confirmed,
+15,Walter Schachner,Austria,Cesena,1,confirmed,
+15,Marco Tardelli,Italy,Juventus,1,confirmed,
+15,Marius Trésor,France,Bordeaux,1,confirmed,

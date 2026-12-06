@@ -1,0 +1,28 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1956 final standings (men) | As of: 1956 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1956
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1956.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Stanley Matthews,England,Blackpool,47,confirmed,
+2,Alfredo Di Stéfano,Spain,Real Madrid,44,confirmed,
+3,Raymond Kopa,France,Stade Reims,33,contested,"Cell marked CONTESTED PENDING RULING in the packet. CONTESTED PENDING RULING — Place 3, Raymond Kopa, Club: podium row carried exactly as the JSON records it (Stade Reims, per RSSSF overview Top-5). Variant: Wikipedia prints Real Madrid (main table) / Reims and Real Madrid (year article, both clubs in calendar year), and the RSSSF 1956 year page also prints Real Madrid. Player, place and points (33) agree across all sources. Not resolved."
+4,Ferenc Puskás,Hungary,Honvéd,32,confirmed,
+5,Lev Yashin,Soviet Union,Dynamo Moscow,19,confirmed,
+6,József Bozsik,Hungary,Budapest Honvéd,15,confirmed,
+7,Ernst Ocwirk,Austria,Sampdoria,9,confirmed,Club-form variant (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): Ernst Ocwirk (Sampdoria vs Austria Wien / Sampdoria).
+8,Sándor Kocsis,Hungary,Budapest Honvéd,6,confirmed,
+9,Thadée Cisowski,France,RC Paris,4,confirmed,
+9,Ivan Kolev,Bulgaria,CDNA Sofia,4,confirmed,
+9,Billy Wright,England,Wolverhampton Wanderers,4,confirmed,
+12,Júlio Botelho,Italy,Fiorentina,3,confirmed,
+13,Stefan Bozhkov,Bulgaria,CDNA Sofia,2,confirmed,
+13,Duncan Edwards,England,Manchester United,2,confirmed,
+13,Gerhard Hanappi,Austria,Rapid Wien,2,confirmed,
+13,Robert Jonquet,France,Stade Reims,2,confirmed,
+13,Miguel Montuori,Italy,Fiorentina,2,confirmed,
+13,Pepillo,Spain,Sevilla,2,confirmed,
+13,Juan Alberto Schiaffino,Italy,Milan,2,confirmed,
+13,Eduard Streltsov,Soviet Union,Torpedo Moscow,2,confirmed,
+21,Marcelino Campanal,Spain,Sevilla,1,confirmed,
+21,Břetislav Dolejší,Czechoslovakia,Dukla Prague,1,confirmed,
+21,Roger Piantoni,France,FC Nancy,1,confirmed,
+21,Kees Rijvers,Netherlands,Saint-Étienne,1,confirmed,

@@ -1,0 +1,30 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1964 final standings (men) | As of: 1964 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1964
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1964.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Denis Law,Scotland,Manchester United,61,confirmed,
+2,Luis Suárez,Spain,Inter Milan,43,confirmed,
+3,Amancio,Spain,Real Madrid,38,confirmed,
+4,Eusébio,Portugal,Benfica,31,confirmed,
+5,Paul Van Himst,Belgium,Anderlecht,28,confirmed,
+6,Jimmy Greaves,England,Tottenham Hotspur,19,confirmed,
+7,Mario Corso,Italy,Internazionale,17,confirmed,
+8,Lev Yashin,Soviet Union,Dynamo Moscow,15,confirmed,
+9,Gianni Rivera,Italy,Milan,14,confirmed,
+10,Valery Voronin,Soviet Union,Torpedo Moscow,11,confirmed,
+11,Ferenc Bene,Hungary,Újpest,6,confirmed,
+11,Karl-Heinz Schnellinger,West Germany,Mantova / Roma,6,mismatch,"MISMATCH — Place 11, Karl-Heinz Schnellinger, Club: Wikipedia (governing) prints ""Mantova / Roma""; RSSSF prints ""AS Roma"" only."
+13,Jean Nicolay,Belgium,Standard Liège,5,confirmed,
+14,Helmut Haller,West Germany,Bologna,4,confirmed,
+15,José Torres,Portugal,Benfica,3,confirmed,
+16,Flórián Albert,Hungary,Ferencváros,2,confirmed,
+16,José Altafini,Italy,Milan,2,confirmed,
+16,Coen Moulijn,Netherlands,Feyenoord,2,confirmed,
+19,Néstor Combin,France,Lyon / Juventus,1,mismatch,"MISMATCH — Place 19, Néstor Combin, Club: Wikipedia (governing) prints ""Lyon / Juventus""; RSSSF prints ""Juventus"" only."
+19,Giacinto Facchetti,Italy,Internazionale,1,confirmed,
+19,Jef Jurion,Belgium,Anderlecht,1,confirmed,
+19,Ole Madsen,Denmark,HIK,1,mismatch,"MISMATCH — Place 19, Ole Madsen, Club: Wikipedia (governing) prints ""HIK""; RSSSF prints ""Hallrup IK""."
+19,Sandro Mazzola,Italy,Internazionale,1,confirmed,
+19,Bobby Moore,England,West Ham United,1,confirmed,
+19,Omar Sívori,Italy,Juventus,1,confirmed,
+19,Klaus Urbanczyk,East Germany,Chemie Halle,1,confirmed,

@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Saudi Arabia all-time top assisters (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/saudi-arabia-all-time-top-assisters/
+# Source: files/board-saudi-arabia-all-time-top-assisters.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,assists,assists_sourcing,sourcing_state,note
+confirmed,1,Sami Al-Jaber,156,118,22,single_source_labelled,confirmed,games: both figures carried (156 / 118)
+confirmed,2,Mohammad Al-Shalhoub,118,94,21,single_source_labelled,confirmed,games: both figures carried (118 / 94)
+confirmed,3,Salem Al-Dawsari,114,110,13,single_source_labelled,confirmed,games: both figures carried (114 / 110)
+confirmed,4,Taiseer Al-Jassam,134,107,12,single_source_labelled,confirmed,games: both figures carried (134 / 107)
+confirmed,5,Mohammed Noor,,,12,single_source_labelled,confirmed,
+confirmed,6,Nawaf Al-Abed,,,12,single_source_labelled,confirmed,"games: , single source (Transfermarkt Print 3, apps 47)."
+confirmed,7,Yasser Al-Qahtani,108,112,11,single_source_labelled,confirmed,games: both figures carried (108 / 112)
+confirmed,8,Fahad Al-Mehallel,87,61,11,single_source_labelled,confirmed,games: both figures carried (87 / 61)
+confirmed,9,Saleh Khalifa,,,10,single_source_labelled,confirmed,"games: , single source (Transfermarkt Print 3, apps 32)."
+confirmed,10,Khalid Massad,,,9,single_source_labelled,confirmed,"games: , single source (Transfermarkt Print 3, apps 79)."
+cannot_verify,1,Ahmad Al-Dokhi,,,,,cannot_verify,"identity cannot verify (packet label) games: , no print in the pack carries this player. assists: , no print in the pack carries this player."
+cannot_verify,2,Khalid Al-Temawi,,,,,cannot_verify,"identity cannot verify (packet label) games: , no print in the pack carries this player. assists: , no print in the pack carries this player; the boundary cannot be graded for this row."

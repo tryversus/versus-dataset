@@ -1,0 +1,14 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Premier League all-time scorers | As of: 2026-10-27 | Board page: https://tryversus.io/premier-league-all-time-scorers/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,goals,games,sourcing_state,note
+1,Alan Shearer,260,441,confirmed,
+2,Harry Kane,213,320,confirmed,
+3,Wayne Rooney,208,491,confirmed,
+4,Mohamed Salah,193,328,confirmed,
+5,Andrew Cole,187,414,confirmed,
+6,Sergio Agüero,184,275,confirmed,
+7,Frank Lampard,177,609,confirmed,
+8,Thierry Henry,175,258,confirmed,
+9,Robbie Fowler,163,379,confirmed,
+10,Jermain Defoe,162,496,confirmed,

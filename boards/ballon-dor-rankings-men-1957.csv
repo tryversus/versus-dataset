@@ -1,0 +1,27 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1957 final standings (men) | As of: 1957 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1957
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1957.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Alfredo Di Stéfano,Spain,Real Madrid,72,confirmed,
+2,Billy Wright,England,Wolverhampton Wanderers,19,confirmed,
+3,Raymond Kopa,France,Real Madrid,16,contested,"Cell marked CONTESTED PENDING RULING in the packet. CONTESTED PENDING RULING — Places 3/4, tied 16 points: podium rows carried exactly as the JSON records them (RSSSF overview ordering: Raymond Kopa 3rd, Duncan Edwards 4th, both 16 points). Variant: Wikipedia year article orders Duncan Edwards 3rd with Raymond Kopa also on 16 points, unplaced; the RSSSF 1957 year page likewise lists Duncan Edwards 3rd with Raymond Kopa tied on 16. Not resolved."
+4,Duncan Edwards,England,Manchester United,16,contested,"Cell marked CONTESTED PENDING RULING in the packet. CONTESTED PENDING RULING — Places 3/4, tied 16 points: podium rows carried exactly as the JSON records them (RSSSF overview ordering: Raymond Kopa 3rd, Duncan Edwards 4th, both 16 points). Variant: Wikipedia year article orders Duncan Edwards 3rd with Raymond Kopa also on 16 points, unplaced; the RSSSF 1957 year page likewise lists Duncan Edwards 3rd with Raymond Kopa tied on 16. Not resolved."
+5,László Kubala,Spain,Barcelona,15,mismatch,"MISMATCH — Place 5, László Kubala, Nationality: governing (JSON / RSSSF) Spain; Wikipedia year article prints Hungary. Player, club (Barcelona) and points (15) agree."
+6,John Charles,Wales,Juventus,14,confirmed,"Club-form variants (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): John Charles (Juventus vs Leeds United / Juventus), Gyula Grosics (Tatabánya vs Budapest Honvéd / Tatabánya)."
+7,Eduard Streltsov,Soviet Union,Torpedo Moscow,12,confirmed,
+8,Tommy Taylor,England,Manchester United,10,confirmed,
+9,József Bozsik,Hungary,Budapest Honvéd,9,confirmed,
+9,Igor Netto,Soviet Union,Dynamo Moscow,9,mismatch,"MISMATCH — Place 9, Igor Netto, Club: governing (RSSSF year page) Dynamo Moscow; Wikipedia prints Spartak Moscow. Player, nationality (Soviet Union) and points (9) agree."
+11,Lev Yashin,Soviet Union,Dynamo Moscow,8,confirmed,
+12,Paco Gento,Spain,Real Madrid,7,confirmed,
+12,Gyula Grosics,Hungary,Tatabánya,7,confirmed,"Club-form variants (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): John Charles (Juventus vs Leeds United / Juventus), Gyula Grosics (Tatabánya vs Budapest Honvéd / Tatabánya)."
+14,Danny Blanchflower,Northern Ireland,Tottenham Hotspur,4,confirmed,
+14,Miloš Milutinović,Yugoslavia,Partizan,4,confirmed,
+14,Juan Alberto Schiaffino,Italy,Milan,4,confirmed,
+17,Gerhard Hanappi,Austria,Rapid Wien,3,confirmed,
+17,Johnny Haynes,England,Fulham,3,confirmed,
+17,Stanley Matthews,England,Blackpool,3,confirmed,
+20,Sándor Kocsis,Hungary,Young Fellows Zürich,2,confirmed,
+20,Horst Szymaniak,West Germany,Wuppertaler SV,2,confirmed,
+22,Kurt Hamrin,Sweden,Padova,1,confirmed,
+22,Ladislav Novák,Czechoslovakia,Dukla Prague,1,confirmed,

@@ -1,0 +1,19 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2018 final standings (women) | As of: 2018 | Board page: https://tryversus.io/leaderboards/ballon-dor/women/2018
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-women-2018.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Ada Hegerberg,Norway,Lyon,136,confirmed,
+2,Pernille Harder,Denmark,VfL Wolfsburg,130,confirmed,
+3,Dzsenifer Marozsán,Germany,Lyon,86,confirmed,
+4,Marta,Brazil,Orlando Pride,77,confirmed,
+5,Sam Kerr,Australia,Chicago Red Stars / Perth Glory,61,confirmed,
+6,Lucy Bronze,England,Lyon,51,confirmed,
+7,Amandine Henry,France,Lyon,34,confirmed,
+7,Wendie Renard,France,Lyon,34,confirmed,
+9,Megan Rapinoe,United States,Seattle Reign,30,confirmed,
+10,Lindsey Horan,United States,Portland Thorns,28,confirmed,
+11,Lieke Martens,Netherlands,Barcelona,26,confirmed,
+12,Saki Kumagai,Japan,Lyon,25,confirmed,
+13,Amel Majri,France,Lyon,9,confirmed,
+14,Fran Kirby,England,Chelsea,5,confirmed,
+15,Christine Sinclair,Canada,Portland Thorns,4,confirmed,

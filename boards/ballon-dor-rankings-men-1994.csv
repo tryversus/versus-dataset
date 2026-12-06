@@ -1,0 +1,32 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1994 final standings (men) | As of: 1994 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1994
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1994.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Hristo Stoichkov,Bulgaria,Barcelona,210,confirmed,
+2,Roberto Baggio,Italy,Juventus,136,confirmed,
+3,Paolo Maldini,Italy,Milan,109,confirmed,
+4,Gheorghe Hagi,Romania,Barcelona,68,mismatch,"Place 4 (tie): Gheorghe Hagi and Tomas Brolin both print on 68 points as joint 4th in both Wikipedia — 1994 Ballon d'Or and RSSSF europa-poy94; there is no separate 5th place. Both players' nationality, club and points match the podium layer JSON exactly (the JSON lists them sequentially as its 4th and 5th rows). Not counted as a mismatch."
+4,Tomas Brolin,Sweden,Parma,68,mismatch,"Place 4 (tie): Gheorghe Hagi and Tomas Brolin both print on 68 points as joint 4th in both Wikipedia — 1994 Ballon d'Or and RSSSF europa-poy94; there is no separate 5th place. Both players' nationality, club and points match the podium layer JSON exactly (the JSON lists them sequentially as its 4th and 5th rows). Not counted as a mismatch."
+6,Jürgen Klinsmann,Germany,Tottenham Hotspur,43,confirmed,
+7,Thomas Ravelli,Sweden,IFK Göteborg,21,confirmed,
+8,Jari Litmanen,Finland,Ajax,12,confirmed,
+9,Marcel Desailly,France,Milan,8,confirmed,
+9,Dejan Savićević,FR Yugoslavia [MISMATCH],Milan,8,mismatch,"Cell marked [MISMATCH] in the packet. Place 9, Dejan Savićević, Nationality cell MISMATCH: printed FR Yugoslavia (Wikipedia — 1994 Ballon d'Or); RSSSF europa-poy94 prints Yugoslavia."
+11,Franco Baresi,Italy,Milan,7,confirmed,
+11,Michel Preud'homme,Belgium,Benfica,7,confirmed,
+13,Michael Laudrup,Denmark,Real Madrid,4,confirmed,
+13,Yordan Letchkov,Bulgaria,Hamburger SV,4,confirmed,
+13,Eric Cantona,France,Manchester United,4,confirmed,
+16,Krasimir Balakov,Bulgaria,Sporting CP,3,mismatch,"Cell marked [MISMATCH] in the packet. Place 16, Krasimir Balakov, Points cell MISMATCH: printed 3 (Wikipedia — 1994 Ballon d'Or; RSSSF europa-poy94 recount); both sources note France Football reports Balakov with 4 points."
+16,José Luis Caminero,Spain,Atlético Madrid,3,confirmed,
+16,Jean-Pierre Papin,France,Bayern Munich,3,confirmed,
+16,Giuseppe Signori,Italy,Lazio,3,confirmed,
+16,Lothar Matthäus,Germany,Bayern Munich,3,confirmed,
+21,Philippe Albert,Belgium,Newcastle United,2,confirmed,
+21,Otto Konrad,Austria,Austria Salzburg,2,confirmed,
+21,Ciriaco Sforza,Switzerland,Kaiserslautern,2,confirmed,
+24,Kennet Andersson,Sweden,Caen,1,confirmed,
+24,Zvonimir Boban,Croatia,Milan,1,confirmed,
+24,Martin Dahlin,Sweden,Borussia Mönchengladbach,1,confirmed,
+24,Pep Guardiola,Spain,Barcelona,1,confirmed,
+24,Andreas Möller,Germany,Borussia Dortmund,1,confirmed,

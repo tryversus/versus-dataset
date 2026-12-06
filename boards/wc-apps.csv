@@ -1,0 +1,14 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most World Cup appearances | As of: 2026-10-27 | Board page: https://tryversus.io/most-world-cup-appearances/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,tournament_appearances,titles,wins,sourcing_state,note
+1,Brazil,23,5,79,confirmed,
+2,Germany,21,4,70,confirmed,
+3,Argentina,19,3,54,confirmed,
+4=,Italy,18,4,45,confirmed,
+4=,Mexico,18,0,21,confirmed,
+6=,England,17,1,38,confirmed,
+6=,France,17,2,45,confirmed,
+6=,Spain,17,2,38,confirmed,
+9=,Belgium,15,0,24,confirmed,
+9=,Uruguay,15,2,25,confirmed,

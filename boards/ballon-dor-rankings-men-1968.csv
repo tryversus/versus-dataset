@@ -1,0 +1,36 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1968 final standings (men) | As of: 1968 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1968
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1968.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,George Best,Northern Ireland,Manchester United,61,confirmed,
+2,Bobby Charlton,England,Manchester United,53,confirmed,
+3,Dragan Džajić,Yugoslavia,Red Star Belgrade,46,confirmed,
+4,Franz Beckenbauer,West Germany,Bayern Munich,36,confirmed,
+5,Giacinto Facchetti,Italy,Inter Milan,30,confirmed,
+6,Luigi Riva,Italy,Cagliari,22,confirmed,
+7,Amancio,Spain,Real Madrid,21,confirmed,
+8,Eusébio,Portugal,Benfica,15,confirmed,
+9,Gianni Rivera,Italy,Milan,13,confirmed,
+10,Jimmy Greaves,England,Tottenham Hotspur,8,confirmed,
+10,Pirri,Spain,Real Madrid,8,confirmed,
+12,Antal Dunai,Hungary,Újpest,7,confirmed,
+12,Willi Schulz,West Germany,Hamburger SV,7,confirmed,
+14,Georgi Asparuhov,Bulgaria,Levski Sofia,6,mismatch,"MISMATCH — Place 14, Albert Shesternyov, Club: Wikipedia (governing) prints ""CSKA Moscow""; RSSSF prints ""Torpedo Moskva"". Nationality (Soviet Union), place (tied 14th) and points (6) agree."
+14,Albert Shesternyov,Soviet Union,CSKA Moscow,6,mismatch,"MISMATCH — Place 14, Albert Shesternyov, Club: Wikipedia (governing) prints ""CSKA Moscow""; RSSSF prints ""Torpedo Moskva"". Nationality (Soviet Union), place (tied 14th) and points (6) agree."
+16,Ove Kindvall,Sweden,Feyenoord,5,confirmed,
+17,Flórián Albert,Hungary,Ferencváros,4,confirmed,
+17,Sandro Mazzola,Italy,Internazionale,4,confirmed,
+17,Lajos Szűcs,Hungary,Ferencváros,4,confirmed,
+20,Johan Cruyff,Netherlands,Ajax,3,confirmed,
+20,Gerd Müller,West Germany,Bayern Munich,3,confirmed,
+22,Jack Charlton,England,Leeds United,2,confirmed,
+22,Bobby Moore,England,West Ham United,2,confirmed,
+24,Alan Ball,England,Everton,1,confirmed,
+24,Ferenc Bene,Hungary,Újpest,1,confirmed,
+24,Angelo Domenghini,Italy,Internazionale,1,confirmed,
+24,Mirsad Fazlagić,Yugoslavia,Sarajevo,1,confirmed,
+24,Tommy Gemmell,Scotland,Celtic,1,confirmed,
+24,Jimmy Johnstone,Scotland,Celtic,1,confirmed,
+24,Murtaz Khurtsilava,Soviet Union,Dinamo Tbilisi,1,confirmed,
+24,Ivica Osim,Yugoslavia,Željezničar,1,confirmed,
+24,Louis Pilot,Luxembourg,Standard Liège,1,confirmed,

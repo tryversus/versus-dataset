@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most goals across calendar years 2016 to 2025 (rolling, floors) | As of: 2026-12-03 | Board page: https://tryversus.io/leaderboards/rolling-goals/2016-2025
+# Source: files/board-rolling-goals-last-10-years.md | Data by Versus (tryversus.io), verified against two sources.
+rank,player,nation_club,goals_floor,games_floor,years_boarded,sourcing_state,note
+1,Cristiano Ronaldo,Portugal / Al-Nassr,425,486,9 of 10,confirmed,
+2,Robert Lewandowski,Poland / Barcelona,400,448,8 of 10,confirmed,
+3,Harry Kane,England / Bayern Munich,371,473,8 of 10,confirmed,
+4,Lionel Messi,Argentina / Inter Miami,338,403,7 of 10,contested,"Messi 338 — CONTESTED (adopted sum 338; variant sum 337). 2016: 59 in 62 [MISMATCH] · 2017: 54 in 64 · 2018: 51 in 54 · 2019: 50 in 58 · 2021: 43 in 60 · 2022: 35 in 51 · 2025: 46 in 54. Not boarded in 2020, 2023 or 2024. The contest is the 2016 line only: adopted 59 (itemised components and two agreeing combined lists) against IFFHS's 58, carried in the 2016 packet. On the variant reading his sum is 337. Rank 4 is unaffected on either reading (308 is fifth)."
+5,Kylian Mbappé,France / Real Madrid,308,353,6 of 10,contested,"Mbappé 308 — CONTESTED (adopted sum 308; variant sum 309). 2019: 44 in 49 · 2021: 51 in 67 [MISMATCH] · 2022: 56 in 56 · 2023: 52 in 53 · 2024: 39 in 61 · 2025: 66 in 67. Not boarded in 2016, 2017, 2018 or 2020. The contest is the 2021 line: adopted 51 against a pre-final ESPN count of 52 carried in the 2021 packet. On the variant reading his sum is 309. Rank 5 is unaffected on either reading (338 is fourth, 290 is sixth)."
+6,Erling Haaland,Norway / Manchester City,290,309,6 of 10,confirmed,
+7,Romelu Lukaku,"Belgium / Inter, Roma",120,113,3 of 10,includes_cannot_verify_line,Lukaku 120 — INCLUDES CANNOT VERIFY LINE. 2017: 40 (games not published) [CANNOT VERIFY — single combined lineage in its packet] · 2020: 40 in 52 · 2023: 40 in 61. The adopted figures sum as printed; the 2017 component rests on one lineage and is labelled here exactly as its packet labels it. *Lukaku's games sum covers 2 of his 3 boarded years: the 2017 packet publishes no games figure for his line (2020: 40 in 52; 2023: 40 in 61).
+8,Edinson Cavani,Uruguay / Paris Saint-Germain,98,121,2 of 10,contested,"Cavani 98 — CONTESTED (adopted sum 98; variant sum 97). 2016: 45 in 59 [MISMATCH] · 2017: 53 in 62. The contest is the 2016 club line: adopted 45 (UEFA/Transfermarkt club scope 36 + Uruguay 9) against the ESPN-frame route's 44, carried in the 2016 packet. Rank 8 is unaffected on either reading (120 is seventh, 87 is ninth)."
+9,Gabriel Barbosa,Brazil / Flamengo,87,129,2 of 10,confirmed,
+10,Bérgson,Brazil / Johor Darul Ta'zim,85,36†,2 of 10,confirmed,
+11,Germán Cano,Argentina / Fluminense,84,131,2 of 10,confirmed,
+12,Ayoub El Kaabi,Morocco / Olympiacos,82,125,2 of 10,contested,"El Kaabi 82 — CONTESTED (adopted sum 82; variant sum 81). 2021: 41 in 63 · 2024: 41 in 62 [MISMATCH]. The contest is the 2024 line: adopted 41 against 40 on both frames, carried in the 2024 packet. Rank 12 is unaffected on either reading (84 is eleventh, 77 is the best chaser)."

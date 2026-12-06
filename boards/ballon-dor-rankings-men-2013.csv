@@ -1,0 +1,27 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2013 final standings (men) | As of: 2013 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2013
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2013.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Cristiano Ronaldo,Portugal,Real Madrid,27.99%,confirmed,
+2,Lionel Messi,Argentina,Barcelona,24.72%,confirmed,
+3,Franck Ribéry,France,Bayern Munich,23.36%,confirmed,
+4,Zlatan Ibrahimović,Sweden,Paris Saint-Germain,5.29%,confirmed,
+5,Neymar,Brazil,Santos / Barcelona,3.17%,confirmed,
+6,Andrés Iniesta,Spain,Barcelona,2.08%,confirmed,
+7,Robin van Persie,Netherlands,Manchester United,1.79%,confirmed,
+8,Arjen Robben,Netherlands,Bayern Munich,1.77%,confirmed,
+9,Gareth Bale,Wales,Tottenham Hotspur / Real Madrid,1.32%,confirmed,
+10,Andrea Pirlo,Italy,Juventus,1.11%,confirmed,
+11,Radamel Falcao,Colombia,Atlético Madrid / Monaco,1.08%,confirmed,
+12,Yaya Touré,Ivory Coast,Manchester City,0.99%,confirmed,
+13,Robert Lewandowski,Poland,Borussia Dortmund,0.92%,confirmed,
+14,Philipp Lahm,Germany,Bayern Munich,0.82%,mismatch,"MISMATCH — Points, Xavi: printed 0.82% (Wikipedia / governing source, which also credits Xavi with the same vote total as Philipp Lahm); FIFA's voting-results document prints 0.81%. MISMATCH — Place, Xavi: printed tied 14th (Wikipedia / governing source); FIFA's voting-results document prints Xavi 15th, behind Philipp Lahm 14th."
+14,Xavi,Spain,Barcelona,0.82%,mismatch,"MISMATCH — Points, Xavi: printed 0.82% (Wikipedia / governing source, which also credits Xavi with the same vote total as Philipp Lahm); FIFA's voting-results document prints 0.81%. MISMATCH — Place, Xavi: printed tied 14th (Wikipedia / governing source); FIFA's voting-results document prints Xavi 15th, behind Philipp Lahm 14th."
+16,Mesut Özil,Germany,Real Madrid / Arsenal,0.71%,confirmed,
+17,Bastian Schweinsteiger,Germany,Bayern Munich,0.43%,confirmed,
+17,Thomas Müller,Germany,Bayern Munich,0.43%,confirmed,
+19,Luis Suárez,Uruguay,Liverpool,0.39%,confirmed,
+20,Edinson Cavani,Uruguay,Napoli / Paris Saint-Germain,0.36%,confirmed,
+21,Thiago Silva,Brazil,Paris Saint-Germain,0.24%,confirmed,
+22,Eden Hazard,Belgium,Chelsea,0.16%,confirmed,
+23,Manuel Neuer,Germany,Bayern Munich,0.08%,confirmed,

@@ -1,0 +1,19 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Fantasy points — running backs (all-time) | As of: 2026-10-27 | Board page: https://tryversus.io/most-fantasy-points-running-backs-all-time/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,fantasy_points,points_per_game,best_season,detail,sourcing_state,note
+1,Emmitt Smith,"3,662.7",16.2,1995 · 426.8,226 games · 15 seasons,confirmed,
+2,Marshall Faulk,"3,462.4",19.7,2000 · 459.9,176 games · 12 seasons,confirmed,
+3,LaDainian Tomlinson,"3,451.3",20.3,2006 · 481.1,170 games · 11 seasons,confirmed,
+4,Walter Payton †,"3,402.0",17.9,1977 · 335.1,190 games · 13 seasons,confirmed,
+5,Marcus Allen †,"3,247.9",14.6,1985 · 367.0,222 games · 16 seasons,confirmed,
+6,Frank Gore,"3,027.3",12.5,2006 · 323.0,243 games · 16 seasons,confirmed,
+7,Curtis Martin,"2,810.4",16.7,2004 · 319.2,168 games · 11 seasons,confirmed,
+8,Barry Sanders,"2,805.4",18.3,1997 · 348.8,153 games · 10 seasons,confirmed,
+9,Thurman Thomas †,"2,641.2",14.5,1992 · 341.3,182 games · 13 seasons,confirmed,
+10,Christian McCaffrey,"2,637.3",22.4,2019 · 471.2,118 games · 10 seasons,confirmed,
+11,Tony Dorsett †,"2,560.9",14.8,1985 · 281.6,173 games · 12 seasons,confirmed,
+12,Derrick Henry,"2,545.3",16.0,2024 · 336.4,159 games · 11 seasons,confirmed,
+13,LeSean McCoy,"2,528.0",14.9,2013 · 330.6,170 games · 12 seasons,confirmed,
+14,Tiki Barber,"2,521.3",16.4,2005 · 359.0,154 games · 10 seasons,confirmed,
+15,Edgerrin James,"2,512.3",17.0,2000 · 403.3,148 games · 11 seasons,confirmed,

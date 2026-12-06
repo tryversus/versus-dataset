@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Argentina all-time top scorers (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/argentina-all-time-top-scorers/
+# Source: files/board-argentina-all-time-top-scorers.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,goals,goals_variant,sourcing_state,note
+confirmed,1,Lionel Messi,208,,126,,confirmed,
+confirmed,2,Gabriel Batistuta,78,,56,,confirmed,
+confirmed,3,Lautaro Martínez,87,,42,,confirmed,
+confirmed,4,Hernán Crespo,64,,35,,confirmed,
+confirmed,5,Gonzalo Higuaín,75,,31,,confirmed,
+confirmed,6,Ángel Di María,145,,31,,confirmed,
+mismatch,1,Sergio Agüero,101,,41,42,mismatch,goals: both figures carried (41 / 42)
+mismatch,2,Diego Maradona,91,90,34,33,mismatch,games: both figures carried (91 / 90) goals: both figures carried (34 / 33)
+mismatch,3,Leopoldo Luque,45,41,22,21,mismatch,games: both figures carried (45 / 41) goals: both figures carried (22 / 21)
+mismatch,4,Daniel Passarella,70,65,22,21,mismatch,games: both figures carried (70 / 65) goals: both figures carried (22 / 21)
+cannot_verify,1,Luis Artime,,,,,cannot_verify,"games: . L-RSSSF prints 25 (Print 1 and Print 2, one lineage); no L-TM figure in the pack, so no second source. goals: . L-RSSSF prints 24 (Print 1 and Print 2, one lineage); no L-TM figure in the pack, so no second source."
+cannot_verify,2,Julián Álvarez,,,,,cannot_verify,"games: . L-TM prints 64 (Print 3); no L-RSSSF figure in the pack, so no second source. goals: . L-TM prints 19 (Print 3); no L-RSSSF figure in the pack, so no second source."

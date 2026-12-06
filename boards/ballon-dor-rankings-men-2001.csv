@@ -1,0 +1,31 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2001 final standings (men) | As of: 2001 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2001
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2001.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Michael Owen,England,Liverpool,176,confirmed,
+2,Raúl,Spain,Real Madrid,140,confirmed,
+3,Oliver Kahn,Germany,Bayern Munich,114,confirmed,
+4,David Beckham,England,Manchester United,102,confirmed,
+5,Francesco Totti,Italy,Roma,57,confirmed,
+6,Luís Figo,Portugal,Real Madrid,56,confirmed,
+7,Rivaldo,Brazil,Barcelona,20,confirmed,
+8,Andriy Shevchenko,Ukraine,Milan,18,confirmed,
+9,Thierry Henry,France,Arsenal,14,confirmed,
+9,Zinedine Zidane,France,Real Madrid,14,confirmed,
+11,Bixente Lizarazu,France,Bayern Munich,10,confirmed,
+12,David Trezeguet,France,Juventus,7,confirmed,
+13,Stefan Effenberg,Germany,Bayern Munich,6,confirmed,
+14,Henrik Larsson,Sweden,Celtic,4,confirmed,
+14,Alessandro Nesta,Italy,Lazio,4,mismatch,"Cell marked [MISMATCH] in the packet. Place 14, Alessandro Nesta, Club cell MISMATCH: printed Lazio (Wikipedia — 2001 Ballon d'Or); RSSSF europa-poy01 prints Milan AC, which is wrong for 2001 (Nesta was a Lazio player; he moved to Milan in 2002)."
+16,Juan Sebastián Verón,Argentina,Lazio / Manchester United,3,mismatch,"Cell marked [MISMATCH] in the packet. Place 16, Juan Sebastián Verón, Club cell MISMATCH: printed Lazio / Manchester United (Wikipedia — 2001 Ballon d'Or); RSSSF europa-poy01 prints Manchester United only. Wikipedia's two-club listing is confirmed as the fuller record (Verón transferred from Lazio to Manchester United in 2001)."
+16,Hernán Crespo,Argentina [MISMATCH],Lazio,3,mismatch,"Cell marked [MISMATCH] in the packet. Place 16, Hernán Crespo, Nationality cell MISMATCH: printed Argentina (Wikipedia — 2001 Ballon d'Or); RSSSF europa-poy01 prints Italy, an RSSSF misprint — Crespo is Argentine."
+18,Giovane Élber,Brazil,Bayern Munich,2,confirmed,
+18,Gaizka Mendieta,Spain,Valencia / Lazio,2,mismatch,"Cell marked [MISMATCH] in the packet. Place 18, Gaizka Mendieta, Club cell MISMATCH: printed Valencia / Lazio (Wikipedia — 2001 Ballon d'Or); RSSSF europa-poy01 prints Lazio Roma only."
+18,Roberto Carlos,Brazil,Real Madrid,2,confirmed,
+18,Damiano Tommasi,Italy,Roma,2,confirmed,
+18,Sami Hyypiä,Finland,Liverpool,2,confirmed,
+18,Emmanuel Olisadebe,Poland,Panathinaikos,2,confirmed,
+18,Ebbe Sand,Denmark,Schalke 04,2,confirmed,
+25,Roberto Baggio,Italy,Brescia,1,confirmed,
+25,Steven Gerrard,England,Liverpool,1,confirmed,
+25,Rui Costa,Portugal,Milan,1,confirmed,

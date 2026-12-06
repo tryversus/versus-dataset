@@ -1,0 +1,28 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1988 final standings (men) | As of: 1988 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1988
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1988.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Marco van Basten,Netherlands,Milan,129,confirmed,
+2,Ruud Gullit,Netherlands,Milan,88,confirmed,
+3,Frank Rijkaard,Netherlands,Milan,45,confirmed,
+4,Alexei Mikhailichenko,Soviet Union,Dynamo Kyiv,41,confirmed,
+5,Ronald Koeman,Netherlands,PSV Eindhoven,39,confirmed,
+6,Lothar Matthäus,West Germany,Internazionale,10,mismatch,"MISMATCH (club, 6th, Lothar Matthäus): governing source Wikipedia prints Internazionale; cross-check RSSSF europa-poy88 prints Bayern Munich. Player, place and points (10) agree. Governing row carries the Wikipedia figure, Internazionale."
+7,Gianluca Vialli,Italy,Sampdoria,7,confirmed,
+8,Franco Baresi,Italy,Milan,5,confirmed,
+8,Jürgen Klinsmann,West Germany,VfB Stuttgart,5,confirmed,
+8,Oleksandr Zavarov,Soviet Union,Juventus,5,confirmed,
+11,Tanju Çolak,Turkey,Galatasaray,4,confirmed,
+11,Oleh Kuznetsov,Soviet Union,Dynamo Kyiv,4,confirmed,
+13,Rinat Dasayev,Soviet Union,Sevilla,3,confirmed,
+13,Anatoliy Demyanenko,Soviet Union,Dynamo Kyiv,3,confirmed,
+13,Glenn Hysén,Sweden,Fiorentina,3,confirmed,
+13,Míchel,Spain,Real Madrid,3,confirmed,
+17,Flemming Povlsen,Denmark,1. FC Köln,2,confirmed,
+17,Michel Preud'homme,Belgium,Mechelen,2,confirmed,
+17,Walter Zenga,Italy,Internazionale,2,confirmed,
+20,Gheorghe Hagi,Romania,Steaua București,1,confirmed,
+20,Roberto Mancini,Italy,Sampdoria,1,confirmed,
+20,Dejan Savićević,Yugoslavia,Red Star Belgrade,1,confirmed,
+20,Neville Southall,Wales,Everton,1,confirmed,
+20,Dragan Stojković,Yugoslavia,Red Star Belgrade,1,confirmed,

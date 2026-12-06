@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Brazil all-time top scorers (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/brazil-all-time-top-scorers/
+# Source: files/board-brazil-all-time-top-scorers.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,goals,goals_variant,sourcing_state,note
+confirmed,1,Neymar,130,,80,,confirmed,
+confirmed,2,Pelé,92,,77,,confirmed,
+confirmed,3,Ronaldo,98,99,62,,confirmed,games: both figures carried (98 / 99)
+confirmed,4,Romário,70,71,55,,confirmed,games: both figures carried (70 / 71)
+confirmed,5,Zico,71,,48,,confirmed,
+confirmed,6,Rivaldo,74,76,35,,confirmed,games: both figures carried (74 / 76)
+confirmed,7,Ronaldinho,97,,33,,confirmed,
+confirmed,8,Ademir,39,,32,,confirmed,
+confirmed,9,Tostão,54,55,32,,confirmed,games: both figures carried (54 / 55)
+mismatch,1,Bebeto,75,77,38,40,mismatch,games: both figures carried (75 / 77) goals: both figures carried (38 / 40)
+mismatch,2,Jairzinho,81,82,33,35,mismatch,games: both figures carried (81 / 82) goals: both figures carried (33 / 35)
+cannot_verify,1,Zizinho,,,,,cannot_verify,"games: ; 54 appears only in P3 (Transfermarkt, one lineage). P1 and P2 do not print the cell, so it cannot be confirm goals: ; 30 appears only in P3 (Transfermarkt, one lineage). P1 and P2 do not print the cell, so it is not ranked and"

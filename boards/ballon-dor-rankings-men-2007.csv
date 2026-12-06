@@ -1,0 +1,54 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2007 final standings (men) | As of: 2007 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2007
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2007.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Kaká,Brazil,Milan,444,confirmed,
+2,Cristiano Ronaldo,Portugal,Manchester United,277,confirmed,
+3,Lionel Messi,Argentina,Barcelona,255,confirmed,
+4,Didier Drogba,Ivory Coast,Chelsea,108,mismatch,"MISMATCH — Points, Didier Drogba (4th): printed 108 (Wikipedia / France Football published standings, and the JSON podium layer); the RSSSF year-page table prints 106, while RSSSF's own note on the same page states France Football reports Drogba with 108 points."
+5,Andrea Pirlo,Italy,Milan,41,confirmed,
+6,Ruud van Nistelrooy,Netherlands,Real Madrid,39,confirmed,
+7,Zlatan Ibrahimović,Sweden,Inter Milan,31,confirmed,
+8,Cesc Fàbregas,Spain,Arsenal,27,confirmed,
+9,Robinho,Brazil,Real Madrid,24,confirmed,
+10,Francesco Totti,Italy,Roma,20,confirmed,
+11,Frédéric Kanouté,Mali,Sevilla,19,confirmed,
+12,Ronaldinho,Brazil,Barcelona,18,confirmed,
+13,Steven Gerrard,England,Liverpool,17,confirmed,
+14,Juan Román Riquelme,Argentina,Villarreal / Boca Juniors,15,mismatch,"Note (not a mismatch): within the tied group at 19th, RSSSF orders the tied players differently, and RSSSF prints Juan Román Riquelme's clubs as Boca Juniors / Villarreal against the governing source's Villarreal / Boca Juniors; places and points agree."
+15,Dani Alves,Brazil,Sevilla,14,confirmed,
+16,Filippo Inzaghi,Italy,Milan,12,confirmed,
+17,Franck Ribéry,France,Marseille / Bayern Munich,10,confirmed,
+18,Paolo Maldini,Italy,Milan,8,confirmed,
+19,Gianluigi Buffon,Italy,Juventus,7,mismatch,"Note (not a mismatch): within the tied group at 19th, RSSSF orders the tied players differently, and RSSSF prints Juan Román Riquelme's clubs as Boca Juniors / Villarreal against the governing source's Villarreal / Boca Juniors; places and points agree."
+19,Petr Čech,Czech Republic,Chelsea,7,mismatch,"Note (not a mismatch): within the tied group at 19th, RSSSF orders the tied players differently, and RSSSF prints Juan Román Riquelme's clubs as Boca Juniors / Villarreal against the governing source's Villarreal / Boca Juniors; places and points agree."
+19,Gennaro Gattuso,Italy,Milan,7,mismatch,"Note (not a mismatch): within the tied group at 19th, RSSSF orders the tied players differently, and RSSSF prints Juan Román Riquelme's clubs as Boca Juniors / Villarreal against the governing source's Villarreal / Boca Juniors; places and points agree."
+19,Thierry Henry,France,Arsenal / Barcelona,7,mismatch,"Note (not a mismatch): within the tied group at 19th, RSSSF orders the tied players differently, and RSSSF prints Juan Román Riquelme's clubs as Boca Juniors / Villarreal against the governing source's Villarreal / Boca Juniors; places and points agree."
+19,Clarence Seedorf,Netherlands,Milan,7,mismatch,"Note (not a mismatch): within the tied group at 19th, RSSSF orders the tied players differently, and RSSSF prints Juan Román Riquelme's clubs as Boca Juniors / Villarreal against the governing source's Villarreal / Boca Juniors; places and points agree."
+24,Fabio Cannavaro,Italy,Real Madrid,5,confirmed,
+24,Michael Essien,Ghana,Chelsea,5,confirmed,
+26,Wayne Rooney,England,Manchester United,4,confirmed,
+27,Iker Casillas,Spain,Real Madrid,3,confirmed,
+27,Rogério Ceni,Brazil,São Paulo,3,confirmed,
+29,Younis Mahmoud,Iraq,Al-Gharafa,2,confirmed,
+30,Guillermo Ochoa,Mexico,América,1,confirmed,
+30,Dimitar Berbatov,Bulgaria,Tottenham Hotspur,1,confirmed,
+30,Samuel Eto'o,Cameroon,Barcelona,1,confirmed,
+30,Ryan Giggs,Wales,Manchester United,1,confirmed,
+30,Carlos Tevez,Argentina,West Ham United / Manchester United,1,confirmed,
+30,Robin van Persie,Netherlands,Arsenal,1,confirmed,
+36,Eric Abidal,France,Lyon / Barcelona,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,David Beckham,England,Real Madrid / LA Galaxy,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,Deco,Portugal,Barcelona,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,Mahamadou Diarra,Mali,Real Madrid,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,Diego,Brazil,Werder Bremen,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,Miroslav Klose,Germany,Werder Bremen / Bayern Munich,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,Florent Malouda,France,Lyon / Chelsea,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,Shunsuke Nakamura,Japan,Celtic,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,Ricardo Quaresma,Portugal,Porto,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,Raúl,Spain,Real Madrid,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,Paul Scholes,England,Manchester United,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,Luca Toni,Italy,Bayern Munich,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,Kolo Touré,Ivory Coast,Arsenal,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,Fernando Torres,Spain,Atlético Madrid / Liverpool,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."
+36,David Villa,Spain,Valencia,0,mismatch,"Note (not a mismatch): RSSSF lists the fifteen 0-point players as eligible players who received no votes, unranked; the governing source prints them tied 36th on 0 points. Points figure (0) agrees."

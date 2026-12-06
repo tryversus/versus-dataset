@@ -1,0 +1,15 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most goals in calendar year 2021 (men) | As of: 2021-12-31 | Board page: https://tryversus.io/leaderboards/calendar-year/goals/2021
+# Source: files/board-calendar-goals-2021.md | Data by Versus (tryversus.io), verified against two sources.
+rank,player,nation_club,goals,games,sourcing_state,variant_note
+1,Robert Lewandowski,Poland / Bayern Munich,69,59,confirmed,
+2,Kylian Mbappé,France / Paris Saint-Germain,51,67,mismatch,"Mbappé 51 — MISMATCH (adopted 51; the other figure is 52). IFFHS #2: league 24 + cup 9 + international club 10 + France 8 = 51. UEFA prints 51 in 67 games; Soccer365 prints 51 (43 club + 8 France) in 67 games. Against that, a pre-final ESPN count republished by Laitimes prints 52 — published before the year closed (the same piece still had Kane at 42 with matches unplayed) and contradicted by ESPN's own final list and by all three final enumerations. The board adopts 51 and carries the 52 here, per the MISMATCH rule."
+3,Erling Haaland,Norway / Borussia Dortmund,49,51,confirmed,
+=4,Cristiano Ronaldo,"Portugal / Juventus, Manchester United",47,65,confirmed,
+=4,Karim Benzema,France / Real Madrid,47,63,confirmed,
+=6,Harry Kane,England / Tottenham Hotspur,44,66,confirmed,
+=6,Gabriel Barbosa,Brazil / Flamengo,44,70,confirmed,
+8,Lionel Messi,"Argentina / Barcelona, Paris Saint-Germain",43,60,confirmed,
+9,Robert Mühren,"Netherlands / Cambuur, Volendam",42,45,confirmed,
+=10,Ayoub El Kaabi,"Morocco / Wydad Casablanca, Hatayspor",41,63,confirmed,
+=10,Dušan Vlahović,Serbia / Fiorentina,41,56,confirmed,

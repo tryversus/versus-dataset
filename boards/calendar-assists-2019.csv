@@ -1,0 +1,12 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most assists in calendar year 2019 (men) | As of: 2026-12-03 | Board page: https://tryversus.io/leaderboards/
+# Source: files/board-calendar-assists-2019.md | Data by Versus (tryversus.io), verified against two sources.
+rank,player,games,assists,sourcing_state,note
+1,Hakim Ziyech,,,cannot_verify,games: printed in packet as: no figure printed assists: NOT COVERED (no lineage prints a full-basis figure on the Opta standard)
+2,Dusan Tadic,,,cannot_verify,games: printed in packet as: no figure printed assists: NOT COVERED (no lineage prints a full-basis figure on the Opta standard)
+3,Lionel Messi,,,cannot_verify,games: printed in packet as: 58 [producer: CANNOT VERIFY] / checker: MISMATCH 58 / 48 assists: NOT COVERED (no lineage prints a full-basis figure on the Opta standard)
+4,Cristiano Ronaldo,50,,cannot_verify,assists: NOT COVERED (no lineage prints a full-basis figure on the Opta standard)
+5,Jadon Sancho,,,cannot_verify,games: printed in packet as: no figure printed assists: NOT COVERED (no lineage prints a full-basis figure on the Opta standard)
+5,Kevin De Bruyne,,,cannot_verify,games: printed in packet as: no figure printed assists: NOT COVERED (no lineage prints a full-basis figure on the Opta standard)
+5,Thomas Muller,,,cannot_verify,games: printed in packet as: no figure printed assists: NOT COVERED (no lineage prints a full-basis figure on the Opta standard)
+5,Trent Alexander-Arnold,,,cannot_verify,games: printed in packet as: no figure printed assists: NOT COVERED (no lineage prints a full-basis figure on the Opta standard)

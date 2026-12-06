@@ -1,0 +1,27 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2012 final standings (men) | As of: 2012 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2012
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2012.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Lionel Messi,Argentina,Barcelona,41.60%,confirmed,
+2,Cristiano Ronaldo,Portugal,Real Madrid,23.68%,confirmed,
+3,Andrés Iniesta,Spain,Barcelona,10.91%,confirmed,
+4,Xavi,Spain,Barcelona,4.08%,confirmed,
+5,Radamel Falcao,Colombia,Atlético Madrid,3.67%,confirmed,
+6,Iker Casillas,Spain,Real Madrid,3.18%,confirmed,
+7,Andrea Pirlo,Italy,Juventus,2.66%,confirmed,
+8,Didier Drogba,Ivory Coast,Chelsea / Shanghai Shenhua,2.60%,confirmed,
+9,Robin van Persie,Netherlands,Arsenal / Manchester United,1.45%,confirmed,
+10,Zlatan Ibrahimović,Sweden,Milan / Paris Saint-Germain,1.24%,confirmed,
+11,Xabi Alonso,Spain,Real Madrid,1.09%,confirmed,
+12,Yaya Touré,Ivory Coast,Manchester City,0.76%,confirmed,
+13,Neymar,Brazil,Santos,0.61%,confirmed,
+14,Mesut Özil,Germany,Real Madrid,0.41%,confirmed,
+15,Wayne Rooney,England,Manchester United,0.39%,confirmed,
+16,Gianluigi Buffon,Italy,Juventus,0.35%,confirmed,
+17,Sergio Agüero,Argentina,Manchester City,0.30%,confirmed,
+18,Sergio Ramos,Spain,Real Madrid,0.22%,confirmed,
+19,Manuel Neuer,Germany,Bayern Munich,0.21%,confirmed,
+20,Sergio Busquets,Spain,Barcelona,0.20%,confirmed,
+21,Gerard Piqué,Spain,Barcelona,0.11%,confirmed,
+22,Karim Benzema,France,Real Madrid,0.11%,confirmed,
+23,Mario Balotelli,Italy,Manchester City,0.07%,confirmed,

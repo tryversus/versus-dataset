@@ -1,0 +1,14 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Furthest goals of all time | As of: 2026-10-27 | Board page: https://tryversus.io/furthest-goals-of-all-time/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,distance,record_basis,detail,sourcing_state,note
+1,Leandro Requena,101m,Reported,Goalkeeper · Cobresal vs Colo-Colo · Chilean Primera División · 18 Mar 2023 TNT Sports Chile telemetry — not Guinness-certified.,reported,
+2,Tom King,96.01m,Certified,Goalkeeper · Cheltenham Town vs Newport County · EFL League Two · 19 Jan 2021 Guinness World Records — the certified world record.,certified_record,
+3,Tim Howard,92.2m,Reported,Goalkeeper · Everton vs Bolton Wanderers · Premier League · 4 Jan 2012 Opta tracking figure.,reported,
+4,Asmir Begović,91.9m,Certified,Goalkeeper · Stoke City vs Southampton · Premier League · 2 Nov 2013 Guinness-certified physical measurement — Opta's model lists 95.7m.,certified_record,
+5,Paul Robinson,84.7m,Reported,Goalkeeper · Tottenham Hotspur vs Watford · Premier League · 17 Mar 2007 Opta tracking figure.,reported,
+6,Moritz Stoppelkamp,82.3m,Measured,SC Paderborn 07 vs Hannover 96 · Bundesliga · 20 Sep 2014 Bundesliga record.,reported,
+7,Charlie Adam,63.9m,Reported,Stoke City vs Chelsea · Premier League · 4 Apr 2015 Opta tracking figure.,reported,
+8,Xabi Alonso,60.6m,Reported,Liverpool vs Newcastle United · Premier League · 20 Sep 2006 Opta tracking figure.,reported,
+9,Maynor Figueroa,60.5m,Reported,Stoke City vs Wigan Athletic · Premier League · 12 Dec 2009 Opta tracking figure.,reported,
+10,Jone Samuelsen,58.13m,Certified,Odd Grenland vs Tromsø IL · Norwegian Tippeligaen · 25 Sep 2011 Guinness World Records — the longest headed goal.,certified_record,

@@ -1,0 +1,14 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Regional kings | As of: 2026-11-26 | Board page: https://tryversus.io/most-regional-titles-national-teams/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,titles,detail,sourcing_state,note
+1,Uganda,15,15 CECAFA Cups,confirmed,
+2,Latvia,13,13 Baltic Cups,confirmed,
+3=,India,10,10 SAFF Championships,confirmed,
+3=,Lithuania,10,10 Baltic Cups,confirmed,
+3=,Zambia,10,7 COSAFA Cups · 3 CECAFA Cups,confirmed,
+6=,Costa Rica,8,8 Copa Centroamericanas,confirmed,
+6=,Trinidad and Tobago,8,8 Caribbean Cups,confirmed,
+8=,Kenya,7,7 CECAFA Cups,confirmed,
+8=,Thailand,7,7 AFF Championships,confirmed,
+8=,Zimbabwe,7,6 COSAFA Cups · 1 CECAFA Cup,confirmed,

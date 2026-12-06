@@ -1,0 +1,19 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most La Liga wins by a manager | As of: 2026-11-22 | Board page: https://tryversus.io/most-la-liga-wins-by-a-manager/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,nation,wins,games,sourcing_state,note
+1,Diego Simeone,Argentina,345,567,graded,
+2,Luis Aragones,Spain,344,756*,graded,
+3,Miguel Munoz,Spain,323,608,graded,
+4,Ernesto Valverde,Spain,278,595,graded,
+5,Manuel Pellegrini,Chile,273,573,graded,
+6,Javier Irureta,Spain,259,612,graded,
+7,Fernando Daucik,Slovakia,234,488,graded,
+8,Marcelino Garcia Toral,Spain,208,480,graded,
+9,Javier Clemente,Spain,205*,511,graded,
+10,Victor Fernandez,Spain,202*,544,graded,
+11,Helenio Herrera,Argentina,200,359,graded,
+11,John Toshack,Wales,200,480,graded,
+13,Unai Emery,Spain,190,410,graded,
+14,Joaquin Caparros,Spain,184,517,graded,
+15,Johan Cruyff,Netherlands,179,300,graded,

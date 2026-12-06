@@ -1,0 +1,30 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1958 final standings (men) | As of: 1958 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1958
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1958.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Raymond Kopa,France,Real Madrid,71,confirmed,
+2,Helmut Rahn,West Germany,Rot-Weiss Essen,40,confirmed,
+3,Just Fontaine,France,Stade Reims,23,confirmed,
+4,Kurt Hamrin,Sweden,Fiorentina,15,mismatch,"MISMATCH — Places 4/5, tied 15 points: governing (JSON / RSSSF ordering) Kurt Hamrin 4th and John Charles 5th; Wikipedia orders John Charles 4th with Kurt Hamrin also on 15 points, unplaced. Players, clubs and points agree; ordering of the tied players differs. Club-form variant (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): Kurt Hamrin (Fiorentina vs Padova / Fiorentina)."
+5,John Charles,Wales,Juventus,15,mismatch,"MISMATCH — Places 4/5, tied 15 points: governing (JSON / RSSSF ordering) Kurt Hamrin 4th and John Charles 5th; Wikipedia orders John Charles 4th with Kurt Hamrin also on 15 points, unplaced. Players, clubs and points agree; ordering of the tied players differs."
+6,Billy Wright,England,Wolverhampton Wanderers,9,confirmed,
+7,Johnny Haynes,England,Fulham,7,confirmed,
+8,Harry Gregg,Northern Ireland,Manchester United,6,confirmed,
+8,Nils Liedholm,Sweden,Milan,6,confirmed,
+8,Horst Szymaniak,West Germany,Wuppertaler SV,6,confirmed,
+11,Colin McDonald,England,Burnley,5,confirmed,
+12,Paco Gento,Spain,Real Madrid,4,confirmed,
+12,Gunnar Gren,Sweden,Örgryte,4,confirmed,
+14,Vujadin Boškov,Yugoslavia,Vojvodina,3,confirmed,
+14,Bengt Gustavsson,Sweden,Atalanta,3,confirmed,
+14,Valentin Ivanov,Soviet Union,Torpedo Moscow,3,confirmed,
+14,Luis Suárez,Spain,Barcelona,3,confirmed,
+14,Lev Yashin,Soviet Union,Dynamo Moscow,3,confirmed,
+19,Orvar Bergmark,Sweden,Örebro SK,2,confirmed,
+19,Danny Blanchflower,Northern Ireland,Tottenham Hotspur,2,confirmed,
+19,Ivan Kolev,Bulgaria,CDNA Sofia,2,confirmed,
+19,Bruno Nicolè,Italy,Juventus,2,confirmed,
+19,Ladislav Novák,Czechoslovakia,Dukla Prague,2,confirmed,
+19,Lennart Skoglund,Sweden,Inter Milan,2,confirmed,
+25,Giampiero Boniperti,Italy,Juventus,1,confirmed,
+25,Gerhard Hanappi,Austria,Rapid Wien,1,confirmed,

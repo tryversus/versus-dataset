@@ -1,0 +1,33 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1976 final standings (men) | As of: 1976 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1976
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1976.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Franz Beckenbauer,West Germany,Bayern Munich,91,confirmed,
+2,Rob Rensenbrink,Netherlands,Anderlecht,75,confirmed,
+3,Ivo Viktor,Czechoslovakia,Dukla Prague,52,confirmed,
+4,Kevin Keegan,England,Liverpool,32,confirmed,
+5,Michel Platini,France,Nancy,19,confirmed,
+6,Anton Ondruš,Czechoslovakia,Slovan Bratislava,16,confirmed,
+7,Johan Cruyff,Netherlands,Barcelona,12,confirmed,
+7,Ivan Ćurković,Yugoslavia,Saint-Étienne,12,confirmed,
+9,Rainer Bonhof,West Germany,Borussia Mönchengladbach,9,confirmed,
+9,Gerd Müller,West Germany,Bayern Munich,9,confirmed,
+9,Marián Masný,Czechoslovakia,Slovan Bratislava,9,confirmed,
+12,Franco Causio,Italy,Juventus,7,confirmed,
+13,Berti Vogts,West Germany,Borussia Mönchengladbach,6,confirmed,
+14,Tibor Nyilasi,Hungary,Ferencváros,5,confirmed,
+15,Roberto Bettega,Italy,Juventus,4,confirmed,
+15,Jürgen Croy,East Germany,Sachsenring Zwickau,4,confirmed,
+15,Dudu Georgescu,Romania,Dinamo București,4,confirmed,
+15,Jaroslav Pollák,Czechoslovakia,VSS Košice,4,confirmed,
+19,Oleg Blokhin,Soviet Union,Dinamo Kyiv,3,confirmed,
+19,Joachim Streich,East Germany,1. FC Magdeburg,3,confirmed,
+21,Gérard Janvion,France,Saint-Étienne,2,confirmed,
+21,Dieter Müller,West Germany,1. FC Köln,2,confirmed,
+21,Dominique Rocheteau,France,Saint-Étienne,2,confirmed,
+21,Santillana,Spain,Real Madrid,2,confirmed,
+21,Benny Wendt,Sweden,Tennis Borussia Berlin,2,confirmed,
+26,Dominique Bathenay,France,Saint-Étienne,1,confirmed,
+26,Jupp Heynckes,West Germany,Borussia Mönchengladbach,1,confirmed,
+26,Ali Kemal,Turkey,Trabzonspor,1,mismatch,"MISMATCH — Place 26, Ali Kemal, Player name: Wikipedia (governing) prints ""Ali Kemal""; RSSSF prints ""Ali Cemal"". Club (Trabzonspor), nationality (Turkey) and points (1) agree."
+26,Dino Zoff,Italy,Juventus,1,confirmed,

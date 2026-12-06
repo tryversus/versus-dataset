@@ -1,0 +1,38 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1967 final standings (men) | As of: 1967 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1967
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1967.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Flórián Albert,Hungary,Ferencváros,68,confirmed,
+2,Bobby Charlton,England,Manchester United,40,confirmed,
+3,Jimmy Johnstone,Scotland,Celtic,39,confirmed,
+4,Franz Beckenbauer,West Germany,Bayern Munich,37,confirmed,
+5,Eusébio,Portugal,Benfica,26,confirmed,
+6,Tommy Gemmell,Scotland,Celtic,21,confirmed,
+7,Gerd Müller,West Germany,Bayern Munich,19,contested,"MISMATCH / CONTESTED — Place 7, Gerd Müller, Points and Place: Wikipedia (governing) prints Müller 7th on 19 points; RSSSF's recount prints Müller tied 7th on 18 points, while noting France Football itself reports Müller with 19 points, agreeing with Wikipedia. MISMATCH — Place 8, George Best, Place: Wikipedia (governing) prints Best 8th on 18 points; RSSSF prints Best tied 7th on 18 points (consequence of its Müller recount above). Points (18), club (Manchester United) and nationality (Northern Ireland) agree."
+8,George Best,Northern Ireland,Manchester United,18,mismatch,"MISMATCH — Place 8, George Best, Place: Wikipedia (governing) prints Best 8th on 18 points; RSSSF prints Best tied 7th on 18 points (consequence of its Müller recount above). Points (18), club (Manchester United) and nationality (Northern Ireland) agree."
+9,Igor Chislenko,Soviet Union,Dynamo Moscow,9,mismatch,"MISMATCH — Place 9, Igor Chislenko, Club: Wikipedia (governing) prints ""Dynamo Moscow""; RSSSF prints ""Torpedo Moskva"". Nationality (Soviet Union), place (9th) and points (9) agree."
+10,János Farkas,Hungary,Vasas,8,confirmed,
+10,Sandro Mazzola,Italy,Internazionale,8,confirmed,
+10,Pirri,Spain,Real Madrid,8,confirmed,
+13,Luigi Riva,Italy,Cagliari,6,confirmed,
+13,Eduard Streltsov,Soviet Union,Torpedo Moscow,6,confirmed,
+15,Anatoliy Byshovets,Soviet Union,Dynamo Kyiv,5,confirmed,
+16,Alan Ball,England,Everton,4,confirmed,
+16,Helmut Haller,West Germany,Bologna,4,confirmed,
+16,Włodzimierz Lubański,Poland,Górnik Zabrze,4,confirmed,
+16,Gianni Rivera,Italy,Milan,4,confirmed,
+20,Zvezdan Čebinac,Yugoslavia,PSV Eindhoven / 1. FC Nürnberg,3,mismatch,"MISMATCH — Place 20, Wolfgang Overath, Club: Wikipedia (governing) prints ""1. FC Köln""; RSSSF prints ""Munich 1860"". Nationality (West Germany), place (tied 20th) and points (3) agree."
+20,Giacinto Facchetti,Italy,Internazionale,3,mismatch,"MISMATCH — Place 20, Wolfgang Overath, Club: Wikipedia (governing) prints ""1. FC Köln""; RSSSF prints ""Munich 1860"". Nationality (West Germany), place (tied 20th) and points (3) agree."
+20,Geoff Hurst,England,West Ham United,3,mismatch,"MISMATCH — Place 20, Wolfgang Overath, Club: Wikipedia (governing) prints ""1. FC Köln""; RSSSF prints ""Munich 1860"". Nationality (West Germany), place (tied 20th) and points (3) agree."
+20,Wolfgang Overath,West Germany,1. FC Köln,3,mismatch,"MISMATCH — Place 20, Wolfgang Overath, Club: Wikipedia (governing) prints ""1. FC Köln""; RSSSF prints ""Munich 1860"". Nationality (West Germany), place (tied 20th) and points (3) agree."
+20,Paul Van Himst,Belgium,Anderlecht,3,mismatch,"MISMATCH — Place 20, Wolfgang Overath, Club: Wikipedia (governing) prints ""1. FC Köln""; RSSSF prints ""Munich 1860"". Nationality (West Germany), place (tied 20th) and points (3) agree."
+25,Nikola Kotkov,Bulgaria,Lokomotiv Sofia,2,mismatch,"MISMATCH — Place 25, Valery Voronin / Jimmy Greaves, Player: Wikipedia (governing, following the France Football printed edition) lists Valery Voronin (Soviet Union, Torpedo Moscow) tied 25th on 2 points and does not list Greaves; RSSSF lists Jimmy Greaves tied 25th on 2 points instead, noting the printed edition lists Voronin on 2 points although no jury voted for him, and that Greaves, absent from the printed edition, received 2 points from the Yugoslav jury."
+25,Valery Voronin,Soviet Union,Torpedo Moscow,2,mismatch,"MISMATCH — Place 25, Valery Voronin / Jimmy Greaves, Player: Wikipedia (governing, following the France Football printed edition) lists Valery Voronin (Soviet Union, Torpedo Moscow) tied 25th on 2 points and does not list Greaves; RSSSF lists Jimmy Greaves tied 25th on 2 points instead, noting the printed edition lists Voronin on 2 points although no jury voted for him, and that Greaves, absent from the printed edition, received 2 points from the Yugoslav jury."
+27,José Augusto,Portugal,Benfica,1,mismatch,"MISMATCH — Place 27, Louis Pilot, Club: Wikipedia (governing) prints ""Standard Liège""; RSSSF prints ""Anderlecht"". Nationality (Luxembourg), place (tied 27th) and points (1) agree."
+27,Johnny Bjerregaard,Denmark,Rapid Wien,1,mismatch,"MISMATCH — Place 27, Louis Pilot, Club: Wikipedia (governing) prints ""Standard Liège""; RSSSF prints ""Anderlecht"". Nationality (Luxembourg), place (tied 27th) and points (1) agree."
+27,Néstor Combin,France,Torino,1,mismatch,"MISMATCH — Place 27, Louis Pilot, Club: Wikipedia (governing) prints ""Standard Liège""; RSSSF prints ""Anderlecht"". Nationality (Luxembourg), place (tied 27th) and points (1) agree."
+27,Johan Cruyff,Netherlands,Ajax,1,mismatch,"MISMATCH — Place 27, Louis Pilot, Club: Wikipedia (governing) prints ""Standard Liège""; RSSSF prints ""Anderlecht"". Nationality (Luxembourg), place (tied 27th) and points (1) agree."
+27,Pedro de Felipe,Spain,Real Madrid,1,mismatch,"MISMATCH — Place 27, Louis Pilot, Club: Wikipedia (governing) prints ""Standard Liège""; RSSSF prints ""Anderlecht"". Nationality (Luxembourg), place (tied 27th) and points (1) agree."
+27,Louis Pilot,Luxembourg,Standard Liège,1,mismatch,"MISMATCH — Place 27, Louis Pilot, Club: Wikipedia (governing) prints ""Standard Liège""; RSSSF prints ""Anderlecht"". Nationality (Luxembourg), place (tied 27th) and points (1) agree."
+27,Ove Kindvall,Sweden,Feyenoord,1,mismatch,"MISMATCH — Place 27, Louis Pilot, Club: Wikipedia (governing) prints ""Standard Liège""; RSSSF prints ""Anderlecht"". Nationality (Luxembourg), place (tied 27th) and points (1) agree."
+27,Zygfryd Szołtysik,Poland,Górnik Zabrze,1,mismatch,"MISMATCH — Place 27, Louis Pilot, Club: Wikipedia (governing) prints ""Standard Liège""; RSSSF prints ""Anderlecht"". Nationality (Luxembourg), place (tied 27th) and points (1) agree."

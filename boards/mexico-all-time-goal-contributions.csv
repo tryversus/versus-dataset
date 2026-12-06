@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Mexico all-time goal contributions (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/mexico-all-time-goal-contributions/
+# Source: files/board-mexico-all-time-goal-contributions.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,goals,goals_variant,assists,assists_sourcing,goal_contributions,sourcing_state,note
+confirmed,1,Chicharito,109,,52,,,,,confirmed,"assists: [SINGLE-SOURCE LABELLED] 13, TM only (founder ruling 2026-12-03). goal_contributions: [SINGLE-SOURCE LABELLED] 65 (52 + 13), TM G+A column."
+confirmed,2,Raúl Jiménez,130,128,48,47,,,,confirmed,"games: both figures carried (130 / 128) goals: both figures carried (48 / 47) assists: [SINGLE-SOURCE LABELLED] 16, TM only. goal_contributions: [SINGLE-SOURCE LABELLED] 64 (48 + 16), TM G+A column. The goals split sits on the goals cell and is not blende"
+confirmed,3,Andrés Guardado,182,180,28,,,,,confirmed,"games: both figures carried (182 / 180) assists: [SINGLE-SOURCE LABELLED] 31, TM only. goal_contributions: [SINGLE-SOURCE LABELLED] 59 (28 + 31), TM G+A column."
+confirmed,4,Cuauhtémoc Blanco,120,119,39,38,,,,confirmed,"games: both figures carried (120 / 119) goals: both figures carried (39 / 38) assists: [SINGLE-SOURCE LABELLED] 15, TM only. goal_contributions: [SINGLE-SOURCE LABELLED] 54 (39 + 15), TM G+A column. The goals split sits on the goals cell."
+confirmed,5,Jared Borgetti,89,,46,,,,,confirmed,"assists: [SINGLE-SOURCE LABELLED] 2, TM only. goal_contributions: [SINGLE-SOURCE LABELLED] 48 (46 + 2), TM G+A column."
+confirmed,6,Giovani dos Santos,,,,,,,,confirmed,"identity cannot verify (packet label) games: . TM prints 107 apps only; no second lineage prints the cell. goals: . TM prints 19 only; no second lineage prints the cell. The P1 and P2 top-10 prints do not reach him. assists: [SINGLE-SOURCE LABELLED] 23, TM only (founder ruling 2026-12-03). Identity is not yet second-lineage confirmed goal_contributions: [SINGLE-SOURCE LABELLED] 42 (19 + 23), TM G+A column. The goals leg has no second-lineage cross-check and the"
+confirmed,7,Luis Hernández,84,3,35,,3,single_source_labelled,38,confirmed,games: both figures carried (84 / 3)
+confirmed,8,Zaguinho,82,3,30,,6,single_source_labelled,36,confirmed,games: both figures carried (82 / 3)
+confirmed,9,Carlos Hermosillo,79,3,32,3,3,single_source_labelled,35,confirmed,games: both figures carried (79 / 3) goals: both figures carried (32 / 3)
+confirmed,10,Oribe Peralta,,,,,9,single_source_labelled,34,confirmed,identity cannot verify (packet label) games: 67. T (Print 3) only; no R print carries this cell. goals: 25. T (Print 3) only; no second lineage in the pack.
+confirmed,11,Hirving Lozano,,,18,,12,single_source_labelled,30,confirmed,"games: 76, Transfermarkt detailed record only (compiled lineage); no second source in the pack prints his caps."
+confirmed,12,Luis García,77,,28,,1,single_source_labelled,29,confirmed,

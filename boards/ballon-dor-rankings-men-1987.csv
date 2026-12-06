@@ -1,0 +1,38 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1987 final standings (men) | As of: 1987 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1987
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1987.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Ruud Gullit,Netherlands,Milan,106,confirmed,
+2,Paulo Futre,Portugal,Atlético Madrid,91,mismatch,"MISMATCH (club, 2nd, Paulo Futre): podium-layer JSON carries Atlético Madrid only (the RSSSF figure); the Wikipedia 1987 article lists his club(s) as Porto / Atlético Madrid. Player, place and points (91) agree. Governing row carries the JSON figure, Atlético Madrid."
+3,Emilio Butragueño,Spain,Real Madrid,61,confirmed,
+4,Míchel,Spain,Real Madrid,29,confirmed,
+5,Gary Lineker,England,Barcelona,13,confirmed,
+6,John Barnes,England,Liverpool,10,confirmed,
+6,Marco van Basten,Netherlands,Milan,10,confirmed,
+8,Gianluca Vialli,Italy,Sampdoria,9,confirmed,
+9,Bryan Robson,England,Manchester United,7,confirmed,
+10,Klaus Allofs,West Germany,Marseille,6,confirmed,
+10,Glenn Hysén,Sweden,Fiorentina,6,confirmed,
+12,Manuel Amoros,France,Monaco,5,confirmed,
+12,Lothar Matthäus,West Germany,Bayern Munich,5,confirmed,
+14,Mark Hateley,England,Monaco,4,confirmed,
+14,Toni Polster,Austria,Torino,4,confirmed,
+14,Ian Rush,Wales,Juventus,4,confirmed,
+17,Pierre Littbarski,West Germany,1. FC Köln,3,confirmed,
+17,Paul McGrath,Republic of Ireland,Manchester United,3,confirmed,
+17,Jean-Marie Pfaff,Belgium,Bayern Munich,3,confirmed,
+17,Oleksandr Zavarov,Soviet Union,Dynamo Kyiv,3,confirmed,
+21,Peter Beardsley,England,Liverpool,2,mismatch,"MISMATCH (club, 21st, Rodion Cămătaru): governing source Wikipedia prints Dinamo București; cross-check RSSSF europa-poy87 prints Steaua Bucuresti. Player, place and points (2) agree. Governing row carries the Wikipedia figure, Dinamo București."
+21,Józef Młynarczyk,Poland,Porto,2,mismatch,"MISMATCH (club, 21st, Rodion Cămătaru): governing source Wikipedia prints Dinamo București; cross-check RSSSF europa-poy87 prints Steaua Bucuresti. Player, place and points (2) agree. Governing row carries the Wikipedia figure, Dinamo București."
+21,Rinat Dasayev,Soviet Union,Spartak Moscow,2,mismatch,"MISMATCH (club, 21st, Rodion Cămătaru): governing source Wikipedia prints Dinamo București; cross-check RSSSF europa-poy87 prints Steaua Bucuresti. Player, place and points (2) agree. Governing row carries the Wikipedia figure, Dinamo București."
+21,Preben Elkjær,Denmark,Hellas Verona,2,mismatch,"MISMATCH (club, 21st, Rodion Cămătaru): governing source Wikipedia prints Dinamo București; cross-check RSSSF europa-poy87 prints Steaua Bucuresti. Player, place and points (2) agree. Governing row carries the Wikipedia figure, Dinamo București."
+21,Gheorghe Hagi,Romania,Steaua București,2,mismatch,"MISMATCH (club, 21st, Rodion Cămătaru): governing source Wikipedia prints Dinamo București; cross-check RSSSF europa-poy87 prints Steaua Bucuresti. Player, place and points (2) agree. Governing row carries the Wikipedia figure, Dinamo București."
+21,Heinz Hermann,Switzerland,Neuchâtel Xamax,2,mismatch,"MISMATCH (club, 21st, Rodion Cămătaru): governing source Wikipedia prints Dinamo București; cross-check RSSSF europa-poy87 prints Steaua Bucuresti. Player, place and points (2) agree. Governing row carries the Wikipedia figure, Dinamo București."
+21,Ally McCoist,Scotland,Rangers,2,mismatch,"MISMATCH (club, 21st, Rodion Cămătaru): governing source Wikipedia prints Dinamo București; cross-check RSSSF europa-poy87 prints Steaua Bucuresti. Player, place and points (2) agree. Governing row carries the Wikipedia figure, Dinamo București."
+21,Rodion Cămătaru,Romania,Dinamo București,2,mismatch,"MISMATCH (club, 21st, Rodion Cămătaru): governing source Wikipedia prints Dinamo București; cross-check RSSSF europa-poy87 prints Steaua Bucuresti. Player, place and points (2) agree. Governing row carries the Wikipedia figure, Dinamo București."
+21,Peter Shilton,England,Derby County,2,mismatch,"MISMATCH (club, 21st, Rodion Cămătaru): governing source Wikipedia prints Dinamo București; cross-check RSSSF europa-poy87 prints Steaua Bucuresti. Player, place and points (2) agree. Governing row carries the Wikipedia figure, Dinamo București."
+30,Alessandro Altobelli,Italy,Internazionale,1,confirmed,
+30,Glenn Hoddle,England,Monaco,1,confirmed,
+30,Sokol Kushta,Albania,Flamurtari,1,confirmed,
+30,Dimitris Saravakos,Greece,Panathinaikos,1,confirmed,
+30,Rudi Völler,West Germany,Roma,1,confirmed,

@@ -1,0 +1,27 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2011 final standings (men) | As of: 2011 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2011
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2011.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Lionel Messi,Argentina,Barcelona,47.88%,confirmed,
+2,Cristiano Ronaldo,Portugal,Real Madrid,21.60%,confirmed,
+3,Xavi,Spain,Barcelona,9.23%,confirmed,
+4,Andrés Iniesta,Spain,Barcelona,6.01%,confirmed,
+5,Wayne Rooney,England,Manchester United,2.31%,confirmed,
+6,Luis Suárez,Uruguay,Ajax / Liverpool,1.48%,confirmed,
+7,Diego Forlán,Uruguay,Atlético Madrid / Internazionale,1.43%,confirmed,
+8,Samuel Eto'o,Cameroon,Internazionale / Anzhi Makhachkala,1.34%,confirmed,
+9,Iker Casillas,Spain,Real Madrid,1.29%,confirmed,
+10,Neymar,Brazil,Santos,1.12%,confirmed,
+11,Mesut Özil,Germany,Real Madrid,0.76%,confirmed,
+12,Wesley Sneijder,Netherlands,Internazionale,0.72%,confirmed,
+13,Thomas Müller,Germany,Bayern Munich,0.64%,confirmed,
+14,David Villa,Spain,Barcelona,0.53%,confirmed,
+15,Bastian Schweinsteiger,Germany,Bayern Munich,0.50%,confirmed,
+16,Xabi Alonso,Spain,Real Madrid,0.48%,confirmed,
+17,Sergio Agüero,Argentina,Atlético Madrid / Manchester City,0.48%,confirmed,
+18,Eric Abidal,France,Barcelona,0.36%,confirmed,
+19,Dani Alves,Brazil,Barcelona,0.34%,confirmed,
+20,Karim Benzema,France,Real Madrid,0.34%,confirmed,
+21,Cesc Fàbregas,Spain,Arsenal / Barcelona,0.29%,confirmed,
+22,Nani,Portugal,Manchester United,0.26%,confirmed,
+23,Gerard Piqué,Spain,Barcelona,0.22%,confirmed,

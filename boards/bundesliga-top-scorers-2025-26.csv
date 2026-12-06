@@ -1,0 +1,23 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Bundesliga top scorers 2025/26 (closed season) | As of: 2026-12-03 | Board page: https://tryversus.io/bundesliga-top-scorers-2025-26
+# Source: files/board-bundesliga-top-scorers-2025-26.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,club,games,goals,sourcing_state,note
+confirmed,1,Harry Kane,,31,36,confirmed,club: FC Bayern Munich
+confirmed,2,Deniz Undav,,29,19,confirmed,club: VfB Stuttgart
+confirmed,3,Serhou Guirassy,,33,17,confirmed,club: Borussia Dortmund
+confirmed,4,Patrik Schick,,28,16,confirmed,club: Bayer 04 Leverkusen
+confirmed,5,Michael Olise,,32,15,confirmed,club: FC Bayern Munich
+confirmed,6,Luis Díaz,,32,15,confirmed,club: FC Bayern Munich
+confirmed,7,Andrej Kramarić,,34,14,confirmed,club: TSG 1899 Hoffenheim
+confirmed,8,Christoph Baumgartner,,33,13,confirmed,club: RB Leipzig
+confirmed,9,Said El Mala,,34,13,confirmed,club: 1. FC Köln
+confirmed,10,Haris Tabaković,,32,13,confirmed,club: Borussia Mönchengladbach
+confirmed,11,Jonathan Burkardt,,22,13,confirmed,club: Eintracht Frankfurt
+confirmed,12,Yan Diomande,,33,12,confirmed,club: RB Leipzig
+confirmed,13,Ermedin Demirovic,,25,12,confirmed,club: VfB Stuttgart
+confirmed,14,Nadiem Amiri,,26,12,confirmed,club: 1. FSV Mainz 05
+confirmed,15,Igor Matanovic,,31,11,confirmed,club: SC Freiburg
+confirmed,16,Fisnik Asllani,,33,10,confirmed,club: TSG 1899 Hoffenheim
+confirmed,17,Jens Stage,,29,10,confirmed,club: SV Werder Bremen
+confirmed,18,Maximilian Beier,,32,9,confirmed,club: Borussia Dortmund
+confirmed,19,Rômulo,,30,9,confirmed,club: RB Leipzig

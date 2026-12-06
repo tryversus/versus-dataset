@@ -1,0 +1,15 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ligue 1 all-time scorers | As of: 2026-10-27 | Board page: https://tryversus.io/ligue-1-all-time-scorers/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,goals,games,sourcing_state,note
+1,Delio Onnis,299,449,confirmed,
+2,Bernard Lacombe,255,497,confirmed,
+3,Hervé Revelli,216,389,confirmed,
+4,Roger Courtois,210,,confirmed,Held in the league packet (games and goals-per-game held; his 210 goals ship); ships blank.
+5,Thadée Cisowski,206,286,confirmed,
+6,Roger Piantoni,203,394,confirmed,
+7,Kylian Mbappé,191,246,confirmed,
+8,Joseph Ujlaki,190,438,confirmed,
+9,Fleury Di Nallo,187,425,confirmed,
+10,Carlos Bianchi,179,220,confirmed,
+10=,Gunnar Andersson,179,234,confirmed,

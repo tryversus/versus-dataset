@@ -1,0 +1,34 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1978 final standings (men) | As of: 1978 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1978
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1978.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Kevin Keegan,England,Hamburger SV,87,confirmed,
+2,Hans Krankl,Austria,Barcelona,81,confirmed,
+3,Rob Rensenbrink,Netherlands,Anderlecht,50,confirmed,
+4,Roberto Bettega,Italy,Juventus,28,confirmed,
+5,Paolo Rossi,Italy,Lanerossi Vicenza,23,confirmed,
+6,Ronnie Hellström,Sweden,Kaiserslautern,20,confirmed,
+6,Ruud Krol,Netherlands,Ajax,20,confirmed,
+8,Kenny Dalglish,Scotland,Liverpool,10,confirmed,
+8,Allan Simonsen,Denmark,Borussia Mönchengladbach,10,confirmed,
+10,Peter Shilton,England,Nottingham Forest,9,confirmed,
+11,Arie Haan,Netherlands,Anderlecht,7,confirmed,
+12,René van de Kerkhof,Netherlands,PSV Eindhoven,6,confirmed,
+13,Antonio Cabrini,Italy,Juventus,5,confirmed,
+13,Willy van de Kerkhof,Netherlands,PSV Eindhoven,5,confirmed,
+15,Johan Cruyff,Netherlands,Barcelona,4,confirmed,
+15,Graeme Souness,Scotland,Liverpool,4,confirmed,
+15,Zdeněk Nehoda,Czechoslovakia,Dukla Prague,4,confirmed,
+18,Marián Masný,Czechoslovakia,Slovan Bratislava,3,confirmed,
+19,Archie Gemmill,Scotland,Nottingham Forest,2,confirmed,
+19,Marius Trésor,France,Marseille,2,confirmed,
+21,João Alves,Portugal,Benfica,1,mismatch,"MISMATCH — Place 21, Zbigniew Boniek, Club: table prints Widzew Łódź (Wikipedia, governing); RSSSF prints Stal Mielec. Place (21st) and points (1) agree in both sources."
+21,Rainer Bonhof,West Germany,Valencia,1,mismatch,"MISMATCH — Place 21, Zbigniew Boniek, Club: table prints Widzew Łódź (Wikipedia, governing); RSSSF prints Stal Mielec. Place (21st) and points (1) agree in both sources."
+21,Zbigniew Boniek,Poland,Widzew Łódź,1,mismatch,"MISMATCH — Place 21, Zbigniew Boniek, Club: table prints Widzew Łódź (Wikipedia, governing); RSSSF prints Stal Mielec. Place (21st) and points (1) agree in both sources."
+21,Franco Causio,Italy,Juventus,1,mismatch,"MISMATCH — Place 21, Zbigniew Boniek, Club: table prints Widzew Łódź (Wikipedia, governing); RSSSF prints Stal Mielec. Place (21st) and points (1) agree in both sources."
+21,Hansi Müller,West Germany,VfB Stuttgart,1,mismatch,"MISMATCH — Place 21, Zbigniew Boniek, Club: table prints Widzew Łódź (Wikipedia, governing); RSSSF prints Stal Mielec. Place (21st) and points (1) agree in both sources."
+21,Johan Neeskens,Netherlands,Barcelona,1,mismatch,"MISMATCH — Place 21, Zbigniew Boniek, Club: table prints Widzew Łódź (Wikipedia, governing); RSSSF prints Stal Mielec. Place (21st) and points (1) agree in both sources."
+21,Michel Platini,France,Nancy,1,mismatch,"MISMATCH — Place 21, Zbigniew Boniek, Club: table prints Widzew Łódź (Wikipedia, governing); RSSSF prints Stal Mielec. Place (21st) and points (1) agree in both sources."
+21,Karl-Heinz Rummenigge,West Germany,Bayern Munich,1,mismatch,"MISMATCH — Place 21, Zbigniew Boniek, Club: table prints Widzew Łódź (Wikipedia, governing); RSSSF prints Stal Mielec. Place (21st) and points (1) agree in both sources."
+21,Didier Six,France,Marseille,1,mismatch,"MISMATCH — Place 21, Zbigniew Boniek, Club: table prints Widzew Łódź (Wikipedia, governing); RSSSF prints Stal Mielec. Place (21st) and points (1) agree in both sources."
+21,François Van der Elst,Belgium,Anderlecht,1,mismatch,"MISMATCH — Place 21, Zbigniew Boniek, Club: table prints Widzew Łódź (Wikipedia, governing); RSSSF prints Stal Mielec. Place (21st) and points (1) agree in both sources."

@@ -1,0 +1,15 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most World Cup goals | As of: 2026-10-27 | Board page: https://tryversus.io/most-world-cup-goals-national-teams/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,goals,tournament_appearances,matches,sourcing_state,note
+1,Brazil,247,23,119,confirmed,
+2,Germany,243,21,116,confirmed,
+3,Argentina,171,19,96,confirmed,
+4,France,156,17,81,confirmed,
+5,Italy,128,18,83,confirmed,
+6,England,124,17,82,confirmed,
+7,Spain,122,17,75,confirmed,
+8,Netherlands,107,12,59,confirmed,
+9,Uruguay,92,15,62,confirmed,
+10=,Hungary,87,9,32,confirmed,
+10=,Sweden,87,13,55,confirmed,

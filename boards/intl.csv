@@ -1,0 +1,14 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most International Goals — Men, All-Time | As of: 2026-11-26 | Board page: https://tryversus.io/most-international-goals/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,goals,games,sourcing_state,note
+1,Cristiano Ronaldo,146,234,confirmed,
+2,Lionel Messi,126,208,confirmed,
+3,Ali Daei,108,148,confirmed,
+4,Sunil Chhetri,95,157,confirmed,
+5,Romelu Lukaku,94,135,confirmed,"FIFA initially declined to recognise the May 2014 Luxembourg friendly (Belgium used more than the permitted number of substitutes), in which Lukaku scored a hat-trick. UEFA's official scorers list and the current all-time list both carry Lukaku on 94 in 135 including those goals, so the board ships 94. On the strictest reading (91) he would fall to joint 7th — flagged here so the basis decision is visible, not buried."
+6,Harry Kane,93,127,confirmed,
+7,Robert Lewandowski,92,172,confirmed,
+8,Mokhtar Dahari,89,142,confirmed,
+9,Ali Mabkhout,85,115,confirmed,
+10,Ferenc Puskás,84,89,confirmed,"84 goals in 85 Hungary appearances; also 4 caps, 0 goals, for Spain (1961-62). Caps column is the combined 89 carried by all chains."

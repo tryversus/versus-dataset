@@ -1,0 +1,28 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most Indonesian League Titles by Club | As of: 2026-11-29 | Board page: https://tryversus.io/leaderboards/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,titles,detail,sourcing_state,note
+1,Persija Jakarta,11,1931 · 1933 · 1934 · 1938 · 1953–54 · 1962–64 · 1971–73 · 1973–75 · 1978–79 · 2001 · 2018,confirmed,
+2,Persib Bandung,10,1936–37 · 1959–61 · 1986 · 1989–90 · 1993–94 · 1994–95 · 2014 · 2023–24 · 2024–25 · 2025–26,confirmed,
+3=,Persis Solo,7,1935 · 1936 · 1939 · 1940 · 1941 · 1942 · 1943,confirmed,
+3=,PSM Makassar,7,1955–57 · 1957–59 · 1964–65 · 1965–66 · 1991–92 · 1999–2000 · 2022–23,confirmed,
+5,Persebaya Surabaya,6,1951 · 1952 · 1975–78 · 1987–88 · 1996–97 · 2004,confirmed,
+6,PSMS Medan,5,1966–67 · 1969–71 · 1973–75 · 1983 · 1985,confirmed,
+7,Persipura Jayapura,4,2005 · 2008–09 · 2010–11 · 2013,confirmed,
+8=,NIAC Mitra,3,1980–82 · 1982–83 · 1987–88,confirmed,
+8=,Pelita Jaya,3,1988–89 · 1990 · 1993–94,confirmed,
+10=,Arema,2,1992–93 · 2009–10,confirmed,
+10=,Bali United,2,2019 · 2021–22,confirmed,
+10=,Krama Yudha Tiga Berlian,2,1985 · 1986–87,confirmed,
+10=,Persik Kediri,2,2003 · 2006,confirmed,
+10=,PSIS Semarang,2,1986–87 · 1998–99,confirmed,
+10=,Sriwijaya,2,2007 · 2011–12,confirmed,
+10=,Yanita Utama,2,1983–84 · 1984,confirmed,
+17=,Arseto,1,1990–92,confirmed,
+17=,Bandung Raya,1,1995–96,confirmed,
+17=,Bhayangkara,1,2017,confirmed,
+17=,Persiraja Banda Aceh,1,1980,confirmed,
+17=,Petrokimia Putra,1,2002,confirmed,
+17=,PSIM Yogyakarta,1,1932,confirmed,
+17=,Semen Padang,1,2011–12,confirmed,
+17=,Warna Agung,1,1979–80,confirmed,

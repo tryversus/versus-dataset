@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Saudi Arabia all-time goal contributions (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/saudi-arabia-all-time-goal-contributions/
+# Source: files/board-saudi-arabia-all-time-goal-contributions.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,goals,goals_variant,assists,assists_sourcing,goal_contributions,sourcing_state,note
+confirmed,1,Sami Al-Jaber,156,118,46,41,22,single_source_labelled,63,confirmed,games: both figures carried (156 / 118) goals: both figures carried (46 / 41)
+confirmed,2,Majed Abdullah,117,116,72,45,6,single_source_labelled,51,confirmed,games: both figures carried (117 / 116) goals: both figures carried (72 / 45)
+confirmed,3,Yasser Al-Qahtani,108,92,42,39,11,single_source_labelled,50,confirmed,games: both figures carried (108 / 92) goals: both figures carried (42 / 39)
+confirmed,4,Salem Al-Dawsari,114,110,27,26,13,single_source_labelled,39,confirmed,games: both figures carried (114 / 110) goals: both figures carried (27 / 26)
+confirmed,5,Mohammad Al-Shalhoub,118,94,19,17,21,single_source_labelled,38,confirmed,games: both figures carried (118 / 94) goals: both figures carried (19 / 17)
+confirmed,6,Obeid Al-Dosari,94,63,41,31,4,single_source_labelled,35,confirmed,games: both figures carried (94 / 63) goals: both figures carried (41 / 31)
+confirmed,7,Talal Al-Meshal,60,49,32,27,3,single_source_labelled,30,confirmed,games: both figures carried (60 / 49) goals: both figures carried (32 / 27)
+confirmed,8,Fahad Al-Mehallel,87,61,26,19,11,single_source_labelled,30,confirmed,games: both figures carried (87 / 61) goals: both figures carried (26 / 19)
+confirmed,9,Khalid Massad,,,,,9,single_source_labelled,29,confirmed,"identity cannot verify (packet label) games: , only Print 3 (Transfermarkt compiled lineage) prints 79; no second print goals: , only Print 3 (Transfermarkt compiled lineage) prints 20; no second print for cross-check"
+confirmed,10,Mohammed Al-Sahlawi,42,39,28,23,6,single_source_labelled,29,confirmed,games: both figures carried (42 / 39) goals: both figures carried (28 / 23)
+confirmed,11,Taiseer Al-Jassam,134,107,19,15,12,single_source_labelled,27,confirmed,identity cannot verify (packet label) games: both figures carried (134 / 107) goals: both figures carried (19 / 15)
+confirmed,12,Ibrahim Suwayed,,,,,8,single_source_labelled,25,confirmed,"identity cannot verify (packet label) games: , only Print 3 (Transfermarkt compiled lineage) prints 64; no second print goals: , only Print 3 (Transfermarkt compiled lineage) prints 17; no second print for cross-check"

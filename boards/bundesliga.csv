@@ -1,0 +1,14 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Bundesliga all-time scorers | As of: 2026-10-27 | Board page: https://tryversus.io/bundesliga-all-time-scorers/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,goals,games,sourcing_state,note
+1,Gerd Müller,365,427,confirmed,
+2,Robert Lewandowski,312,384,confirmed,
+3,Klaus Fischer,268,535,confirmed,
+4,Jupp Heynckes,220,369,confirmed,
+5,Manfred Burgsmüller,213,447,confirmed,
+6,Claudio Pizarro,197,490,confirmed,
+7,Ulf Kirsten,,350,confirmed,"Contested in the league packet (181 vs 182); the store holds the cell blank and it ships blank, never picked."
+8,Stefan Kuntz,179,449,confirmed,
+9,Dieter Müller,177,303,confirmed,
+9=,Klaus Allofs,177,424,confirmed,

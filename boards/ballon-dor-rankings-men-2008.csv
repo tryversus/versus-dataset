@@ -1,0 +1,34 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2008 final standings (men) | As of: 2008 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2008
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2008.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Cristiano Ronaldo,Portugal,Manchester United,446,confirmed,
+2,Lionel Messi,Argentina,Barcelona,281,confirmed,
+3,Fernando Torres,Spain,Liverpool,179,confirmed,
+4,Iker Casillas,Spain,Real Madrid,133,confirmed,
+5,Xavi,Spain,Barcelona,97,confirmed,
+6,Andrey Arshavin,Russia,Zenit Saint Petersburg,64,confirmed,
+7,David Villa,Spain,Valencia,55,confirmed,
+8,Zlatan Ibrahimović,Sweden,Inter Milan,30,mismatch,"MISMATCH — Place, Zlatan Ibrahimović: printed 8 (Wikipedia / France Football published standings); RSSSF prints 9."
+9,Kaká,Brazil,Milan,29,mismatch,"MISMATCH — Place, Kaká: printed 9 (Wikipedia / France Football published standings); RSSSF prints 8. MISMATCH — Points, Kaká: printed 29 (Wikipedia / France Football published standings); RSSSF prints 31."
+10,Steven Gerrard,England,Liverpool,28,confirmed,
+11,Marcos Senna,Spain,Villarreal,16,confirmed,
+12,Emmanuel Adebayor,Togo,Arsenal,12,confirmed,
+13,Wayne Rooney,England,Manchester United,11,confirmed,
+14,Sergio Agüero,Argentina,Atlético Madrid,10,confirmed,
+15,Frank Lampard,England,Chelsea,8,confirmed,
+16,Franck Ribéry,France,Bayern Munich,7,confirmed,
+17,Samuel Eto'o,Cameroon,Barcelona,6,confirmed,
+18,Gianluigi Buffon,Italy,Juventus,5,confirmed,
+19,Michael Ballack,Germany,Chelsea,4,mismatch,"Note (not a mismatch): within the tied groups at 19th and 21st, RSSSF orders the tied players differently; places and points agree."
+19,Cesc Fàbregas,Spain,Arsenal,4,mismatch,"Note (not a mismatch): within the tied groups at 19th and 21st, RSSSF orders the tied players differently; places and points agree."
+21,Didier Drogba,Ivory Coast,Chelsea,3,mismatch,"Note (not a mismatch): within the tied groups at 19th and 21st, RSSSF orders the tied players differently; places and points agree."
+21,Sergio Ramos,Spain,Real Madrid,3,mismatch,"Note (not a mismatch): within the tied groups at 19th and 21st, RSSSF orders the tied players differently; places and points agree."
+21,Nemanja Vidić,Serbia,Manchester United,3,mismatch,"Note (not a mismatch): within the tied groups at 19th and 21st, RSSSF orders the tied players differently; places and points agree."
+24,Edwin van der Sar,Netherlands,Manchester United,2,confirmed,
+24,Ruud van Nistelrooy,Netherlands,Real Madrid,2,confirmed,
+26,Karim Benzema,France,Lyon,0,mismatch,"Note (not a mismatch): RSSSF lists the five 0-point players (Benzema, Pepe, Toni, Van der Vaart, Zhirkov) as eligible players who received no votes, unranked; the governing source prints them tied 26th on 0 points. Points figure (0) agrees."
+26,Pepe,Portugal,Real Madrid,0,mismatch,"Note (not a mismatch): RSSSF lists the five 0-point players (Benzema, Pepe, Toni, Van der Vaart, Zhirkov) as eligible players who received no votes, unranked; the governing source prints them tied 26th on 0 points. Points figure (0) agrees."
+26,Luca Toni,Italy,Bayern Munich,0,mismatch,"Note (not a mismatch): RSSSF lists the five 0-point players (Benzema, Pepe, Toni, Van der Vaart, Zhirkov) as eligible players who received no votes, unranked; the governing source prints them tied 26th on 0 points. Points figure (0) agrees."
+26,Rafael van der Vaart,Netherlands,Hamburger SV / Real Madrid,0,mismatch,"Note (not a mismatch): RSSSF lists the five 0-point players (Benzema, Pepe, Toni, Van der Vaart, Zhirkov) as eligible players who received no votes, unranked; the governing source prints them tied 26th on 0 points. Points figure (0) agrees."
+26,Yuri Zhirkov,Russia,CSKA Moscow,0,mismatch,"Note (not a mismatch): RSSSF lists the five 0-point players (Benzema, Pepe, Toni, Van der Vaart, Zhirkov) as eligible players who received no votes, unranked; the governing source prints them tied 26th on 0 points. Points figure (0) agrees."

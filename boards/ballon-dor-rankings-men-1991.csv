@@ -1,0 +1,35 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1991 final standings (men) | As of: 1991 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1991
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1991.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Jean-Pierre Papin,France,Marseille,141,confirmed,
+2,Dejan Savićević,Yugoslavia,Red Star Belgrade,42,mismatch,"Note (not a mismatch): 2nd place is a three-way tie on 42 points (Dejan Savićević, Darko Pančev, Lothar Matthäus) as published by both sources; there is no 3rd or 4th place in 1991, and the next place is 5th. The podium layer JSON lists the three tied players sequentially (places 2, 3, 4); their player, nationality, club and points are carried exactly, with the place printed as the published tied 2nd."
+2,Darko Pančev,Yugoslavia,Red Star Belgrade,42,mismatch,"Note (not a mismatch): 2nd place is a three-way tie on 42 points (Dejan Savićević, Darko Pančev, Lothar Matthäus) as published by both sources; there is no 3rd or 4th place in 1991, and the next place is 5th. The podium layer JSON lists the three tied players sequentially (places 2, 3, 4); their player, nationality, club and points are carried exactly, with the place printed as the published tied 2nd."
+2,Lothar Matthäus,Germany,Inter Milan,42,mismatch,"Note (not a mismatch): 2nd place is a three-way tie on 42 points (Dejan Savićević, Darko Pančev, Lothar Matthäus) as published by both sources; there is no 3rd or 4th place in 1991, and the next place is 5th. The podium layer JSON lists the three tied players sequentially (places 2, 3, 4); their player, nationality, club and points are carried exactly, with the place printed as the published tied 2nd."
+5,Robert Prosinečki,Yugoslavia,Real Madrid,34,mismatch,"Cell marked [MISMATCH] in the packet. Place 5, Robert Prosinečki, Club cell MISMATCH: printed Real Madrid (podium layer JSON); Wikipedia — 1991 Ballon d'Or prints Red Star Belgrade / Real Madrid; RSSSF europa-poy91 prints Crvena Zvezda (Red Star Belgrade) only. Podium figure carried exactly per the JSON as instructed. Note (not a mismatch): 2nd place is a three-way tie on 42 points (Dejan Savićević, Darko Pančev, Lothar Matthäus) as published by both sources; there is no 3rd or 4th place in 1991, and the next place is 5th. The podium layer JSON lists the three tied players sequentially (places 2, 3, 4); their player, nationality, club and points are carried exactly, with the place printed as the published tied 2nd."
+6,Gary Lineker,England,Tottenham Hotspur,33,confirmed,
+7,Gianluca Vialli,Italy,Sampdoria,18,confirmed,
+8,Miodrag Belodedici,Romania,Red Star Belgrade,15,confirmed,
+9,Mark Hughes,Wales,Manchester United,12,confirmed,
+10,Chris Waddle,England,Marseille,11,confirmed,
+11,Michael Laudrup,Denmark,Barcelona,7,confirmed,
+12,Rudi Völler,Germany,Roma,5,confirmed,
+13,Txiki Begiristain,Spain,Barcelona,3,confirmed,
+13,Stéphane Chapuisat,Switzerland,Borussia Dortmund,3,confirmed,
+13,Bruno Martini,France,Auxerre,3,confirmed,
+13,Paul McGrath,Republic of Ireland,Aston Villa,3,confirmed,
+13,Dean Saunders,Wales,Derby County / Liverpool,3,mismatch,"Cell marked [MISMATCH] in the packet. Place 13, Dean Saunders, Club cell MISMATCH: printed Derby County / Liverpool (Wikipedia — 1991 Ballon d'Or); RSSSF europa-poy91 prints Liverpool only."
+13,Hristo Stoichkov,Bulgaria,Barcelona,3,confirmed,
+19,Roberto Mancini,Italy,Sampdoria,2,confirmed,
+19,Marco van Basten,Netherlands,Milan,2,confirmed,
+21,Guido Buchwald,Germany,VfB Stuttgart,1,confirmed,
+21,Thomas Doll,Germany,Lazio,1,confirmed,
+21,Stefan Effenberg,Germany,Bayern Munich,1,confirmed,
+21,Ruud Gullit,Netherlands,Milan,1,confirmed,
+21,Gheorghe Hagi,Romania,Real Madrid,1,confirmed,
+21,Oleksiy Mykhaylychenko,Soviet Union,Rangers,1,confirmed,
+21,Gary Pallister,England,Manchester United,1,confirmed,
+21,Dimitris Saravakos,Greece,Panathinaikos,1,confirmed,
+21,Gianluca Pagliuca,Italy,Sampdoria,1,confirmed,
+21,Guy Hellers,Luxembourg,Standard Liège,1,confirmed,
+21,Laurent Blanc,France,Napoli,1,confirmed,

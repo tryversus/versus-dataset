@@ -1,0 +1,27 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1974 final standings (men) | As of: 1974 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1974
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1974.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Johan Cruyff,Netherlands,Barcelona,116,confirmed,
+2,Franz Beckenbauer,West Germany,Bayern Munich,105,confirmed,
+3,Kazimierz Deyna,Poland,Legia Warsaw,35,confirmed,
+4,Paul Breitner,West Germany,Real Madrid,32,mismatch,"MISMATCH — Place 4, Paul Breitner, Club (PODIUM): podium layer (governing, carried from the verified JSON) prints ""Real Madrid""; both the Wikipedia 1974 year article and RSSSF 1974 print ""Bayern Munich"". Player, nationality (West Germany) and points (32) agree in all sources."
+5,Johan Neeskens,Netherlands,Barcelona,21,confirmed,
+6,Grzegorz Lato,Poland,Stal Mielec,16,confirmed,
+7,Gerd Müller,West Germany,Bayern Munich,14,confirmed,
+8,Robert Gadocha,Poland,Legia Warsaw,11,confirmed,
+9,Billy Bremner,Scotland,Leeds United,9,confirmed,
+10,Ralf Edström,Sweden,PSV Eindhoven,4,confirmed,
+10,Jürgen Sparwasser,East Germany,1. FC Magdeburg,4,confirmed,
+10,Berti Vogts,West Germany,Borussia Mönchengladbach,4,confirmed,
+13,Ronnie Hellström,Sweden,1. FC Kaiserslautern,3,confirmed,
+13,Jan Tomaszewski,Poland,ŁKS Łódź,3,confirmed,
+15,José Altafini,Italy,Juventus,2,confirmed,
+15,Hristo Bonev,Bulgaria,Lokomotiv Plovdiv,2,confirmed,
+15,Jerzy Gorgoń,Poland,Górnik Zabrze,2,confirmed,
+15,Sepp Maier,West Germany,Bayern Munich,2,confirmed,
+19,Oleg Blokhin,Soviet Union,Dynamo Kyiv,1,confirmed,
+19,Rainer Bonhof,West Germany,Borussia Mönchengladbach,1,confirmed,
+19,Jean-Marc Guillou,France,Angers,1,confirmed,
+19,Uli Hoeneß,West Germany,Bayern Munich,1,confirmed,
+19,Branko Oblak,Yugoslavia,Hajduk Split,1,confirmed,

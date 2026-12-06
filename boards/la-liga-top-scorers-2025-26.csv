@@ -1,0 +1,23 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: La Liga top scorers 2025/26 (closed season) | As of: 2026-12-03 | Board page: https://tryversus.io/la-liga-top-scorers-2025-26
+# Source: files/board-la-liga-top-scorers-2025-26.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,club,games,goals,sourcing_state,note
+confirmed,1,Kylian Mbappé,,31,25,confirmed,club: Real Madrid
+confirmed,2,Vedat Muriqi,,37,23,confirmed,club: RCD Mallorca
+confirmed,3,Ante Budimir,,37,17,confirmed,club: CA Osasuna
+confirmed,4,Lamine Yamal,,28,16,confirmed,club: FC Barcelona
+confirmed,5,Vinicius Junior,,36,16,confirmed,club: Real Madrid
+confirmed,6,Ferran Torres,,33,16,confirmed,club: FC Barcelona
+confirmed,7,Mikel Oyarzabal,,34,15,confirmed,club: Real Sociedad
+confirmed,8,Toni Martínez,,37,14,confirmed,club: Deportivo Alavés
+confirmed,9,Robert Lewandowski,,31,14,confirmed,club: FC Barcelona
+confirmed,10,Borja Iglesias,,35,14,confirmed,club: Celta de Vigo
+confirmed,11,Georges Mikautadze,,32,13,confirmed,club: Villarreal CF
+confirmed,12,Raphinha,,22,13,confirmed,club: FC Barcelona
+confirmed,13,Alexander Sørloth,,35,13,confirmed,club: Atlético de Madrid
+confirmed,14,Cucho Hernández,,32,11,confirmed,club: Real Betis Balompié
+confirmed,15,Lucas Boyé,,29,11,confirmed,club: Deportivo Alavés
+confirmed,16,Carlos Espí,,25,11,confirmed,club: Levante UD
+confirmed,17,Abde Ezzalzouli,,29,10,confirmed,club: Real Betis Balompié
+confirmed,18,Alberto Moleiro,,37,10,confirmed,club: Villarreal CF
+confirmed,19,Gorka Guruzeta,,35,10,confirmed,club: Athletic Bilbao

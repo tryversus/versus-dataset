@@ -1,0 +1,26 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1992 final standings (men) | As of: 1992 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1992
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1992.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Marco van Basten,Netherlands,Milan,98,confirmed,
+2,Hristo Stoichkov,Bulgaria,Barcelona,80,confirmed,
+3,Dennis Bergkamp,Netherlands,Ajax,53,confirmed,
+4,Thomas Häßler,Germany,Roma,42,confirmed,
+5,Peter Schmeichel,Denmark,Manchester United,41,confirmed,
+6,Brian Laudrup,Denmark,Fiorentina,32,confirmed,
+7,Michael Laudrup,Denmark,Barcelona,22,confirmed,
+8,Ronald Koeman,Netherlands,Barcelona,14,confirmed,
+9,Stéphane Chapuisat,Switzerland,Borussia Dortmund,10,mismatch,"Cell marked [MISMATCH] in the packet. Place 9, Stéphane Chapuisat, Points cell MISMATCH: printed 10 (Wikipedia — 1992 Ballon d'Or; France Football's printed total per the RSSSF 1992 year page note); RSSSF europa-poy92 table prints 11 on its recount. Place (9) agrees in both sources."
+10,Frank Rijkaard,Netherlands,Milan,8,confirmed,
+10 [MISMATCH],Enzo Scifo,Belgium,Torino,8,mismatch,"Cell marked [MISMATCH] in the packet. Place 10, Enzo Scifo, Place cell MISMATCH: printed tied 10 (Wikipedia — 1992 Ballon d'Or, following France Football's printed total); RSSSF europa-poy92 table prints 11th on its recount. Place 10, Enzo Scifo, Points cell MISMATCH: printed 8 (Wikipedia — 1992 Ballon d'Or; France Football's printed total per the RSSSF 1992 year page note); RSSSF europa-poy92 table prints 7 on its recount."
+12,Flemming Povlsen,Denmark,Borussia Dortmund,6,confirmed,
+13,Henrik Larsen,Denmark,Pisa,4,confirmed,
+14,John Jensen,Denmark,Arsenal,3,confirmed,
+14,Paolo Maldini,Italy,Milan,3,confirmed,
+16,Henrik Andersen,Denmark,1. FC Köln,2,confirmed,
+16,David Platt,England,Juventus,2,confirmed,
+16,Tomas Brolin,Sweden,Parma,2,confirmed,
+16,Jean-Pierre Papin,France,Milan,2,confirmed,
+20,Franco Baresi,Italy,Milan,1,confirmed,
+20,Rune Bratseth,Norway,Werder Bremen,1,confirmed,
+20,Andreas Herzog,Austria,Werder Bremen,1,confirmed,

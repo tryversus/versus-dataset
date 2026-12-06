@@ -1,0 +1,34 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2009 final standings (men) | As of: 2009 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2009
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2009.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Lionel Messi,Argentina,Barcelona,473,confirmed,
+2,Cristiano Ronaldo,Portugal,Real Madrid,233,mismatch,"Note (not a mismatch): within the tied groups at 16th, 21st and 26th, RSSSF orders the tied players differently; places and points agree. The podium rows are carried exactly from the JSON layer, which prints a single club for transferred players (Cristiano Ronaldo, Samuel Eto'o); both full-list sources print both clubs for those players below the podium convention."
+3,Xavi,Spain,Barcelona,170,confirmed,
+4,Andrés Iniesta,Spain,Barcelona,149,confirmed,
+5,Samuel Eto'o,Cameroon,Inter Milan,75,mismatch,"Note (not a mismatch): within the tied groups at 16th, 21st and 26th, RSSSF orders the tied players differently; places and points agree. The podium rows are carried exactly from the JSON layer, which prints a single club for transferred players (Cristiano Ronaldo, Samuel Eto'o); both full-list sources print both clubs for those players below the podium convention."
+6,Kaká,Brazil,Milan / Real Madrid,58,confirmed,
+7,Zlatan Ibrahimović,Sweden,Internazionale / Barcelona,50,confirmed,
+8,Wayne Rooney,England,Manchester United,35,confirmed,
+9,Didier Drogba,Ivory Coast,Chelsea,33,confirmed,
+10,Steven Gerrard,England,Liverpool,32,confirmed,
+11,Fernando Torres,Spain,Liverpool,22,confirmed,
+12,Cesc Fàbregas,Spain,Arsenal,13,confirmed,
+13,Edin Džeko,Bosnia and Herzegovina,VfL Wolfsburg,12,confirmed,
+14,Ryan Giggs,Wales,Manchester United,11,confirmed,
+15,Thierry Henry,France,Barcelona,9,confirmed,
+16,Luís Fabiano,Brazil,Sevilla,8,mismatch,"Note (not a mismatch): within the tied groups at 16th, 21st and 26th, RSSSF orders the tied players differently; places and points agree. The podium rows are carried exactly from the JSON layer, which prints a single club for transferred players (Cristiano Ronaldo, Samuel Eto'o); both full-list sources print both clubs for those players below the podium convention."
+16,Nemanja Vidić,Serbia,Manchester United,8,mismatch,"Note (not a mismatch): within the tied groups at 16th, 21st and 26th, RSSSF orders the tied players differently; places and points agree. The podium rows are carried exactly from the JSON layer, which prints a single club for transferred players (Cristiano Ronaldo, Samuel Eto'o); both full-list sources print both clubs for those players below the podium convention."
+16,Iker Casillas,Spain,Real Madrid,8,mismatch,"Note (not a mismatch): within the tied groups at 16th, 21st and 26th, RSSSF orders the tied players differently; places and points agree. The podium rows are carried exactly from the JSON layer, which prints a single club for transferred players (Cristiano Ronaldo, Samuel Eto'o); both full-list sources print both clubs for those players below the podium convention."
+19,Diego Forlán,Uruguay,Atlético Madrid,7,confirmed,
+20,Yoann Gourcuff,France,Bordeaux,6,confirmed,
+21,Andrey Arshavin,Russia,Arsenal,5,mismatch,"Note (not a mismatch): within the tied groups at 16th, 21st and 26th, RSSSF orders the tied players differently; places and points agree. The podium rows are carried exactly from the JSON layer, which prints a single club for transferred players (Cristiano Ronaldo, Samuel Eto'o); both full-list sources print both clubs for those players below the podium convention."
+21,Júlio César,Brazil,Internazionale,5,mismatch,"Note (not a mismatch): within the tied groups at 16th, 21st and 26th, RSSSF orders the tied players differently; places and points agree. The podium rows are carried exactly from the JSON layer, which prints a single club for transferred players (Cristiano Ronaldo, Samuel Eto'o); both full-list sources print both clubs for those players below the podium convention."
+21,Frank Lampard,England,Chelsea,5,mismatch,"Note (not a mismatch): within the tied groups at 16th, 21st and 26th, RSSSF orders the tied players differently; places and points agree. The podium rows are carried exactly from the JSON layer, which prints a single club for transferred players (Cristiano Ronaldo, Samuel Eto'o); both full-list sources print both clubs for those players below the podium convention."
+24,Maicon,Brazil,Internazionale,4,confirmed,
+25,Diego,Brazil,Werder Bremen / Juventus,3,confirmed,
+26,David Villa,Spain,Valencia,2,mismatch,"Note (not a mismatch): within the tied groups at 16th, 21st and 26th, RSSSF orders the tied players differently; places and points agree. The podium rows are carried exactly from the JSON layer, which prints a single club for transferred players (Cristiano Ronaldo, Samuel Eto'o); both full-list sources print both clubs for those players below the podium convention."
+26,John Terry,England,Chelsea,2,mismatch,"Note (not a mismatch): within the tied groups at 16th, 21st and 26th, RSSSF orders the tied players differently; places and points agree. The podium rows are carried exactly from the JSON layer, which prints a single club for transferred players (Cristiano Ronaldo, Samuel Eto'o); both full-list sources print both clubs for those players below the podium convention."
+28,Franck Ribéry,France,Bayern Munich,1,confirmed,
+28,Yaya Touré,Ivory Coast,Barcelona,1,confirmed,
+30,Karim Benzema,France,Lyon / Real Madrid,0,mismatch,Note (not a mismatch): RSSSF lists Karim Benzema as an eligible player who received no votes (unranked); the governing source prints him 30th on 0 points. Points figure (0) agrees.

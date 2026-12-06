@@ -1,0 +1,14 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most European Golden Shoe Wins | As of: 2026-10-27 | Board page: https://tryversus.io/most-european-golden-shoe-wins/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,wins,goals_in_winning_seasons,detail,sourcing_state,note
+1,Lionel Messi,6,237,Argentina · 2009-10 (34) · 2011-12 (50) · 2012-13 (46) · 2016-17 (37) · 2017-18 (34) · 2018-19 (36),confirmed,
+2,Cristiano Ronaldo,4,150,Portugal · 2007-08 (31) · 2010-11 (40) · 2013-14 (31) · 2014-15 (48),confirmed,2013-14 shared with Luis Suárez.
+3,Eusébio,2,82,Portugal · 1967-68 (42) · 1972-73 (40),confirmed,
+4,Dudu Georgescu,2,80,Romania · 1974-75 (33) · 1976-77 (47),confirmed,
+5=,Gerd Müller,2,78,West Germany · 1969-70 (38) · 1971-72 (40),confirmed,
+5=,Mário Jardel,2,78,Brazil · 1998-99 (36) · 2001-02 (42),confirmed,
+7,Robert Lewandowski,2,76,Poland · 2020-21 (41) · 2021-22 (35),confirmed,
+8,Fernando Gomes,2,75,Portugal · 1982-83 (36) · 1984-85 (39),confirmed,
+9,Harry Kane,2,72,England · 2023-24 (36) · 2025-26 (36),confirmed,
+10,Luis Suárez,2,71,Uruguay · 2013-14 (31) · 2015-16 (40),confirmed,2013-14 shared with Cristiano Ronaldo.

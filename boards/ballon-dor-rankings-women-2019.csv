@@ -1,0 +1,24 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2019 final standings (women) | As of: 2019 | Board page: https://tryversus.io/leaderboards/ballon-dor/women/2019
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-women-2019.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Megan Rapinoe,United States,Reign FC,230,confirmed,
+2,Lucy Bronze,England,Lyon,94,confirmed,
+3,Alex Morgan,United States,Orlando Pride,68,confirmed,
+4,Ada Hegerberg,Norway,Lyon,67,confirmed,
+5,Vivianne Miedema,Netherlands,Arsenal,38,confirmed,
+6,Wendie Renard,France,Lyon,32,confirmed,
+7,Sam Kerr,Australia,Chicago Red Stars / Chelsea,27,confirmed,
+8,Rose Lavelle,United States,Washington Spirit,19,confirmed,
+9,Ellen White,England,Manchester City,18,confirmed,
+10,Dzsenifer Marozsán,Germany,Lyon,16,confirmed,
+11,Amandine Henry,France,Lyon,13,confirmed,
+12,Sari van Veenendaal,Netherlands,Atlético Madrid,13,confirmed,
+13,Tobin Heath,United States,Portland Thorns,11,confirmed,
+14,Pernille Harder,Denmark,VfL Wolfsburg,10,confirmed,
+14,Lieke Martens,Netherlands,Barcelona,10,confirmed,
+16,Kosovare Asllani,Sweden,Tacón,6,confirmed,
+16,Nilla Fischer,Sweden,Linköping,6,confirmed,
+16,Marta,Brazil,Orlando Pride,6,confirmed,
+19,Sofia Jakobsson,Sweden,Tacón,4,mismatch,"MISMATCH — Place 19, Nationality (Sofia Jakobsson): governing figure Sweden (Wikipedia 2019 Ballon d'Or article); variant Spain printed in Football Women's 2019 per-year table (https://www.footballwomen.co.uk/ballon-dor-feminin/2019-megan-rapinoe/). Governing figure printed."
+20,Sarah Bouhaddi,France,Lyon,0,confirmed,

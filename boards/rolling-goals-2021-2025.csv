@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most goals across calendar years 2021 to 2025 (rolling, floors) | As of: 2026-12-03 | Board page: https://tryversus.io/leaderboards/rolling-goals/2021-2025
+# Source: files/board-rolling-goals-last-5-years.md | Data by Versus (tryversus.io), verified against two sources.
+rank,player,nation_club,goals_floor,games_floor,years_boarded,sourcing_state,note
+1,Kylian Mbappé,France / Real Madrid,264,304,5 of 5,contested,Mbappé 264 — CONTESTED (adopted sum 264; variant sum 265). 2021: 51 in 67 [MISMATCH] · 2022: 56 in 56 · 2023: 52 in 53 · 2024: 39 in 61 · 2025: 66 in 67. The contest is the 2021 line only: adopted 51 (IFFHS + UEFA + Soccer365) against a pre-final ESPN count of 52 carried in the 2021 packet. On the variant reading his sum is 265. Rank 1 is unaffected on either reading (251 is second).
+2,Erling Haaland,Norway / Manchester City,251,272,5 of 5,confirmed,
+3,Harry Kane,England / Bayern Munich,237,311,5 of 5,confirmed,
+4,Cristiano Ronaldo,Portugal / Al-Nassr,185,222,4 of 5,confirmed,
+5,Robert Lewandowski,Poland / Barcelona,153,175,3 of 5,confirmed,
+6,Lionel Messi,Argentina / Inter Miami,124,165,3 of 5,confirmed,
+7,Bérgson,Brazil / Johor Darul Ta'zim,85,36,2 of 5,confirmed,"*Bérgson's games sum covers 1 of his 2 boarded years: the 2023 packet publishes no games figure for his line (46 in 36 in 2022; 39, games not published, in 2023)."
+8,Germán Cano,Argentina / Fluminense,84,131,2 of 5,confirmed,
+9,Ayoub El Kaabi,Morocco / Olympiacos,82,125,2 of 5,contested,"El Kaabi 82 — CONTESTED (adopted sum 82; variant sum 81). 2021: 41 in 63 · 2024: 41 in 62 [MISMATCH]. The contest is the 2024 line: adopted 41 (the African-scorers enumeration, continental component verified on UEFA's own record) against 40 on both frames carried in the 2024 packet. On the variant reading his sum is 81. Rank 9 is unaffected on either reading (84 is eighth, 62 is tenth)."
+10,Viktor Gyökeres,Sweden / Sporting CP,62,63,1 of 5,confirmed,
+11,Kevin Hernandez,Puerto Rico / Puerto Rico SSC,48,37,1 of 5,confirmed_chart,
+12,Karim Benzema,France / Real Madrid,47,63,1 of 5,confirmed,

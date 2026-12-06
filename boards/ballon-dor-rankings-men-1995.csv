@@ -1,0 +1,38 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1995 final standings (men) | As of: 1995 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1995
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1995.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,George Weah,Liberia,Milan,144,mismatch,"Cell marked [MISMATCH] in the packet. Place 1, George Weah, Club cell MISMATCH: printed Milan (podium layer JSON; RSSSF europa-poy95 also prints Milan AC only); Wikipedia — 1995 Ballon d'Or prints Paris Saint-Germain / Milan. Podium figure carried exactly per the JSON as instructed."
+2,Jürgen Klinsmann,Germany,Bayern Munich,108,mismatch,"Cell marked [MISMATCH] in the packet. Place 2, Jürgen Klinsmann, Club cell MISMATCH: printed Bayern Munich (podium layer JSON; RSSSF europa-poy95 also prints Bayern Munich only); Wikipedia — 1995 Ballon d'Or prints Tottenham Hotspur / Bayern Munich. Podium figure carried exactly per the JSON as instructed."
+3,Jari Litmanen,Finland,Ajax,67,confirmed,
+4,Alessandro Del Piero,Italy,Juventus,57,confirmed,
+5,Patrick Kluivert,Netherlands,Ajax,47,confirmed,
+6,Gianfranco Zola,Italy,Parma,41,confirmed,
+7,Paolo Maldini,Italy,Milan,36,confirmed,
+8,Marc Overmars,Netherlands,Ajax,33,confirmed,
+9,Matthias Sammer,Germany,Borussia Dortmund,18,confirmed,
+10,Michael Laudrup,Denmark,Real Madrid,17,confirmed,
+11,Marcel Desailly,France,Milan,16,confirmed,
+12,Frank Rijkaard,Netherlands,Ajax,15,confirmed,
+12,Fabrizio Ravanelli,Italy,Juventus,15,confirmed,
+14,Paulo Sousa,Portugal,Juventus,14,confirmed,
+14,Hristo Stoichkov,Bulgaria,Parma,14,confirmed,
+16,Dejan Savićević,Yugoslavia,Milan,12,confirmed,
+17,Davor Šuker,Croatia,Sevilla,10,confirmed,
+18,Fernando Hierro,Spain,Real Madrid,9,confirmed,
+19,Gianluca Vialli,Italy,Juventus,8,confirmed,
+20,Gabriel Batistuta,Argentina,Fiorentina,7,confirmed,
+21,Franco Baresi,Italy,Milan,6,confirmed,
+21,Finidi George,Nigeria,Ajax,6,confirmed,
+23,Roberto Baggio,Italy,Juventus,5,confirmed,
+23,Tony Yeboah,Ghana,Leeds United,5,confirmed,
+23,Zvonimir Boban,Croatia,Milan,5,confirmed,
+26,Ronaldo,Brazil,PSV Eindhoven,4,confirmed,
+27,Juan Esnáider,Argentina,Zaragoza / Real Madrid,3,mismatch,"Cell marked [MISMATCH] in the packet. Place 27, Juan Esnáider, Club cell MISMATCH: printed Zaragoza / Real Madrid (Wikipedia — 1995 Ballon d'Or); RSSSF europa-poy95 prints Real Madrid only."
+27,Iván Zamorano,Chile,Real Madrid,3,confirmed,
+27,Andreas Möller,Germany,Borussia Dortmund,3,confirmed,
+30,Vítor Baía,Portugal,Porto,2,confirmed,
+30,Bebeto,Brazil,Deportivo La Coruña,2,confirmed,
+32,Alan Shearer,England,Blackburn Rovers,1,confirmed,
+32,Luís Figo,Portugal,Barcelona,1,confirmed,
+32,Ian Wright,England,Arsenal,1,confirmed,

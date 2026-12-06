@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Argentina all-time goal contributions (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/argentina-all-time-goal-contributions/
+# Source: files/board-argentina-all-time-goal-contributions.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,goals,goals_variant,assists,goal_contributions,sourcing_state,note
+confirmed,1,Lionel Messi,208,,126,,,,confirmed,assists: (SINGLE-SOURCE LABELLED) 70 goal_contributions: (SINGLE-SOURCE LABELLED) 196
+confirmed,2,Gabriel Batistuta,78,,56,,,,confirmed,assists: (SINGLE-SOURCE LABELLED) 14 goal_contributions: (SINGLE-SOURCE LABELLED) 70
+confirmed,3,Ángel Di María,145,,31,,,,confirmed,assists: (SINGLE-SOURCE LABELLED) 32 goal_contributions: (SINGLE-SOURCE LABELLED) 63
+confirmed,4,Sergio Agüero,101,,41,42,,,confirmed,goals: both figures carried (41 / 42) assists: (SINGLE-SOURCE LABELLED) 19 goal_contributions: (SINGLE-SOURCE LABELLED) 61
+confirmed,5,Diego Maradona,91,90,34,33,,,confirmed,games: both figures carried (91 / 90) goals: both figures carried (34 / 33) assists: (SINGLE-SOURCE LABELLED) 26 goal_contributions: (SINGLE-SOURCE LABELLED) 59
+confirmed,6,Lautaro Martínez,87,,42,,,,confirmed,assists: (SINGLE-SOURCE LABELLED) 15 goal_contributions: (SINGLE-SOURCE LABELLED) 57
+confirmed,7,Gonzalo Higuaín,75,,31,,,,confirmed,assists: (SINGLE-SOURCE LABELLED) 14 goal_contributions: (SINGLE-SOURCE LABELLED) 45
+confirmed,8,Hernán Crespo,64,,35,,,,confirmed,assists: (SINGLE-SOURCE LABELLED) 6 goal_contributions: (SINGLE-SOURCE LABELLED) 41
+cannot_verify,1,Ariel Ortega,,,,,,,cannot_verify,"games: , 87 from LIN-B only (Print 3); no LIN-A print carries the cell. Blocker: second source absent. goals: , 16 from LIN-B only (Print 3); no LIN-A print carries the cell, so the goals leg has no cross-check. Blocker: assists: (SINGLE-SOURCE LABELLED) 25 goal_contributions: , TM sum 16 + 25 = 41 is arithmetically consistent within LIN-B, but its goals leg has no second print, so the"
+cannot_verify,2,Juan Román Riquelme,,,,,,,cannot_verify,"games: , 51 from LIN-B only (Print 3). Blocker: second source absent. goals: , 17 from LIN-B only (Print 3). Blocker: second source absent. assists: (SINGLE-SOURCE LABELLED) 20 goal_contributions: , TM sum 17 + 20 = 37; goals leg uncross-checked. Blocker: LIN-A absence. Rank-10 boundary (see named check be"
+cannot_verify,3,Juan Sebastián Verón,,,,,,,cannot_verify,"games: , 72 from LIN-B only (Print 3). Blocker: second source absent. goals: , 9 from LIN-B only (Print 3). Blocker: second source absent. assists: (SINGLE-SOURCE LABELLED) 18 goal_contributions: , TM sum 9 + 18 = 27; goals leg uncross-checked. Blocker: LIN-A absence."
+cannot_verify,4,Carlos Tévez,,,,,,,cannot_verify,"games: , 76 from LIN-B only (Print 3). Blocker: second source absent. goals: , 13 from LIN-B only (Print 3). Blocker: second source absent. assists: (SINGLE-SOURCE LABELLED) 13 goal_contributions: , TM sum 13 + 13 = 26; goals leg uncross-checked. Blocker: LIN-A absence."

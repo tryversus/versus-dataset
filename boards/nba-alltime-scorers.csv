@@ -1,0 +1,14 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: All-time NBA regular-season scorers | As of: 2026-10-27 | Board page: https://tryversus.io/nba-all-time-scorers/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,games,points,detail,sourcing_state,note
+1,LeBron James,1625,43489,Philadelphia 76ers,confirmed,"VERIFIED — ACTIVE, moved +49 in three 2026–27 games (tie-out: a list dated 24 Oct carried 43,471; his 18 points on 25 Oct land exactly on 43,489)"
+2,Kareem Abdul-Jabbar,1560,38387,,confirmed,VERIFIED — retired
+3,Karl Malone,1476,36928,,confirmed,VERIFIED — retired
+4,Kobe Bryant,1346,33643,,confirmed,"VERIFIED — retired; closed line, agreed exactly by two independent lists"
+5,Kevin Durant,1205,32691,Houston Rockets,confirmed,"VERIFIED — ACTIVE, moved +94 in four games. PREMISE CORRECTION: he stands 5th (passed Chamberlain, Nowitzki and Jordan during 2025–26); older copy placing him lower is stale"
+6,Michael Jordan,1072,32292,,confirmed,VERIFIED — retired
+7,Dirk Nowitzki,1522,31560,,confirmed,VERIFIED — retired
+8,Wilt Chamberlain,1045,31419,,confirmed,VERIFIED — retired
+9,James Harden,1224,29386,Cleveland Cavaliers,confirmed,"VERIFIED — ACTIVE, moved +47 in three games (entered the top 10 during 2025–26). One dissent resolved: a game story credited 22 points on 26 Oct against the box score's 19; the 19 sums exactly from its shooting line and is used; rank unaffected either way"
+10,Shaquille O'Neal,1207,28596,,confirmed,"VERIFIED — retired. Games CORRECTED to 1,207 (the premise figure 1,209 is wrong; every source consulted prints 1,207)"

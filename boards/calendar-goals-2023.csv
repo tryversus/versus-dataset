@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most goals in calendar year 2023 (men) | As of: 2023-12-31 | Board page: https://tryversus.io/leaderboards/calendar-year/goals/2023
+# Source: files/board-calendar-goals-2023.md | Data by Versus (tryversus.io), verified against two sources.
+rank,player,nation_club,goals,games,sourcing_state,variant_note
+1,Cristiano Ronaldo,Portugal / Al-Nassr,54,59,confirmed,
+=2,Kylian Mbappé,France / Paris Saint-Germain,52,53,confirmed,
+=2,Harry Kane,"England / Tottenham Hotspur, Bayern Munich",52,57,confirmed,
+4,Erling Haaland,Norway / Manchester City,50,60,confirmed,
+5,Garbhan Coughlan,Ireland / Cashmere Technical,42,34,mismatch,"Coughlan 42 in 34 — MISMATCH. Adopted: 42 (IFFHS final ranking, 5th in the world; its anatomy is 39 league goals + 3 national-cup goals, per the New Zealand reporting of the IFFHS list). The competing figure is 45: an independent season compilation of his Cashmere Technical record (league 39 + Chatham Cup 3 + league cup 3, in 34 total appearances) counts a regional league-cup competition IFFHS's scope excludes. A third reading, 41 (Sportzpoint), is treated as an IFFHS-lineage transcription error. Games printed (34) are the compilation's all-competitions appearance total; no lineage publishes an appearance count on the adopted 42-goal scope. Rank 5 is unaffected: both 42 and 45 sit clear of 40 and below 50."
+=6,Denis Bouanga,Gabon / Los Angeles FC,40,53,confirmed,
+=6,Germán Cano,Argentina / Fluminense,40,61,confirmed,
+=6,Romelu Lukaku,"Belgium / Inter, Roma",40,61,confirmed,
+=9,Nemanja Bilbija,Bosnia and Herzegovina / Zrinjski Mostar,39,55,confirmed,
+=9,Santiago Giménez,Mexico / Feyenoord,39,64,confirmed,
+=9,Barnabás Varga,"Hungary / Paksi, Ferencváros",39,45,mismatch,"Varga 39 in 45 — MISMATCH. Adopted: 39 (IFFHS final ranking; Soccer365's independent enumeration agrees, with the component split club 35 + Hungary 4 — the Hungary 4 is independently fixed by his national-team record for 2023). The competing figure is 38: Mail Sport's final list (38 in 45 games) and SportPremi's calendar-year database both read one lower. Games printed (45) are Mail's figure; Soccer365 reads 49 appearances on its broader games scope. The adopted 39 keeps him inside the =9 tie either way; on the 38 reading he would fall below the cut — this is the board's one rank-sensitive mismatch and it is carried openly."
+=9,Bérgson,Brazil / Johor Darul Ta'zim,39,—,confirmed,

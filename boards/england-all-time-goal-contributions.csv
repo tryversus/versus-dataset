@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: England all-time goal contributions (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/england-all-time-goal-contributions/
+# Source: files/board-england-all-time-goal-contributions.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,goals,assists,assists_sourcing,goal_contributions,sourcing_state,note
+confirmed,1,Harry Kane,127,126,93,22,single_source_labelled,115,confirmed,games: both figures carried (127 / 126)
+confirmed,2,Wayne Rooney,120,119,53,21,single_source_labelled,74,confirmed,games: both figures carried (120 / 119)
+confirmed,3,Sir Bobby Charlton,106,,49,22,single_source_labelled,71,confirmed,
+confirmed,4,Jimmy Greaves,57,,44,17,single_source_labelled,61,confirmed,
+confirmed,5,David Beckham,115,,17,42,single_source_labelled,59,confirmed,
+confirmed,6,Michael Owen,89,,40,12,single_source_labelled,52,confirmed,
+confirmed,7,Gary Lineker,80,,48,4,single_source_labelled,52,confirmed,
+confirmed,8,Johnny Haynes,,,,33,single_source_labelled,51,confirmed,"identity cannot verify (packet label) games: 56, Transfermarkt only; no second lineage prints Haynes goals: 18, Transfermarkt only; no second lineage prints Haynes"
+confirmed,9,Raheem Sterling,,,,27,single_source_labelled,47,confirmed,"identity cannot verify (packet label) games: 82, Transfermarkt only; no second lineage prints Sterling goals: 20, Transfermarkt only; no second lineage prints Sterling"
+confirmed,10,Sir Tom Finney,77,76,30,16,single_source_labelled,46,confirmed,games: both figures carried (77 / 76)
+confirmed,11,Steven Gerrard,114,,21,23,single_source_labelled,44,confirmed,
+confirmed,12,Sir Stanley Matthews,,,,32,single_source_labelled,43,confirmed,"identity cannot verify (packet label) games: 54, Transfermarkt only; no second lineage prints Matthews goals: 11, Transfermarkt only; no second lineage prints Matthews"

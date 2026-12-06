@@ -1,0 +1,30 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1959 final standings (men) | As of: 1959 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1959
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1959.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Alfredo Di Stéfano,Spain,Real Madrid,80,confirmed,
+2,Raymond Kopa,France,Real Madrid,42,mismatch,"MISMATCH — Place 2, Raymond Kopa, Club: governing (JSON podium layer) Real Madrid; RSSSF year page prints Stade de Reims only; Wikipedia prints Real Madrid / Reims (both clubs in calendar year). Player, nationality (France) and points (42) agree."
+3,John Charles,Wales,Juventus,24,confirmed,
+4,Luis Suárez,Spain,Barcelona,22,confirmed,
+5,Agne Simonsson,Sweden,Örgryte,20,confirmed,
+6,Lajos Tichy,Hungary,Budapest Honvéd,18,confirmed,
+7,Ferenc Puskás,Hungary,Real Madrid,16,confirmed,
+8,Paco Gento,Spain,Real Madrid,12,confirmed,
+9,Helmut Rahn,West Germany,1. FC Köln,11,confirmed,"Club-form variants (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): Helmut Rahn (1. FC Köln vs Rot-Weiss Essen / 1. FC Köln), Horst Szymaniak (Karlsruher SC vs Wuppertaler SV / Karlsruher SC)."
+10,Horst Szymaniak,West Germany,Karlsruher SC,8,confirmed,"Club-form variants (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): Helmut Rahn (1. FC Köln vs Rot-Weiss Essen / 1. FC Köln), Horst Szymaniak (Karlsruher SC vs Wuppertaler SV / Karlsruher SC)."
+11,Lev Yashin,Soviet Union,Dynamo Moscow,7,confirmed,
+12,Yuriy Voynov,Soviet Union,Spartak Moscow,5,mismatch,"MISMATCH — Place 12, Yuriy Voynov, Club: governing (RSSSF) Spartak Moscow; Wikipedia prints Dynamo Kyiv. Player, nationality (Soviet Union) and points (5) agree."
+13,Dezső Bundzsák,Hungary,Vörös Lobogó,4,mismatch,"MISMATCH — Place 13, Dezső Bundzsák, Club: governing (RSSSF) Vörös Lobogó; Wikipedia prints Vasas. Player, nationality (Hungary) and points (4) agree."
+13,Gyula Grosics,Hungary,Tatabánya,4,confirmed,
+13,Ivan Kolev,Bulgaria,CDNA Sofia,4,confirmed,
+13,Nils Liedholm,Sweden,Milan,4,confirmed,
+17,Titus Buberník,Czechoslovakia,ČH Bratislava,3,confirmed,
+17,Just Fontaine,France,Stade Reims,3,confirmed,
+17,Georgi Naydenov,Bulgaria,CDNA Sofia,3,confirmed,
+20,Flórián Albert,Hungary,Ferencváros,2,confirmed,
+20,Uwe Seeler,West Germany,Hamburger SV,2,confirmed,
+20,Joan Segarra,Spain,Barcelona,2,confirmed,
+23,János Göröcs,Hungary,Újpest,1,confirmed,
+23,Cliff Jones,Wales,Sunderland,1,mismatch,"MISMATCH — Place 23, player identity: governing (RSSSF) Cliff Jones (Wales, Sunderland, 1 point); Wikipedia prints Ken Jones (Wales, Scunthorpe United, 1 point). Place and points agree; player and club differ."
+23,Roger Marche,France,RC Paris,1,confirmed,
+23,Antoni Ramallets,Spain,Barcelona,1,confirmed,

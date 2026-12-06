@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: England all-time top assisters (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/england-all-time-top-assisters/
+# Source: files/board-england-all-time-top-assisters.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,assists,assists_sourcing,sourcing_state,note
+confirmed,1,David Beckham,115,,42,single_source_labelled,confirmed,
+confirmed,2,Johnny Haynes,,,33,single_source_labelled,confirmed,games: 56 (Transfermarkt only
+confirmed,3,Sir Stanley Matthews,,,32,single_source_labelled,confirmed,games: 54 (Transfermarkt only
+confirmed,4,Raheem Sterling,,,27,single_source_labelled,confirmed,games: 82 (Transfermarkt only
+confirmed,5,Steven Gerrard,114,,23,single_source_labelled,confirmed,
+confirmed,6,Harry Kane,126,127,22,single_source_labelled,confirmed,games: both figures carried (126 / 127)
+confirmed,7,Sir Bobby Charlton,106,,22,single_source_labelled,confirmed,
+confirmed,8,Wayne Rooney,120,119,21,single_source_labelled,confirmed,games: both figures carried (120 / 119)
+confirmed,9,Jimmy Greaves,57,,17,single_source_labelled,confirmed,
+confirmed,10,Jude Bellingham,,,17,single_source_labelled,confirmed,games: 62 (Transfermarkt only
+confirmed,11,Sir Tom Finney,76,77,16,single_source_labelled,confirmed,games: both figures carried (76 / 77)
+confirmed,12,Paul Scholes,,,14,single_source_labelled,confirmed,games: 66 (Transfermarkt only

@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Brazil all-time goal contributions (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/brazil-all-time-goal-contributions/
+# Source: files/board-brazil-all-time-goal-contributions.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,goals,goals_variant,assists,assists_sourcing,goal_contributions,sourcing_state,note
+confirmed,1,Neymar,130,,80,,59,single_source_labelled,139,confirmed,
+confirmed,2,Pelé,92,,77,,44,single_source_labelled,121,confirmed,
+confirmed,3,Ronaldo,98,99,62,,32,single_source_labelled,94,confirmed,games: both figures carried (98 / 99)
+confirmed,4,Romário,70,71,55,,14,single_source_labelled,69,confirmed,games: both figures carried (70 / 71)
+confirmed,5,Zico,71,,48,,21,single_source_labelled,69,confirmed,
+confirmed,6,Ronaldinho,97,,33,,29,single_source_labelled,62,confirmed,
+confirmed,7,Bebeto,75,77,38,40,19,single_source_labelled,59,confirmed,games: both figures carried (75 / 77) goals: both figures carried (38 / 40)
+confirmed,8,Kaká,92,,29,,23,single_source_labelled,52,confirmed,identity cannot verify (packet label) games: printed only by P3 (Transfermarkt) goals: printed only by P3 (Transfermarkt)
+confirmed,9,Jairzinho,81,82,33,35,17,single_source_labelled,52,confirmed,games: both figures carried (81 / 82) goals: both figures carried (33 / 35)
+confirmed,10,Rivaldo,74,76,35,,17,single_source_labelled,52,confirmed,games: both figures carried (74 / 76)
+confirmed,11,Robinho,100,,28,,23,single_source_labelled,51,confirmed,
+confirmed,12,Zizinho,54,,30,,19,single_source_labelled,49,confirmed,identity cannot verify (packet label) games: printed only by P3 (Transfermarkt) goals: printed only by P3 (Transfermarkt)

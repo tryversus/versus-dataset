@@ -1,0 +1,31 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1986 final standings (men) | As of: 1986 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1986
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1986.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Igor Belanov,Soviet Union,Dynamo Kyiv,84,confirmed,
+2,Gary Lineker,England,Barcelona,62,confirmed,
+3,Emilio Butragueño,Spain,Real Madrid,59,confirmed,
+4,Manuel Amoros,France,Monaco,22,mismatch,"MISMATCH (place, 4th/5th, Manuel Amoros / Preben Elkjær): podium-layer JSON carries Amoros 4th and Elkjær 5th, both on 22 points; both full lists (Wikipedia 1986 Ballon d'Or and RSSSF europa-poy86) print the two players tied at 4th on 22 points. Governing rows carry the JSON places, 4 and 5."
+5,Preben Elkjær,Denmark,Hellas Verona,22,mismatch,"MISMATCH (place, 4th/5th, Manuel Amoros / Preben Elkjær): podium-layer JSON carries Amoros 4th and Elkjær 5th, both on 22 points; both full lists (Wikipedia 1986 Ballon d'Or and RSSSF europa-poy86) print the two players tied at 4th on 22 points. Governing rows carry the JSON places, 4 and 5."
+6,Ian Rush,Wales,Liverpool,20,confirmed,
+6,Oleksandr Zavarov,Soviet Union,Dynamo Kyiv,20,confirmed,
+8,Helmut Duckadam,Romania,Steaua București,10,confirmed,
+8,Marco van Basten,Netherlands,Ajax,10,confirmed,
+10,Alessandro Altobelli,Italy,Internazionale,9,confirmed,
+11,Jean-Marie Pfaff,Belgium,Bayern Munich,8,confirmed,
+11,Michel Platini,France,Juventus,8,confirmed,
+13,Jan Ceulemans,Belgium,Club Brugge,7,confirmed,
+13,Søren Lerby,Denmark,Monaco,7,confirmed,
+15,Morten Olsen,Denmark,Anderlecht / 1. FC Köln,6,confirmed,
+16,Rinat Dasayev,Soviet Union,Spartak Moscow,5,confirmed,
+17,Luis Fernández,France,Paris Saint-Germain / RC Paris,4,confirmed,
+17,Paulo Futre,Portugal,Porto,4,confirmed,
+17,Ruud Gullit,Netherlands,PSV Eindhoven,4,confirmed,
+17,Harald Schumacher,West Germany,1. FC Köln,4,confirmed,
+21,Kenny Dalglish,Scotland,Liverpool,3,confirmed,
+21,Jean Tigana,France,Bordeaux,3,confirmed,
+21,Pavlo Yakovenko,Soviet Union,Dynamo Kyiv,3,confirmed,
+24,Karlheinz Förster,West Germany,VfB Stuttgart / Marseille,2,confirmed,
+24,Lothar Matthäus,West Germany,Bayern Munich,2,confirmed,
+26,Michael Laudrup,Denmark,Juventus,1,confirmed,
+26,Rudi Völler,West Germany,Werder Bremen,1,confirmed,

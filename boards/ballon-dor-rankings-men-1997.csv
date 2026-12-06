@@ -1,0 +1,40 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1997 final standings (men) | As of: 1997 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1997
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1997.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Ronaldo,Brazil,Inter Milan,222,mismatch,"Cell marked [MISMATCH] in the packet. Place 1, Ronaldo, Club cell MISMATCH: printed Inter Milan (podium layer JSON; RSSSF europa-poy97 also prints Internazionale only); Wikipedia — 1997 Ballon d'Or prints Barcelona / Internazionale. Podium figure carried exactly per the JSON as instructed."
+2,Predrag Mijatović,Yugoslavia,Real Madrid,68,mismatch,"Cell marked [MISMATCH] in the packet. Place 2, Predrag Mijatović, Points cell MISMATCH: printed 68 (podium layer JSON; recount used by both Wikipedia — 1997 Ballon d'Or and the RSSSF europa-poy97 table); France Football's own printed total is 72 (noted on the RSSSF 1997 year page: the Scotland vote was counted backwards in the original count)."
+3,Zinedine Zidane,France,Juventus,63,confirmed,
+4,Dennis Bergkamp,Netherlands,Arsenal,57,mismatch,"Cell marked [MISMATCH] in the packet. Place 4, Dennis Bergkamp, Points cell MISMATCH: printed 57 (podium layer JSON; recount used by both Wikipedia — 1997 Ballon d'Or and the RSSSF europa-poy97 table); France Football's own printed total is 53 (noted on the RSSSF 1997 year page, same Scotland-vote note)."
+5,Roberto Carlos,Brazil,Real Madrid,47,confirmed,
+6,Andreas Möller,Germany,Borussia Dortmund,40,confirmed,
+7,Raúl,Spain,Real Madrid,35,confirmed,
+8,Peter Schmeichel,Denmark,Manchester United,19,confirmed,
+9 [MISMATCH],Jürgen Kohler,Germany,Borussia Dortmund,17,mismatch,"Cell marked [MISMATCH] in the packet. Place 9, Jürgen Kohler, Place cell MISMATCH: printed 9 (Wikipedia — 1997 Ballon d'Or, following France Football's printed total); RSSSF europa-poy97 table prints tied 11th on its recount. Place 9, Jürgen Kohler, Points cell MISMATCH: printed 17 (Wikipedia — 1997 Ballon d'Or; France Football's printed total per the RSSSF 1997 year page note); RSSSF europa-poy97 table prints 15 on its recount."
+10 [MISMATCH],Matthias Sammer,Germany,Borussia Dortmund,16,mismatch,"Cell marked [MISMATCH] in the packet. Place 10, Matthias Sammer, Place cell MISMATCH: printed tied 10 (Wikipedia — 1997 Ballon d'Or); RSSSF europa-poy97 table prints tied 9. Points (16) agree in both sources; the place difference follows from the Kohler figure above."
+10 [MISMATCH],Christian Vieri,Italy,Atlético Madrid,16,mismatch,"Cell marked [MISMATCH] in the packet. Place 10, Christian Vieri, Place cell MISMATCH: printed tied 10 (Wikipedia — 1997 Ballon d'Or); RSSSF europa-poy97 table prints tied 9. Points (16) agree in both sources; the place difference follows from the Kohler figure above."
+12 [MISMATCH],Youri Djorkaeff,France,Internazionale,15,mismatch,"Cell marked [MISMATCH] in the packet. Place 12, Youri Djorkaeff, Place cell MISMATCH: printed 12 (Wikipedia — 1997 Ballon d'Or); RSSSF europa-poy97 table prints tied 11. Points (15) agree in both sources; the place difference follows from the Kohler figure above."
+13,Luis Enrique,Spain,Barcelona,14,confirmed,
+14,Luís Figo,Portugal,Barcelona,12,confirmed,
+15,Gianfranco Zola,Italy,Chelsea,11,confirmed,
+15,Krasimir Balakov,Bulgaria,VfB Stuttgart,11,confirmed,
+17,Didier Deschamps,France,Juventus,10,mismatch,"Place 22, Fernando Hierro, Place cell MISMATCH: printed 22 (Wikipedia — 1997 Ballon d'Or, following France Football's printed total); RSSSF europa-poy97 table prints tied 17th on its recount."
+17,Clarence Seedorf,Netherlands,Real Madrid,10,mismatch,"Place 22, Fernando Hierro, Place cell MISMATCH: printed 22 (Wikipedia — 1997 Ballon d'Or, following France Football's printed total); RSSSF europa-poy97 table prints tied 17th on its recount."
+19,Alessandro Del Piero,Italy,Juventus,9,confirmed,
+19,Alan Shearer,England,Newcastle United,9,confirmed,
+19,David Beckham,England,Manchester United,9,confirmed,
+22 [MISMATCH],Fernando Hierro,Spain,Real Madrid,8,mismatch,"Cell marked [MISMATCH] in the packet. Place 22, Fernando Hierro, Place cell MISMATCH: printed 22 (Wikipedia — 1997 Ballon d'Or, following France Football's printed total); RSSSF europa-poy97 table prints tied 17th on its recount. Place 22, Fernando Hierro, Points cell MISMATCH: printed 8 (Wikipedia — 1997 Ballon d'Or; France Football's printed total per the RSSSF 1997 year page note); RSSSF europa-poy97 table prints 10 on its recount."
+23,Gabriel Batistuta,Argentina,Fiorentina,7,confirmed,
+24,Olaf Thon,Germany,Schalke 04,6,confirmed,
+25,Juninho,Brazil,Atlético Madrid,5,confirmed,
+25,Paulo Sousa,Portugal,Borussia Dortmund,5,confirmed,
+25,Lilian Thuram,France,Parma,5,confirmed,
+28,Ryan Giggs,Wales,Manchester United,4,confirmed,
+29,Oliver Bierhoff,Germany,Udinese,3,confirmed,
+29,Angelo Peruzzi,Italy,Juventus,3,confirmed,
+29,Raí,Brazil,Paris Saint-Germain,3,confirmed,
+32,Victor Ikpeba,Nigeria,Monaco,2,confirmed,
+33,Laurent Blanc,France,Marseille,1,confirmed,
+33,Ciro Ferrara,Italy,Juventus,1,confirmed,
+33,Rivaldo,Brazil,Barcelona,1,confirmed,
+33,Bent Skammelsrud,Norway,Rosenborg,1,confirmed,

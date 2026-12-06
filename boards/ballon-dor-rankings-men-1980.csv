@@ -1,0 +1,36 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1980 final standings (men) | As of: 1980 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1980
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1980.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Karl-Heinz Rummenigge,West Germany,Bayern Munich,122,confirmed,
+2,Bernd Schuster,West Germany,Barcelona,34,confirmed,
+3,Michel Platini,France,Saint-Étienne,33,confirmed,
+4,Wilfried Van Moer,Belgium,Beveren,27,contested,"Place 14, Bruno Pezzey, Points: table prints 5 (Wikipedia and RSSSF recount agree); France Football's original publication reports 3 — both sources carry this note (a 4th-place vote for Pezzey appears to have been mistakenly given to Prohaska). Contested cell."
+5,Jan Ceulemans,Belgium,Club Brugge,20,confirmed,
+6,Horst Hrubesch,West Germany,Hamburger SV,18,confirmed,
+7,Herbert Prohaska,Austria,Internazionale,14,contested,"Place 7, Herbert Prohaska, Points: table prints 14 (Wikipedia and RSSSF recount agree); France Football's original publication reports 16 — both sources carry this note. Contested cell."
+8,Hansi Müller,West Germany,VfB Stuttgart,11,confirmed,
+8,Liam Brady,Republic of Ireland,Juventus,11,confirmed,
+10,Manfred Kaltz,West Germany,Hamburger SV,10,confirmed,
+11,Erwin Vandenbergh,Belgium,Lierse,9,confirmed,
+11,Luis Arconada,Spain,Real Sociedad,9,confirmed,
+11,Dino Zoff,Italy,Juventus,9,confirmed,
+14,Kenny Dalglish,Scotland,Liverpool,5,confirmed,
+14,Bruno Pezzey,Austria,Eintracht Frankfurt,5,contested,"Place 14, Bruno Pezzey, Points: table prints 5 (Wikipedia and RSSSF recount agree); France Football's original publication reports 3 — both sources carry this note (a 4th-place vote for Pezzey appears to have been mistakenly given to Prohaska). Contested cell."
+16,Terry McDermott,England,Liverpool,4,confirmed,
+16,Viv Anderson,England,Nottingham Forest,4,confirmed,
+16,Ruud Krol,Netherlands,Napoli,4,confirmed,
+16,Francesco Graziani,Italy,Torino,4,confirmed,
+20,Ladislav Vízek,Czechoslovakia,Dukla Prague,3,confirmed,
+20,Manuel Bento,Portugal,Benfica,3,confirmed,
+22,Frank Arnesen,Denmark,Ajax,2,confirmed,
+22,Antonín Panenka,Czechoslovakia,Bohemians 1905,2,confirmed,
+22,David O'Leary,Republic of Ireland,Arsenal,2,confirmed,
+22,Vladimir Petrović,Yugoslavia,Red Star Belgrade,2,confirmed,
+22,Zbigniew Boniek,Poland,Widzew Łódź,2,confirmed,
+27,Giancarlo Antognoni,Italy,Fiorentina,1,confirmed,
+27,Alessandro Altobelli,Italy,Internazionale,1,confirmed,
+27,Marcel Răducanu,Romania,Steaua București,1,confirmed,
+27,Trevor Francis,England,Nottingham Forest,1,confirmed,
+27,Zdeněk Nehoda,Czechoslovakia,Dukla Prague,1,confirmed,
+27,Peter Shilton,England,Nottingham Forest,1,confirmed,

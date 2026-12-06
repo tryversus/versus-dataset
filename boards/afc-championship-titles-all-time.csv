@@ -1,0 +1,29 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most AFC championship titles, all time, by club | As of: 2026-12-03 | Board page: https://tryversus.io/leaderboards/
+# Source: files/board-afc-championship-titles-all-time.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,titles,sourcing_state,note
+confirmed,1,Al-Hilal,4,confirmed,
+confirmed,2,Pohang Steelers,3,confirmed,
+confirmed,3,Urawa Red Diamonds,3,confirmed,
+confirmed,4,Seongnam FC,2,confirmed,
+confirmed,5,Al Ain,2,confirmed,
+confirmed,6,Al-Ahli,2,confirmed,
+confirmed,7,Al-Ittihad,2,confirmed,
+confirmed,8,Jeonbuk Hyundai Motors,2,confirmed,
+confirmed,9,Maccabi Tel Aviv,2,confirmed,
+confirmed,10,Al-Sadd,2,confirmed,
+confirmed,11,Thai Farmers Bank,2,confirmed,
+confirmed,12,Suwon Samsung Bluewings,2,confirmed,
+confirmed,13,Ulsan HD,2,confirmed,
+confirmed,14,Guangzhou,2,confirmed,
+confirmed,15,Júbilo Iwata,1,confirmed,
+confirmed,16,Hapoel Tel Aviv,1,confirmed,
+confirmed,17,Liaoning,1,confirmed,
+confirmed,18,Busan IPark,1,confirmed,
+confirmed,19,Tokyo Verdy,1,confirmed,
+confirmed,20,PAS Tehran,1,confirmed,
+confirmed,21,Gamba Osaka,1,confirmed,
+confirmed,22,Western Sydney Wanderers,1,confirmed,
+confirmed,23,Kashima Antlers,1,confirmed,
+mismatch,1,Esteghlal,,mismatch,"titles: 2 (1970, 1990–91) per P1 Wikipedia most-successful-clubs table (compiled lineage) / 1 (1990–91) per P2 SportsA"
+mismatch,2,JEF United Chiba,,mismatch,titles: 1 title; 1986 (Print 1) / 0 titles for JEF United Chiba; 1986 credited to Furukawa Electric (Print 2). Print 2

@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Mexico all-time top scorers (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/mexico-all-time-top-scorers/
+# Source: files/board-mexico-all-time-top-scorers.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,goals,goals_variant,sourcing_state,note
+confirmed,1,Javier Hernández,109,,52,,confirmed,
+confirmed,2,Raúl Jiménez,128,130,48,,confirmed,games: both figures carried (128 / 130)
+confirmed,3,Jared Borgetti,89,,46,,confirmed,
+confirmed,4,Luis Hernández,85,84,35,,confirmed,games: both figures carried (85 / 84)
+confirmed,5,Luis Roberto Alves (Zague),84,82,30,,confirmed,games: both figures carried (84 / 82)
+confirmed,6,Luis García,77,,28,,confirmed,
+confirmed,7,Andrés Guardado,180,182,28,,confirmed,games: both figures carried (180 / 182)
+mismatch,1,Cuauhtémoc Blanco,118,119,38,39,mismatch,games: both figures carried (118 / 119) goals: both figures carried (38 / 39)
+mismatch,2,Carlos Hermosillo,90,79,34,32,mismatch,games: both figures carried (90 / 79) goals: both figures carried (34 / 32)
+mismatch,3,Hugo Sánchez,,,29,30,mismatch,"games: , 58 (Basis A, unconfirmed). P1 and P2 print 58 goals: both figures carried (29 / 30)"
+cannot_verify,1,Enrique Borja,,,,,cannot_verify,"identity cannot verify (packet label) games: , 65 (Basis A, unconfirmed). P1 and P2 print 65 goals: , 31 (Basis A, unconfirmed). P1 and P2 print 31"
+cannot_verify,2,Oribe Peralta,84,82,,,cannot_verify,"games: both figures carried (84 / 82) goals: , 25 (Transfermarkt basis only). Only P3 prints the cell. P1 and P2 do not print him, so there is no second li"

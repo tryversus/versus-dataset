@@ -1,0 +1,15 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most goals in calendar year 2017 (men) | As of: 2017-12-31 | Board page: https://tryversus.io/leaderboards/calendar-year/goals/2017
+# Source: files/board-calendar-goals-2017.md | Data by Versus (tryversus.io), verified against two sources.
+rank,player,nation_club,goals,games,sourcing_state,variant_note
+1,Harry Kane,England / Tottenham Hotspur,56,52,confirmed,
+2,Lionel Messi,Argentina / Barcelona,54,64,confirmed,
+=3,Robert Lewandowski,Poland / Bayern Munich,53,55,confirmed,
+=3,Cristiano Ronaldo,Portugal / Real Madrid,53,59,mismatch,"Ronaldo 53 in 59 — MISMATCH (games only; goals agree on every chain). Goals: IFFHS 53 (3rd) + UEFA 53 + FIFA 53 + Sky Sports 53 — CONFIRMED as a goals figure; components also sum: Real Madrid 42 (FC Barcelona official club list) + Portugal 11 = 53. Games disagree: UEFA prints 59 (adopted), Sky Sports prints 60. Both figures are carried here; the board prints UEFA's 59."
+=3,Edinson Cavani,Uruguay / Paris Saint-Germain,53,62,confirmed,
+6,Pierre-Emerick Aubameyang,Gabon / Borussia Dortmund,43,51,confirmed,
+=7,Richmond Boakye,Ghana / Red Star Belgrade,42,51,mismatch,"Boakye 42 in 51 — MISMATCH (games only; goals agree on every chain). Goals: PA year-end list 42 + ESPN (42 for club and country in 2017) + Graphic Online (42) + GhanaSoccerNet (42) — the 42 is not in dispute. Games disagree: GhanaSoccerNet and GhanaStar print 42 in 51 appearances (adopted; consistent with the detailed split they carry — Red Star Belgrade 39 in 48 plus Ghana appearances), while ESPN and Graphic Online print 42 in 48 games. Both figures are carried here; the board prints 51."
+=7,Bas Dost,Netherlands / Sporting CP,42,—,cannot_verify,
+=7,Dragan Bošković,Montenegro / Bangkok United,42,—,mismatch,"Bošković 42 — MISMATCH (goals). Two lineages disagree on the combined total. Adopted: 42 — the 2017 Bangkok United season record (a calendar-year season, February–November 2017) credits Bošković as the club's top scorer with 38 league goals and 42 in all competitions, and he scored no goals for Montenegro in 2017 (no senior caps in the year), so the club total is the combined total. The other lineage: Goal's November Top 20 list and Football.ua's top-10 both print 41 in 37 games — a snapshot taken before Bangkok United's final cup fixtures of the season, which is the probable source of the one-goal gap; both figures are carried here and the board prints 42. League component agrees on both sides: 38 Thai League goals (SoccerPunter, National-Football-Teams and the Thai League record all print 38)."
+10,Ciro Immobile,Italy / Lazio,41,—,confirmed,
+11,Romelu Lukaku,"Belgium / Everton, Manchester United",40,—,cannot_verify,

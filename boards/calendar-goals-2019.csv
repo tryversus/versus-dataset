@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most goals in calendar year 2019 (men) | As of: 2019-12-31 | Board page: https://tryversus.io/leaderboards/calendar-year/goals/2019
+# Source: files/board-calendar-goals-2019.md | Data by Versus (tryversus.io), verified against two sources.
+rank,player,nation_club,goals,games,sourcing_state,variant_note
+1,Abderrazak Hamdallah,Morocco / Al-Nassr,57,38,confirmed,
+2,Robert Lewandowski,Poland / Bayern Munich,54,58,confirmed,
+3,Lionel Messi,Argentina / Barcelona,50,58,confirmed,
+4,Kylian Mbappé,France / Paris Saint-Germain,44,49,confirmed,
+=5,Raheem Sterling,England / Manchester City,43,63,confirmed,
+=5,Gabriel Barbosa (Gabigol),Brazil / Flamengo,43,59,confirmed,
+7,Alfredo Morelos,Colombia / Rangers,40,55,cannot_verify,
+8,Cristiano Ronaldo,Portugal / Juventus,39,50,confirmed,
+9,Carlos Vela,Mexico / Los Angeles FC,38,36,confirmed,
+=10,Andraž Šporar,Slovenia / Slovan Bratislava,36,46,cannot_verify,
+=10,Harry Kane,England / Tottenham Hotspur,36,47,confirmed,
+=10,Raúl Jiménez,Mexico / Wolverhampton Wanderers,36,—,confirmed,

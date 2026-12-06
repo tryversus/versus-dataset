@@ -1,0 +1,14 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most major titles | As of: 2026-10-27 | Board page: https://tryversus.io/most-major-titles-national-teams/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,titles_total,world_cups,continental_titles,detail,sourcing_state,note
+1,Argentina,19,3,16,3 World Cups · 16 Copa América,confirmed,
+2,Uruguay,17,2,15,2 World Cups · 15 Copa América,confirmed,
+3,Brazil,14,5,9,5 World Cups · 9 Copa América,confirmed,
+4,Mexico,13,0,13,0 World Cups · 13 Gold Cups,confirmed,
+5=,Germany,7,4,3,4 World Cups · 3 European Championships,confirmed,
+5=,Egypt,7,0,7,0 World Cups · 7 Africa Cup of Nations,confirmed,
+5=,USA,7,0,7,0 World Cups · 7 Gold Cups,confirmed,
+8=,Italy,6,4,2,4 World Cups · 2 European Championships,confirmed,
+8=,Spain,6,2,4,2 World Cups · 4 European Championships,confirmed,
+8=,New Zealand,6,0,6,0 World Cups · 6 OFC Nations Cups,confirmed,

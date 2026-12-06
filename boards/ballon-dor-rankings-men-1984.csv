@@ -1,0 +1,30 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1984 final standings (men) | As of: 1984 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1984
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1984.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Michel Platini,France,Juventus,128,contested,"Cell marked CONTESTED PENDING RULING in the packet. CONTESTED PENDING RULING (points, 1st, Michel Platini): podium-layer JSON carries 128 (RSSSF figure); Wikipedia prints 110. Governing row carries the JSON figure, 128, unresolved per the binding instruction."
+2,Jean Tigana,France,Bordeaux,57,confirmed,
+3,Preben Elkjær,Denmark,Hellas Verona,48,confirmed,
+4,Ian Rush,Wales,Liverpool,44,confirmed,
+5,Chalana,Portugal,Bordeaux,18,confirmed,
+6,Graeme Souness,Scotland,Sampdoria,16,confirmed,
+7,Harald Schumacher,West Germany,1. FC Köln,12,confirmed,
+8,Karl-Heinz Rummenigge,West Germany,Internazionale,10,confirmed,
+9,Alain Giresse,France,Bordeaux,9,confirmed,
+10,Bryan Robson,England,Manchester United,7,confirmed,
+11,Bernd Schuster,West Germany,Barcelona,6,confirmed,
+12,Enzo Scifo,Belgium,Anderlecht,5,confirmed,
+12,Maxime Bossis,France,Nantes,5,confirmed,
+14,Klaus Allofs,West Germany,1. FC Köln,3,confirmed,
+14,Antonio Cabrini,Italy,Juventus,3,confirmed,
+14,Hans-Peter Briegel,West Germany,Hellas Verona,3,confirmed,
+14,Rui Jordão,Portugal,Sporting CP,3,confirmed,
+18,Paul McStay,Scotland,Celtic,2,confirmed,
+18,Jesper Olsen,Denmark,Manchester United,2,confirmed,
+18,Morten Olsen,Denmark,Anderlecht,2,confirmed,
+18,Gordon Strachan,Scotland,Manchester United,2,confirmed,
+22,Rinat Dasayev,Soviet Union,Spartak Moscow,1,confirmed,
+22,Mark Hateley,England,Milan,1,confirmed,
+22,Silviu Lung,Romania,Universitatea Craiova,1,confirmed,
+22,Antonio Maceda,Spain,Sporting Gijón,1,confirmed,
+22,Torbjörn Nilsson,Sweden,IFK Göteborg,1,confirmed,

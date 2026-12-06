@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Japan all-time goal contributions (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/japan-all-time-goal-contributions/
+# Source: files/board-japan-all-time-goal-contributions.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,goals,goals_variant,assists,assists_sourcing,goal_contributions,sourcing_state,note
+confirmed,1,Shinji Okazaki,119,,50,,12,single_source_labelled,62,confirmed,
+confirmed,2,Keisuke Honda,98,,37,,23,single_source_labelled,60,confirmed,
+confirmed,3,Kazuyoshi Miura,89,76,55,50,5,single_source_labelled,55,confirmed,games: both figures carried (89 / 76) goals: both figures carried (55 / 50)
+confirmed,4,Shinji Kagawa,97,,31,,20,single_source_labelled,51,confirmed,
+confirmed,5,Shunsuke Nakamura,98,,24,,25,single_source_labelled,49,confirmed,
+confirmed,6,Junya Ito,,,,,29,single_source_labelled,45,confirmed,"identity cannot verify (packet label) games: 79, P3 only; one lineage, two sources required. goals: 16, P3 only; not in P1 or P2 top-10 tables."
+confirmed,7,Yasuhito Endo,152,,15,,28,single_source_labelled,43,confirmed,
+confirmed,8,Takumi Minamino,73,75,26,,11,single_source_labelled,37,confirmed,games: both figures carried (73 / 75)
+confirmed,9,Yuya Osako,57,,25,,8,single_source_labelled,33,confirmed,
+confirmed,10,Yuto Nagatomo,142,146,4,,28,single_source_labelled,32,confirmed,games: both figures carried (142 / 146)
+confirmed,11,Naohiro Takahara,,,,,6,single_source_labelled,29,confirmed,"identity cannot verify (packet label) games: 57, P3 only; one lineage, two sources required. goals: 23, P3 only; P2's top-10 cutoff at 24 places him below the table without printing his figure."
+confirmed,12,Alex,,,,,21,single_source_labelled,28,confirmed,"identity cannot verify (packet label) games: 82, P3 only; one lineage, two sources required. goals: 7, P3 only; one lineage, two sources required."

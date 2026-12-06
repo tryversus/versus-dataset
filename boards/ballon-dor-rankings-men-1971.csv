@@ -1,0 +1,27 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1971 final standings (men) | As of: 1971 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1971
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1971.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Johan Cruyff,Netherlands,Ajax,116,confirmed,
+2,Sandro Mazzola,Italy,Inter Milan,57,confirmed,
+3,George Best,Northern Ireland,Manchester United,56,confirmed,
+4,Günter Netzer,West Germany,Borussia Mönchengladbach,30,confirmed,
+5,Franz Beckenbauer,West Germany,Bayern Munich,27,confirmed,
+6,Gerd Müller,West Germany,Bayern Munich,18,confirmed,
+6,Josip Skoblar,Yugoslavia,Marseille,18,confirmed,
+8,Martin Chivers,England,Tottenham Hotspur,12,contested,"MISMATCH / CONTESTED — Place 8, Martin Chivers, Points: Wikipedia table and RSSSF table (governing) both print 12 points; both sources note France Football itself reports Chivers with 13 points. Player, club (Tottenham Hotspur) and place (8th) agree."
+9,Piet Keizer,Netherlands,Ajax,9,confirmed,
+10,Bobby Moore,England,West Ham United,7,confirmed,
+10,Ferenc Bene,Hungary,Újpest,7,confirmed,
+12,Yevhen Rudakov,Soviet Union,Dynamo Kyiv,6,confirmed,
+13,Giacinto Facchetti,Italy,Internazionale,4,confirmed,
+13,Mimis Domazos,Greece,Panathinaikos,4,confirmed,
+15,Pirri,Spain,Real Madrid,3,confirmed,
+15,Dragan Džajić,Yugoslavia,Red Star Belgrade,3,confirmed,
+15,Berti Vogts,West Germany,Borussia Mönchengladbach,3,confirmed,
+18,Terry Cooper,England,Leeds United,2,confirmed,
+18,Francis Lee,England,Manchester City,2,confirmed,
+18,Wolfgang Overath,West Germany,1. FC Köln,2,confirmed,
+18,Wilfried Van Moer,Belgium,Standard Liège,2,confirmed,
+22,Bobby Charlton,England,Manchester United,1,confirmed,
+22,Albert Shesternyov,Soviet Union,CSKA Moscow,1,confirmed,

@@ -1,0 +1,27 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2015 final standings (men) | As of: 2015 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2015
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2015.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Lionel Messi,Argentina,Barcelona,41.33%,confirmed,
+2,Cristiano Ronaldo,Portugal,Real Madrid,27.76%,confirmed,
+3,Neymar,Brazil,Barcelona,7.86%,confirmed,
+4,Robert Lewandowski,Poland,Bayern Munich,4.17%,confirmed,
+5,Luis Suárez,Uruguay,Barcelona,3.38%,confirmed,
+6,Thomas Müller,Germany,Bayern Munich,2.21%,confirmed,
+7,Manuel Neuer,Germany,Bayern Munich,1.97%,confirmed,
+8,Eden Hazard,Belgium,Chelsea,1.33%,confirmed,
+9,Andrés Iniesta,Spain,Barcelona,1.24%,confirmed,
+10,Alexis Sánchez,Chile,Arsenal,1.18%,confirmed,
+11,Zlatan Ibrahimović,Sweden,Paris Saint-Germain,1.13%,confirmed,
+12,Yaya Touré,Ivory Coast,Manchester City,0.89%,confirmed,
+13,Sergio Agüero,Argentina,Manchester City,0.86%,confirmed,
+14,Javier Mascherano,Argentina,Barcelona,0.79%,confirmed,
+15,Paul Pogba,France,Juventus,0.72%,confirmed,
+16,Gareth Bale,Wales,Real Madrid,0.65%,confirmed,
+17,Arturo Vidal,Chile,Juventus / Bayern Munich,0.58%,confirmed,
+18,Kevin De Bruyne,Belgium,VfL Wolfsburg / Manchester City,0.47%,confirmed,
+19,James Rodríguez,Colombia,Real Madrid,0.45%,confirmed,
+20,Karim Benzema,France,Real Madrid,0.40%,confirmed,
+21,Toni Kroos,Germany,Real Madrid,0.2931%,confirmed,
+22,Arjen Robben,Netherlands,Bayern Munich,0.2930%,confirmed,
+23,Ivan Rakitić,Croatia,Barcelona,0.05%,confirmed,

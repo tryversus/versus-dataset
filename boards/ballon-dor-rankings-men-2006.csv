@@ -1,0 +1,30 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2006 final standings (men) | As of: 2006 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2006
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2006.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Fabio Cannavaro,Italy,Real Madrid,173,mismatch,"Cell marked [MISMATCH] in the packet. Place 1, Fabio Cannavaro, Club cell MISMATCH: podium layer (JSON) prints Real Madrid; both full-list sources print Juventus / Real Madrid (Wikipedia — 2006 Ballon d'Or; RSSSF europa-poy06). Podium figure carried exactly per the JSON as instructed."
+2,Gianluigi Buffon,Italy,Juventus,124,confirmed,
+3,Thierry Henry,France,Arsenal,121,confirmed,
+4,Ronaldinho,Brazil,Barcelona,73,confirmed,
+5,Zinedine Zidane,France,None (retired),71,mismatch,"Cell marked [MISMATCH] in the packet. Place 5, Zinedine Zidane, Club cell MISMATCH: podium layer (JSON) prints None (retired); Wikipedia — 2006 Ballon d'Or prints Real Madrid and RSSSF europa-poy06 prints Real Madrid / Retired. Podium figure carried exactly per the JSON as instructed."
+6,Samuel Eto'o,Cameroon,Barcelona,67,confirmed,
+7,Miroslav Klose,Germany,Werder Bremen,29,confirmed,
+8,Didier Drogba,Ivory Coast,Chelsea,25,confirmed,
+9,Andrea Pirlo,Italy,Milan,17,confirmed,
+10,Jens Lehmann,Germany,Arsenal,13,confirmed,
+11,Deco,Portugal,Barcelona,11,confirmed,
+11,Kaká,Brazil,Milan,11,confirmed,
+13,Franck Ribéry,France,Marseille,9,confirmed,
+14,Gennaro Gattuso,Italy,Milan,5,confirmed,
+14,Patrick Vieira,France,Juventus / Inter Milan,5,confirmed,
+14,Cristiano Ronaldo,Portugal,Manchester United,5,confirmed,
+17,Frank Lampard,England,Chelsea,3,confirmed,
+17,Lukas Podolski,Germany,1. FC Köln / Bayern Munich,3,confirmed,
+17,Carles Puyol,Spain,Barcelona,3,confirmed,
+20,Juninho Pernambucano,Brazil,Lyon,2,confirmed,
+20,Lionel Messi,Argentina,Barcelona,2,confirmed,
+20,Luca Toni,Italy,Fiorentina,2,confirmed,
+20,John Terry,England,Chelsea,2,confirmed,
+20,Gianluca Zambrotta,Italy,Juventus / Barcelona,2,confirmed,
+25,Philipp Lahm,Germany,Bayern Munich,1,confirmed,
+25,David Villa,Spain,Valencia,1,confirmed,

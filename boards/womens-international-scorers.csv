@@ -1,0 +1,14 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: All-time women's international scorers | As of: 2026-10-27 | Board page: https://tryversus.io/most-womens-international-goals/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,nation,games,goals,sourcing_state,note
+1,Christine Sinclair,Canada,331,190,confirmed,VERIFIED — retired
+2,Abby Wambach,USA,255,184,confirmed,VERIFIED — retired (an older list gives 256 caps; goals agree everywhere)
+3,Mia Hamm,USA,276,158,confirmed,VERIFIED — retired (caps 276 on the current list vs 275 on an older one)
+4,Maysa Jbarah,Jordan,,,partial_held_range,"Figure held as a range, never a single picked number. March 2026 list version: 134 goals, 140 caps; Jordan list version: 144 goals, 151 caps; By-country list version (latest cap 7 Oct 2026): 147 goals, 153 caps; Player infobox as of 7 Oct 2026: 146 goals, 153 caps. ACTIVE AND MOVING. A Jordan FA footnote records that 10 of her goals and 11 of her matches are not recognized by FIFA, which is part of why the versions diverge."
+5,Carli Lloyd,USA,316,134,confirmed,VERIFIED — retired
+6,Kristine Lilly,USA,354,130,confirmed,VERIFIED — retired
+7,Birgit Prinz,Germany,214,128,confirmed,VERIFIED — retired
+8,Alex Morgan,USA,224,123,confirmed,VERIFIED — retired Sep 2024
+9,Marta,Brazil,200,121,confirmed,"VERIFIED — full-internationals basis (federation basis prints 122 goals with caps split 189 vs 206, recorded unblended in core-marta.md); no Brazil appearance or goal recorded in 2026; total unmoved since 2 Aug 2025"
+10,Julie Fleeting,Scotland,118,116,confirmed,VERIFIED — retired (caps 118 current vs 120–121 on older lists)

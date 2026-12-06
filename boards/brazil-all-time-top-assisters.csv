@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Brazil all-time top assisters (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/brazil-all-time-top-assisters/
+# Source: files/board-brazil-all-time-top-assisters.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,assists,assists_sourcing,sourcing_state,note
+confirmed,1,Neymar,130,,59,single_source_labelled,confirmed,
+confirmed,2,Pelé,92,,44,single_source_labelled,confirmed,
+confirmed,3,Ronaldo,98,99,32,single_source_labelled,confirmed,games: both figures carried (98 / 99)
+confirmed,4,Ronaldinho,97,,29,single_source_labelled,confirmed,
+confirmed,5,Robinho,100,,23,single_source_labelled,confirmed,
+confirmed,6,Kaká,,,23,single_source_labelled,confirmed,"games: , labelled single-source claim only: 92 (Print 3, lineage B); no second lineage in pack"
+confirmed,7,Roberto Carlos,125,127,22,single_source_labelled,confirmed,games: both figures carried (125 / 127)
+confirmed,8,Dani Alves,126,,21,single_source_labelled,confirmed,
+confirmed,9,Zico,71,,21,single_source_labelled,confirmed,
+confirmed,10,Bebeto,75,77,19,single_source_labelled,confirmed,games: both figures carried (75 / 77)
+confirmed,11,Zizinho,,,19,single_source_labelled,confirmed,"games: , labelled single-source claim only: 54 (Print 3, lineage B); no second lineage in pack"
+cannot_verify,1,Cafu,,,,,cannot_verify,"games: , labelled single-source claim only: 142 (Print 2, lineage A); no second lineage in pack assists: , no figure printed anywhere in the pack; absence from Print 3 is era or coverage absence, not a zero"

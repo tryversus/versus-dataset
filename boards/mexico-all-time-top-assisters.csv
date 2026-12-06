@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Mexico all-time top assisters (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/mexico-all-time-top-assisters/
+# Source: files/board-mexico-all-time-top-assisters.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,assists,assists_sourcing,sourcing_state,note
+confirmed,1,Andrés Guardado,180,182,31,single_source_labelled,confirmed,games: both figures carried (180 / 182)
+confirmed,2,Giovani dos Santos,,,23,single_source_labelled,confirmed,"games: 107, P3 apps 107 only (Transfermarkt lineage); absent from P1 and P2 is coverage, not a second source."
+confirmed,3,Raúl Jiménez,128,130,16,single_source_labelled,confirmed,games: both figures carried (128 / 130)
+confirmed,4,Héctor Herrera,,,16,single_source_labelled,confirmed,"games: 105, P3 apps 105 only (Transfermarkt lineage)."
+confirmed,5,Cuauhtémoc Blanco,118,119,15,single_source_labelled,confirmed,games: both figures carried (118 / 119)
+confirmed,6,Uriel Antuna,,,15,single_source_labelled,confirmed,"games: 65, P3 apps 65 only (Transfermarkt lineage)."
+confirmed,7,Chicharito,109,,13,single_source_labelled,confirmed,
+confirmed,8,Miguel Layún,,,13,single_source_labelled,confirmed,"games: 72, P3 apps 72 only (Transfermarkt lineage)."
+confirmed,9,Hirving Lozano,,,12,single_source_labelled,confirmed,"games: 76, P3 apps 76 only (Transfermarkt lineage); P1 prints no caps for him."
+confirmed,10,Orbelín Pineda,,,10,single_source_labelled,confirmed,"games: 97, P3 apps 97 only (Transfermarkt lineage)."
+cannot_verify,1,Pablo Barrera,,,,,cannot_verify,"identity cannot verify (packet label) games: , not printed in any source of the pack. assists: , not printed in any source of the pack."
+cannot_verify,2,Roberto Alvarado,,,,,cannot_verify,"identity cannot verify (packet label) games: , not printed in any source of the pack. assists: , not printed in any source of the pack."

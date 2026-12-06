@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Saudi Arabia all-time top scorers (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/saudi-arabia-all-time-top-scorers/
+# Source: files/board-saudi-arabia-all-time-top-scorers.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,goals,goals_variant,sourcing_state,note
+mismatch,1,Sami Al-Jaber,156,118,46,41,mismatch,games: both figures carried (156 / 118) goals: both figures carried (46 / 41)
+mismatch,2,Yasser Al-Qahtani,108,112,42,39,mismatch,games: both figures carried (108 / 112) goals: both figures carried (42 / 39)
+mismatch,3,Obeid Al-Dosari,94,63,41,31,mismatch,games: both figures carried (94 / 63) goals: both figures carried (41 / 31)
+mismatch,4,Talal Al-Meshal,60,49,32,27,mismatch,games: both figures carried (60 / 49) goals: both figures carried (32 / 27)
+mismatch,5,Salem Al-Dawsari,114,110,27,26,mismatch,games: both figures carried (114 / 110) goals: both figures carried (27 / 26)
+mismatch,6,Hamzah Idris,66,47,26,13,mismatch,games: both figures carried (66 / 47) goals: both figures carried (26 / 13)
+mismatch,7,Fahad Al-Mehallel,87,61,26,19,mismatch,games: both figures carried (87 / 61) goals: both figures carried (26 / 19)
+mismatch,8,Mohammed Al-Sahlawi,39,42,23,28,mismatch,games: both figures carried (39 / 42) goals: both figures carried (23 / 28)
+cannot_verify,1,Majed Abdullah,116,117,,,cannot_verify,games: both figures carried (116 / 117) goals: 72 (single lineage: Print 1 and Print 2
+cannot_verify,2,Mohammad Al-Sahlawi,,,,,cannot_verify,games: 42 (single lineage: Print 1 table and Print 2 by-goals list goals: 28 (single lineage: Print 1 and Print 2
+cannot_verify,3,Khaled Al-Muwallid,,,,,cannot_verify,identity cannot verify (packet label) games: 114 (single lineage: Print 1 team table goals: 28 (single lineage: Print 1
+cannot_verify,4,Khalid Massad,,,,,cannot_verify,"identity cannot verify (packet label) games: , 79 apps in Print 3 (Transfermarkt) only; Prints 1 and 2 do not print this player, so there is no second inde goals: , 20 goals in Print 3 (Transfermarkt) only; Prints 1 and 2 do not print this player, so there is no second ind"

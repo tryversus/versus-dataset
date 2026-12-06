@@ -1,0 +1,31 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1965 final standings (men) | As of: 1965 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1965
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1965.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Eusébio,Portugal,Benfica,67,mismatch,"MISMATCH — Place 12, Karl-Heinz Schnellinger, Club: Wikipedia (governing) prints ""Roma / Milan""; RSSSF prints ""Milan"" only. Points (6) agree; the full-list sample cross-check in pull-notes.md also agrees on the 1965 list from 1st Eusébio 67 through 25th Ivor Allchurch 1."
+2,Giacinto Facchetti,Italy,Inter Milan,59,confirmed,
+3,Luis Suárez,Spain,Inter Milan,45,confirmed,
+4,Paul Van Himst,Belgium,Anderlecht,25,confirmed,
+5,Bobby Charlton,England,Manchester United,19,confirmed,
+6,Flórián Albert,Hungary,Ferencváros,14,confirmed,
+7,Gianni Rivera,Italy,Milan,10,confirmed,
+8,Georgi Asparuhov,Bulgaria,Levski Sofia,9,confirmed,
+8,Sandro Mazzola,Italy,Internazionale,9,confirmed,
+8,Valery Voronin,Soviet Union,Torpedo Moscow,9,confirmed,
+11,Denis Law,Scotland,Manchester United,8,confirmed,
+12,Karl-Heinz Schnellinger,West Germany,Roma / Milan,6,mismatch,"MISMATCH — Place 12, Karl-Heinz Schnellinger, Club: Wikipedia (governing) prints ""Roma / Milan""; RSSSF prints ""Milan"" only. Points (6) agree; the full-list sample cross-check in pull-notes.md also agrees on the 1965 list from 1st Eusébio 67 through 25th Ivor Allchurch 1."
+13,Jim Baxter,Scotland,Rangers / Sunderland,5,mismatch,"MISMATCH — Place 13, Jim Baxter, Club: Wikipedia (governing) prints ""Rangers / Sunderland""; RSSSF prints ""Sunderland"" only."
+13,Ferenc Puskás,Spain,Real Madrid,5,confirmed,
+15,Mario Corso,Italy,Internazionale,3,confirmed,
+15,Lev Yashin,Soviet Union,Dynamo Moscow,3,confirmed,
+17,Amancio,Spain,Real Madrid,2,confirmed,
+17,Franz Beckenbauer,West Germany,Bayern Munich,2,confirmed,
+17,Ferenc Bene,Hungary,Újpest,2,confirmed,
+17,Mário Coluna,Portugal,Benfica,2,confirmed,
+17,Milan Galić,Yugoslavia,Partizan,2,confirmed,
+17,Philippe Gondet,France,Nantes,2,confirmed,
+17,Andrej Kvašňák,Czechoslovakia,Sparta Prague,2,confirmed,
+17,Slava Metreveli,Soviet Union,Dinamo Tbilisi,2,confirmed,
+25,Ivor Allchurch,Wales,Cardiff City / Swansea Town,1,mismatch,"MISMATCH — Place 12, Karl-Heinz Schnellinger, Club: Wikipedia (governing) prints ""Roma / Milan""; RSSSF prints ""Milan"" only. Points (6) agree; the full-list sample cross-check in pull-notes.md also agrees on the 1965 list from 1st Eusébio 67 through 25th Ivor Allchurch 1. MISMATCH — Place 25, Ivor Allchurch, Club: Wikipedia (governing) prints ""Cardiff City / Swansea Town""; RSSSF prints ""Cardiff City"" only."
+25,Sigfried Held,West Germany,Kickers Offenbach / Borussia Dortmund,1,mismatch,"MISMATCH — Place 12, Karl-Heinz Schnellinger, Club: Wikipedia (governing) prints ""Roma / Milan""; RSSSF prints ""Milan"" only. Points (6) agree; the full-list sample cross-check in pull-notes.md also agrees on the 1965 list from 1st Eusébio 67 through 25th Ivor Allchurch 1. MISMATCH — Place 25, Sigfried Held, Club: Wikipedia (governing) prints ""Kickers Offenbach / Borussia Dortmund""; RSSSF prints ""Borussia Dortmund"" only."
+25,Köbi Kuhn,Switzerland,Zürich,1,mismatch,"MISMATCH — Place 12, Karl-Heinz Schnellinger, Club: Wikipedia (governing) prints ""Roma / Milan""; RSSSF prints ""Milan"" only. Points (6) agree; the full-list sample cross-check in pull-notes.md also agrees on the 1965 list from 1st Eusébio 67 through 25th Ivor Allchurch 1."

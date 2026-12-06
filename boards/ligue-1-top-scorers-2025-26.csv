@@ -1,0 +1,23 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ligue 1 top scorers 2025/26 (closed season) | As of: 2026-12-03 | Board page: https://tryversus.io/ligue-1-top-scorers-2025-26
+# Source: files/board-ligue-1-top-scorers-2025-26.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,club,games,goals,sourcing_state,note
+confirmed,1,Estéban Lepaul,,34,21,confirmed,club: Angers and Stade Rennais FC (two clubs)
+confirmed,2,Mason Greenwood,,32,16,confirmed,club: Olympique Marseille
+confirmed,3,Joaquín Panichelli,,27,16,confirmed,club: RC Strasbourg Alsace
+confirmed,4,Folarin Balogun,,30,13,confirmed,club: AS Monaco
+confirmed,5,Lassine Sinayoko,,32,12,confirmed,club: AJ Auxerre
+confirmed,6,Odsonne Édouard,,29,12,confirmed,club: RC Lens
+confirmed,7,Wesley Saïd,,29,12,confirmed,club: RC Lens
+confirmed,8,Florian Thauvin,,33,11,confirmed,club: RC Lens
+confirmed,9,Corentin Tolisso,,30,11,confirmed,club: Olympique Lyon
+confirmed,10,Pavel Sulc,,27,11,confirmed,club: Olympique Lyon
+confirmed,11,Bradley Barcola,,29,11,confirmed,club: Paris Saint-Germain
+confirmed,12,Ansu Fati,,25,11,confirmed,club: AS Monaco
+confirmed,13,Ousmane Dembélé,,22,10,confirmed,club: Paris Saint-Germain
+confirmed,14,Pierre-Emerick Aubameyang,,30,10,confirmed,club: Olympique Marseille
+confirmed,15,Pablo Pagis,,28,10,confirmed,club: FC Lorient
+confirmed,16,Martial Godo,,28,10,confirmed,club: RC Strasbourg Alsace
+confirmed,17,Bamba Dieng,,22,10,confirmed,club: FC Lorient
+confirmed,18,Ilan Kebbal,,29,9,confirmed,club: Paris FC
+confirmed,19,Romain Del Castillo,,32,9,confirmed,club: Stade Brestois 29

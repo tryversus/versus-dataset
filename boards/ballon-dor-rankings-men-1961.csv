@@ -1,0 +1,47 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1961 final standings (men) | As of: 1961 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1961
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1961.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Omar Sívori,Italy,Juventus,46,confirmed,
+2,Luis Suárez,Spain,Inter Milan,40,mismatch,"MISMATCH — Place 2, Luis Suárez, Club: governing (JSON / RSSSF) Inter Milan (Internazionale); Wikipedia prints Barcelona / Internazionale (both clubs in calendar year)."
+3,Johnny Haynes,England,Fulham,22,confirmed,
+4,Lev Yashin,Soviet Union,Dynamo Moscow,21,confirmed,
+5,Ferenc Puskás,Spain,Real Madrid,16,mismatch,"MISMATCH — Place 5, Ferenc Puskás, Nationality: governing (JSON / RSSSF) Spain; Wikipedia prints Hungary. Player, club (Real Madrid) and points (16) agree."
+6,Alfredo Di Stéfano,Spain,Real Madrid,13,confirmed,
+6,Uwe Seeler,West Germany,Hamburger SV,13,confirmed,
+8,John Charles,Wales,Juventus,10,confirmed,
+9,Paco Gento,Spain,Real Madrid,8,mismatch,"MISMATCH — Place 9, Paco Gento, Points: governing (France Football printed edition, per RSSSF note, and Wikipedia) 8; RSSSF table recount prints 7."
+10,José Águas,Portugal,Benfica,5,confirmed,
+10,Bobby Charlton,England,Manchester United,5,confirmed,
+10,Gyula Grosics,Hungary,Tatabánya,5,confirmed,
+10,Gerhard Hanappi,Austria,Rapid Wien,5,confirmed,
+10,Josef Masopust,Czechoslovakia,Dukla Prague,5,confirmed,
+10,José Santamaría,Spain,Real Madrid,5,confirmed,
+10,Dragoslav Šekularac,Yugoslavia,Red Star Belgrade,5,confirmed,
+17,Danny Blanchflower,Northern Ireland,Tottenham Hotspur,4,confirmed,
+17,Germano,Portugal,Benfica,4,confirmed,
+17,Kurt Hamrin,Sweden,Fiorentina,4,confirmed,
+17,Mikheil Meskhi,Soviet Union,Dinamo Tbilisi,4,confirmed,
+17,Viktor Ponedelnik,Soviet Union,SKA Rostov-on-Don,4,confirmed,
+17,Horst Szymaniak,West Germany,Catania,4,confirmed,"Club-form variants (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): Horst Szymaniak (Catania vs Karlsruher SC / Catania), Denis Law (Torino vs Manchester City / Torino), Pierre Bernard (Nîmes vs Sedan / Nîmes), Jimmy Greaves (Tottenham Hotspur vs Chelsea / Milan / Tottenham Hotspur), Slava Metreveli (Dynamo Moscow in RSSSF vs Torpedo Moscow in Wikipedia), Lajos Tichy (Vasas Budapest in RSSSF vs Budapest Honvéd in Wikipedia)."
+23,José Augusto,Portugal,Benfica,3,confirmed,
+23,Denis Law,Scotland,Torino,3,confirmed,"Club-form variants (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): Horst Szymaniak (Catania vs Karlsruher SC / Catania), Denis Law (Torino vs Manchester City / Torino), Pierre Bernard (Nîmes vs Sedan / Nîmes), Jimmy Greaves (Tottenham Hotspur vs Chelsea / Milan / Tottenham Hotspur), Slava Metreveli (Dynamo Moscow in RSSSF vs Torpedo Moscow in Wikipedia), Lajos Tichy (Vasas Budapest in RSSSF vs Budapest Honvéd in Wikipedia)."
+23,Slava Metreveli,Soviet Union,Dynamo Moscow,3,confirmed,"Club-form variants (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): Horst Szymaniak (Catania vs Karlsruher SC / Catania), Denis Law (Torino vs Manchester City / Torino), Pierre Bernard (Nîmes vs Sedan / Nîmes), Jimmy Greaves (Tottenham Hotspur vs Chelsea / Milan / Tottenham Hotspur), Slava Metreveli (Dynamo Moscow in RSSSF vs Torpedo Moscow in Wikipedia), Lajos Tichy (Vasas Budapest in RSSSF vs Budapest Honvéd in Wikipedia)."
+23,Max Morlock,West Germany,1. FC Nürnberg,3,confirmed,
+23,Horst Nemec,Austria,Austria Wien,3,confirmed,
+28,Pierre Bernard,France,Nîmes,2,confirmed,"Club-form variants (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): Horst Szymaniak (Catania vs Karlsruher SC / Catania), Denis Law (Torino vs Manchester City / Torino), Pierre Bernard (Nîmes vs Sedan / Nîmes), Jimmy Greaves (Tottenham Hotspur vs Chelsea / Milan / Tottenham Hotspur), Slava Metreveli (Dynamo Moscow in RSSSF vs Torpedo Moscow in Wikipedia), Lajos Tichy (Vasas Budapest in RSSSF vs Budapest Honvéd in Wikipedia)."
+28,Gert Dörfel,West Germany,Hamburger SV,2,confirmed,
+28,Norbert Eschmann,Switzerland,Stade Français,2,confirmed,
+28,Jimmy Greaves,England,Tottenham Hotspur,2,confirmed,"Club-form variants (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): Horst Szymaniak (Catania vs Karlsruher SC / Catania), Denis Law (Torino vs Manchester City / Torino), Pierre Bernard (Nîmes vs Sedan / Nîmes), Jimmy Greaves (Tottenham Hotspur vs Chelsea / Milan / Tottenham Hotspur), Slava Metreveli (Dynamo Moscow in RSSSF vs Torpedo Moscow in Wikipedia), Lajos Tichy (Vasas Budapest in RSSSF vs Budapest Honvéd in Wikipedia)."
+28,Lucien Muller,France,Stade Reims,2,confirmed,
+28,Costa Pereira,Portugal,Benfica,2,confirmed,
+28,Lajos Tichy,Hungary,Vasas Budapest,2,confirmed,"Club-form variants (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): Horst Szymaniak (Catania vs Karlsruher SC / Catania), Denis Law (Torino vs Manchester City / Torino), Pierre Bernard (Nîmes vs Sedan / Nîmes), Jimmy Greaves (Tottenham Hotspur vs Chelsea / Milan / Tottenham Hotspur), Slava Metreveli (Dynamo Moscow in RSSSF vs Torpedo Moscow in Wikipedia), Lajos Tichy (Vasas Budapest in RSSSF vs Budapest Honvéd in Wikipedia)."
+35,Charles Antenen,Switzerland,La Chaux-de-Fonds,1,confirmed,
+35,Mário Coluna,Portugal,Benfica,1,confirmed,
+35,Eusébio,Portugal,Benfica,1,confirmed,
+35,Gernot Fraydl,Austria,Austria Wien,1,confirmed,
+35,Karl Koller,Austria,First Vienna,1,confirmed,
+35,Rudolf Kučera,Czechoslovakia,Dukla Prague,1,confirmed,
+35,Dumitru Macri,Romania,Rapid București,1,confirmed,
+35,Jimmy McIlroy,Northern Ireland,Burnley,1,confirmed,
+35,Karl Stotz,Austria,Austria Wien,1,confirmed,

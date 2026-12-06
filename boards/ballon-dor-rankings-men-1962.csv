@@ -1,0 +1,31 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1962 final standings (men) | As of: 1962 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1962
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1962.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Josef Masopust,Czechoslovakia,Dukla Prague,65,confirmed,
+2,Eusébio,Portugal,Benfica,53,confirmed,
+3,Karl-Heinz Schnellinger,West Germany,1. FC Köln,33,confirmed,
+4,Dragoslav Šekularac,Yugoslavia,Red Star Belgrade,26,confirmed,
+5,Jef Jurion,Belgium,Anderlecht,15,confirmed,
+6,Gianni Rivera,Italy,Milan,14,confirmed,
+7,Jimmy Greaves,England,Tottenham Hotspur,11,confirmed,
+8,John Charles,Wales,Roma,10,contested,"MISMATCH — Place 8, John Charles, Place and Points: table prints tied 8th with 10 points (Wikipedia; RSSSF's own note confirms the printed France Football edition reports Galić and Charles tied on 8th place with 10 points). RSSSF's table body instead lists Charles 9th with 9 points. Place 8, John Charles, Club: table prints Roma (RSSSF); the Wikipedia year article lists Juventus, Leeds United and Roma (in-year transfers). Contested cell (club presentation only)."
+8,Milan Galić,Yugoslavia,Partizan,10,mismatch,"MISMATCH — Place 8, John Charles, Place and Points: table prints tied 8th with 10 points (Wikipedia; RSSSF's own note confirms the printed France Football edition reports Galić and Charles tied on 8th place with 10 points). RSSSF's table body instead lists Charles 9th with 9 points."
+10,János Göröcs,Hungary,Újpest,6,confirmed,
+11,José Águas,Portugal,Benfica,4,confirmed,
+11,Raymond Kopa,France,Reims,4,confirmed,
+11,Denis Law,Scotland,Manchester United,4,contested,"Place 11, Denis Law, Club: table prints Manchester United (RSSSF); Wikipedia lists Torino and Manchester United (in-year transfer). Contested cell (club presentation only)."
+11,Omar Sívori,Argentina,Juventus,4,mismatch,"MISMATCH — Place 11, Omar Sívori, Nationality: table prints Argentina (Wikipedia, governing); RSSSF prints Italy."
+15,Luis del Sol,Spain,Juventus,3,contested,"Place 15, Luis del Sol, Club: table prints Juventus (RSSSF); Wikipedia lists Real Madrid and Juventus (in-year transfer). Contested cell (club presentation only)."
+15,Andrej Kvašňák,Czechoslovakia,Sparta Prague,3,confirmed,
+15,André Lerond,France,Stade Français,3,confirmed,
+15,Luis Suárez,Spain,Internazionale,3,confirmed,
+19,Flórián Albert,Hungary,Ferencváros,2,confirmed,
+19,Kurt Hamrin,Sweden,Fiorentina,2,confirmed,
+19,Horst Nemec,Austria,Austria Wien,2,confirmed,
+19,Joaquín Peiró,Spain,Atlético Madrid,2,contested,"Place 19, Joaquín Peiró, Club: table prints Atlético Madrid (RSSSF); Wikipedia lists Atlético Madrid and Torino (in-year transfer). Contested cell (club presentation only)."
+19,Viliam Schrojf,Czechoslovakia,Slovan Bratislava,2,confirmed,
+19,Ernő Solymosi,Hungary,Újpest,2,confirmed,
+25,Paco Gento,Spain,Real Madrid,1,confirmed,
+25,Ezio Pascutti,Italy,Bologna,1,confirmed,
+25,Lajos Tichy,Hungary,Budapest Honvéd,1,confirmed,

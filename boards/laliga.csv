@@ -1,0 +1,14 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: La Liga all-time scorers | As of: 2026-10-27 | Board page: https://tryversus.io/la-liga-all-time-scorers/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,goals,games,sourcing_state,note
+1,Lionel Messi,474,520,confirmed,
+2,Cristiano Ronaldo,311,292,confirmed,
+3,Telmo Zarra,251,,confirmed,Held in the league packet (no two-source figure); the store carries the cell blank and it ships blank.
+4,Karim Benzema,238,439,confirmed,
+5,Hugo Sánchez,234,347,confirmed,
+6,Raúl,228,550,confirmed,
+7,Alfredo Di Stéfano,227,329,confirmed,
+8,César Rodríguez,,,confirmed,Held in the league packet (goals and games both held); ships blank. Held in the league packet (goals and games both held); ships blank.
+9,Quini,219,448,confirmed,
+10,Pahiño,,278,confirmed,Held in the league packet; ships blank.

@@ -1,0 +1,33 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2004 final standings (men) | As of: 2004 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2004
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2004.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Andriy Shevchenko,Ukraine,Milan,175,confirmed,
+2,Deco,Portugal,Barcelona,139,mismatch,"Cell marked [MISMATCH] in the packet. Place 2, Deco, Club cell MISMATCH: printed Barcelona (podium layer JSON; RSSSF europa-poy04 also prints FC Barcelona only); Wikipedia — 2004 Ballon d'Or prints Porto / Barcelona. Podium figure carried exactly per the JSON as instructed."
+3,Ronaldinho,Brazil,Barcelona,133,confirmed,
+4,Thierry Henry,France,Arsenal,80,confirmed,
+5,Theodoros Zagorakis,Greece,Bologna,44,mismatch,"Cell marked [MISMATCH] in the packet. Place 5, Theodoros Zagorakis, Club cell MISMATCH: printed Bologna (podium layer JSON; RSSSF europa-poy04 also prints Bologna only); Wikipedia — 2004 Ballon d'Or prints AEK Athens / Bologna. Podium figure carried exactly per the JSON as instructed."
+6,Adriano,Brazil,Parma / Internazionale,27,mismatch,"Cell marked [MISMATCH] in the packet. Place 6, Adriano, Club cell MISMATCH: printed Parma / Internazionale (Wikipedia — 2004 Ballon d'Or); RSSSF europa-poy04 prints Internazionale only."
+7,Pavel Nedvěd,Czech Republic,Juventus,23,confirmed,
+8,Wayne Rooney,England,Everton,22,mismatch,"Cell marked [MISMATCH] in the packet. Place 8, Wayne Rooney, Club cell MISMATCH: printed Everton (Wikipedia — 2004 Ballon d'Or); RSSSF europa-poy04 prints Manchester United."
+9,Ricardo Carvalho,Portugal,Porto / Chelsea,18,mismatch,"Cell marked [MISMATCH] in the packet. Place 9, Ricardo Carvalho, Club cell MISMATCH: printed Porto / Chelsea (Wikipedia — 2004 Ballon d'Or); RSSSF europa-poy04 prints Chelsea only."
+9,Ruud van Nistelrooy,Netherlands,Manchester United,18,confirmed,
+11,Angelos Charisteas,Greece,Werder Bremen,15,confirmed,
+12,Cristiano Ronaldo,Portugal,Manchester United,11,confirmed,
+12,Milan Baroš,Czech Republic,Liverpool,11,confirmed,
+14,Zlatan Ibrahimović,Sweden,Ajax / Juventus,8,mismatch,"Cell marked [MISMATCH] in the packet. Place 14, Zlatan Ibrahimović, Club cell MISMATCH: printed Ajax / Juventus (Wikipedia — 2004 Ballon d'Or); RSSSF europa-poy04 prints Juventus only."
+15,Samuel Eto'o,Cameroon,Mallorca / Barcelona,7,mismatch,"Cell marked [MISMATCH] in the packet. Place 15, Samuel Eto'o, Club cell MISMATCH: printed Mallorca / Barcelona (Wikipedia — 2004 Ballon d'Or); RSSSF europa-poy04 prints FC Barcelona only."
+15,Kaká,Brazil,Milan,7,confirmed,
+17,Traianos Dellas,Greece,Roma,5,confirmed,
+17,Fernando Morientes,Spain,Monaco / Real Madrid,5,mismatch,"Cell marked [MISMATCH] in the packet. Place 17, Fernando Morientes, Club cell MISMATCH: printed Monaco / Real Madrid (Wikipedia — 2004 Ballon d'Or); RSSSF europa-poy04 prints Real Madrid only."
+17,Frank Lampard,England,Chelsea,5,confirmed,
+17,Didier Drogba,Ivory Coast,Marseille / Chelsea,5,mismatch,"Cell marked [MISMATCH] in the packet. Place 17, Didier Drogba, Club cell MISMATCH: printed Marseille / Chelsea (Wikipedia — 2004 Ballon d'Or); RSSSF europa-poy04 prints Chelsea only."
+17,Gianluigi Buffon,Italy,Juventus,5,confirmed,
+22,Luís Figo,Portugal,Real Madrid,4,confirmed,
+23,Zinedine Zidane,France,Real Madrid,3,confirmed,
+24,Rubén Baraja,Spain,Valencia,2,confirmed,
+24,Ludovic Giuly,France,Monaco / Barcelona,2,mismatch,"Cell marked [MISMATCH] in the packet. Place 24, Ludovic Giuly, Club cell MISMATCH: printed Monaco / Barcelona (Wikipedia — 2004 Ballon d'Or); RSSSF europa-poy04 prints FC Barcelona only."
+24,Maniche,Portugal,Porto,2,confirmed,
+24,Antonios Nikopolidis,Greece,Panathinaikos / Olympiacos,2,mismatch,"Cell marked [MISMATCH] in the packet. Place 24, Antonios Nikopolidis, Club cell MISMATCH: printed Panathinaikos / Olympiacos (Wikipedia — 2004 Ballon d'Or); RSSSF europa-poy04 prints Olympiakos only."
+28,Paolo Maldini,Italy,Milan,1,confirmed,
+28,Vicente,Spain,Valencia,1,confirmed,

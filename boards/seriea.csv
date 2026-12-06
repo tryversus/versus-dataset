@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Serie A all-time scorers | As of: 2026-10-27 | Board page: https://tryversus.io/serie-a-all-time-scorers/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,goals,games,sourcing_state,note
+1,Silvio Piola,274,537,confirmed,
+2,Francesco Totti,250,619,confirmed,
+3,Gunnar Nordahl,225,291,confirmed,
+4,Giuseppe Meazza,216,367,confirmed,
+4=,José Altafini,216,459,confirmed,
+6,Antonio Di Natale,209,445,confirmed,
+7,Roberto Baggio,205,452,confirmed,
+8,Ciro Immobile,201,359,confirmed,
+9,Kurt Hamrin,190,400,confirmed,
+10,Giuseppe Signori,188,344,confirmed,
+10=,Alessandro Del Piero,188,478,confirmed,
+10=,Alberto Gilardino,188,514,confirmed,

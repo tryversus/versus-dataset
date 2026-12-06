@@ -1,0 +1,36 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1996 final standings (men) | As of: 1996 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1996
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1996.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Matthias Sammer,Germany,Borussia Dortmund,144,confirmed,
+2,Ronaldo,Brazil,Barcelona,143,mismatch,"Cell marked [MISMATCH] in the packet. Place 2, Ronaldo, Club cell MISMATCH: printed Barcelona (podium layer JSON); Wikipedia — 1996 Ballon d'Or prints PSV Eindhoven / Barcelona; RSSSF europa-poy96 prints Internazionale. Podium figure carried exactly per the JSON as instructed. Place 2, Ronaldo, Points cell MISMATCH: printed 143 (podium layer JSON; recount used by both Wikipedia — 1996 Ballon d'Or and RSSSF europa-poy96); France Football's own printed total is 141 (noted on the RSSSF 1996 year page and in the Wikipedia article notes)."
+3,Alan Shearer,England,Newcastle United,107,mismatch,"Cell marked [MISMATCH] in the packet. Place 3, Alan Shearer, Club cell MISMATCH: printed Newcastle United (podium layer JSON; RSSSF europa-poy96 also prints Newcastle United only); Wikipedia — 1996 Ballon d'Or prints Blackburn Rovers / Newcastle United. Podium figure carried exactly per the JSON as instructed. Place 3, Alan Shearer, Points cell MISMATCH: printed 107 (podium layer JSON; recount used by both Wikipedia — 1996 Ballon d'Or and RSSSF europa-poy96); France Football's own printed total is 109 (noted on the RSSSF 1996 year page and in the Wikipedia article notes)."
+4,Alessandro Del Piero,Italy,Juventus,69,mismatch,"Cell marked [MISMATCH] in the packet. Place 4, Alessandro Del Piero, Points cell MISMATCH: printed 69 (podium layer JSON; recount used by both Wikipedia — 1996 Ballon d'Or and RSSSF europa-poy96); France Football's own printed total is 65 (noted on the RSSSF 1996 year page and in the Wikipedia article notes)."
+5,Jürgen Klinsmann,Germany,Bayern Munich,60,confirmed,
+6,Davor Šuker,Croatia,Real Madrid,38,confirmed,
+7,Eric Cantona,France,Manchester United,24,confirmed,
+8,Marcel Desailly,France,Milan,22,confirmed,
+9,Youri Djorkaeff,France,Internazionale,20,confirmed,
+10,Karel Poborský,Czech Republic,Slavia Prague / Manchester United,15,mismatch,"Cell marked [MISMATCH] in the packet. Place 10, Karel Poborský, Club cell MISMATCH: printed Slavia Prague / Manchester United (Wikipedia — 1996 Ballon d'Or); RSSSF europa-poy96 prints Manchester United only."
+11,Nwankwo Kanu,Nigeria,Ajax / Internazionale,14,mismatch,"Cell marked [MISMATCH] in the packet. Place 11, Nwankwo Kanu, Club cell MISMATCH: printed Ajax / Internazionale (Wikipedia — 1996 Ballon d'Or); RSSSF europa-poy96 prints Internazionale only."
+12,George Weah,Liberia,Milan,13,mismatch,"Cell marked [MISMATCH] in the packet. Place 12, George Weah, Points cell MISMATCH: printed 13 (Wikipedia — 1996 Ballon d'Or; RSSSF europa-poy96); France Football's own printed total is 17 (noted on the RSSSF 1996 year page and in the Wikipedia article notes)."
+13,Alen Bokšić,Croatia,Juventus,12,confirmed,
+13,Gabriel Batistuta,Argentina,Fiorentina,12,confirmed,
+13,Andreas Köpke,Germany,Marseille,12,confirmed,
+16,Fabrizio Ravanelli,Italy,Middlesbrough,9,confirmed,
+16,Predrag Mijatović,Yugoslavia,Real Madrid,9,confirmed,
+18,Didier Deschamps,France,Juventus,8,confirmed,
+19,Kubilay Türkyilmaz,Switzerland,Grasshopper,5,confirmed,
+20,David Seaman,England,Arsenal,4,confirmed,
+20,Raúl,Spain,Real Madrid,4,confirmed,
+22,Paolo Maldini,Italy,Milan,3,confirmed,
+22,Christian Ziege,Germany,Bayern Munich,3,confirmed,
+22,Patrik Berger,Czech Republic,Borussia Dortmund / Liverpool,3,mismatch,"Cell marked [MISMATCH] in the packet. Place 22, Patrik Berger, Club cell MISMATCH: printed Borussia Dortmund / Liverpool (Wikipedia — 1996 Ballon d'Or); RSSSF europa-poy96 prints Liverpool only."
+22,Trifon Ivanov,Bulgaria,Rapid Wien,3,confirmed,
+26,Radek Bejbl,Czech Republic,Slavia Prague / Atlético Madrid,2,mismatch,"Cell marked [MISMATCH] in the packet. Place 26, Radek Bejbl, Club cell MISMATCH: printed Slavia Prague / Atlético Madrid (Wikipedia — 1996 Ballon d'Or); RSSSF europa-poy96 prints Atlético Madrid only."
+26,Rui Costa,Portugal,Fiorentina,2,confirmed,
+28,Ronald de Boer,Netherlands,Ajax,1,confirmed,
+28,Luís Figo,Portugal,Barcelona,1,confirmed,
+28,Brian Laudrup,Denmark,Rangers,1,confirmed,
+28,Sergi,Spain,Barcelona,1,confirmed,
+28,Zinedine Zidane,France,Juventus,1,confirmed,

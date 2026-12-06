@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: England all-time top scorers (national team) | As of: 2026-12-03 | Board page: https://tryversus.io/england-all-time-top-scorers/
+# Source: files/board-england-all-time-top-scorers.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,games,games_variant,goals,goals_variant,sourcing_state,note
+confirmed,1,Wayne Rooney,120,,53,,confirmed,
+confirmed,2,Bobby Charlton,106,,49,,confirmed,
+confirmed,3,Gary Lineker,80,,48,,confirmed,
+confirmed,4,Jimmy Greaves,57,,44,,confirmed,
+confirmed,5,Michael Owen,89,,40,,confirmed,
+confirmed,6,Nat Lofthouse,33,,30,,confirmed,
+confirmed,7,Alan Shearer,63,,30,,confirmed,
+confirmed,8,Tom Finney,76,77,30,,confirmed,games: both figures carried (76 / 77)
+confirmed,9,Sir Bobby Charlton,106,,49,,confirmed,
+confirmed,10,Sir Tom Finney,76,77,30,,confirmed,games: both figures carried (76 / 77)
+mismatch,1,Harry Kane,126,127,91,93,mismatch,games: both figures carried (126 / 127) goals: both figures carried (91 / 93)
+mismatch,2,Vivian Woodward,23,29,29,38,mismatch,games: both figures carried (23 / 29) goals: both figures carried (29 / 38)

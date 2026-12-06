@@ -1,0 +1,27 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1966 final standings (men) | As of: 1966 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1966
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1966.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Bobby Charlton,England,Manchester United,81,confirmed,
+2,Eusébio,Portugal,Benfica,80,confirmed,
+3,Franz Beckenbauer,West Germany,Bayern Munich,59,confirmed,
+4,Bobby Moore,England,West Ham United,31,confirmed,
+5,Flórián Albert,Hungary,Ferencváros,23,confirmed,
+6,Ferenc Bene,Hungary,Újpest,8,confirmed,
+7,Lev Yashin,Soviet Union,Dynamo Moscow,6,mismatch,"MISMATCH — Places 7–9 (Lev Yashin, Alan Ball, János Farkas, all 6 points): Wikipedia (governing) orders them 7th, 8th and 9th respectively; RSSSF lists all three as tied at 7th. Points agree (6 each) in both sources."
+8,Alan Ball,England,Blackpool / Everton,6,mismatch,"MISMATCH — Places 7–9 (Lev Yashin, Alan Ball, János Farkas, all 6 points): Wikipedia (governing) orders them 7th, 8th and 9th respectively; RSSSF lists all three as tied at 7th. Points agree (6 each) in both sources. MISMATCH — Place 8, Alan Ball, Club: Wikipedia (governing) prints ""Blackpool / Everton""; RSSSF prints ""Everton"" only."
+9,János Farkas,Hungary,Vasas,6,mismatch,"MISMATCH — Places 7–9 (Lev Yashin, Alan Ball, János Farkas, all 6 points): Wikipedia (governing) orders them 7th, 8th and 9th respectively; RSSSF lists all three as tied at 7th. Points agree (6 each) in both sources."
+10,José Torres,Portugal,Benfica,5,confirmed,
+11,Mario Corso,Italy,Internazionale,4,confirmed,
+11,Valery Voronin,Soviet Union,Torpedo Moscow,4,confirmed,
+13,Mário Coluna,Portugal,Benfica,3,confirmed,
+14,Georgi Asparuhov,Bulgaria,Levski Sofia,2,confirmed,
+14,Gordon Banks,England,Leicester City,2,confirmed,
+14,Geoff Hurst,England,West Ham United,2,confirmed,
+14,Sandro Mazzola,Italy,Internazionale,2,confirmed,
+18,Igor Chislenko,Soviet Union,Dynamo Moscow,1,confirmed,
+18,Tony Dunne,Republic of Ireland,Manchester United,1,mismatch,"MISMATCH — Place 18, Tony Dunne, Nationality: Wikipedia (governing) prints ""Republic of Ireland""; RSSSF prints ""Northern Ireland"". Club (Manchester United) and points (1) agree."
+18,Helmut Haller,West Germany,Bologna,1,confirmed,
+18,Denis Law,Scotland,Manchester United,1,confirmed,
+18,Willi Schulz,West Germany,Hamburger SV,1,confirmed,
+18,Paul Van Himst,Belgium,Anderlecht,1,confirmed,

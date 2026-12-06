@@ -1,0 +1,241 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or podiums by year (first, second, third) | As of: 2026-12-03 | Board page: https://tryversus.io/leaderboards/ballon-dor/podiums
+# Source: files/board-ballon-dor-podiums.md | Data by Versus (tryversus.io), verified against two sources.
+year,award,place,player,club,points,sourcing_state,note
+1956,men,1,Stanley Matthews,Blackpool,47,confirmed,"CONTESTED PENDING RULING — 3rd, Kopa, club: Stade Reims carried (RSSSF overview); variant Real Madrid (Wikipedia; RSSSF year page)."
+1956,men,2,Alfredo Di Stéfano,Real Madrid,44,confirmed,"CONTESTED PENDING RULING — 3rd, Kopa, club: Stade Reims carried (RSSSF overview); variant Real Madrid (Wikipedia; RSSSF year page)."
+1956,men,3,Raymond Kopa,Stade Reims,33,contested,"CONTESTED PENDING RULING — 3rd, Kopa, club: Stade Reims carried (RSSSF overview); variant Real Madrid (Wikipedia; RSSSF year page)."
+1957,men,1,Alfredo Di Stéfano,Real Madrid,72,confirmed,CONTESTED PENDING RULING — 3rd place: Kopa carried 3rd on 16 points (RSSSF overview ordering); variant Edwards 3rd with Kopa unplaced on 16 (Wikipedia year article; RSSSF year page).
+1957,men,2,Billy Wright,Wolverhampton Wanderers,19,confirmed,CONTESTED PENDING RULING — 3rd place: Kopa carried 3rd on 16 points (RSSSF overview ordering); variant Edwards 3rd with Kopa unplaced on 16 (Wikipedia year article; RSSSF year page).
+1957,men,3,Raymond Kopa,Real Madrid,16,contested,CONTESTED PENDING RULING — 3rd place: Kopa carried 3rd on 16 points (RSSSF overview ordering); variant Edwards 3rd with Kopa unplaced on 16 (Wikipedia year article; RSSSF year page).
+1958,men,1,Raymond Kopa,Real Madrid,71,confirmed,
+1958,men,2,Helmut Rahn,Rot-Weiss Essen,40,confirmed,
+1958,men,3,Just Fontaine,Stade Reims,23,confirmed,
+1959,men,1,Alfredo Di Stéfano,Real Madrid,80,confirmed,"MISMATCH — 2nd, Kopa, club: Real Madrid carried; RSSSF year page prints Stade de Reims only; Wikipedia prints both clubs."
+1959,men,2,Raymond Kopa,Real Madrid,42,confirmed,"MISMATCH — 2nd, Kopa, club: Real Madrid carried; RSSSF year page prints Stade de Reims only; Wikipedia prints both clubs."
+1959,men,3,John Charles,Juventus,24,confirmed,"MISMATCH — 2nd, Kopa, club: Real Madrid carried; RSSSF year page prints Stade de Reims only; Wikipedia prints both clubs."
+1960,men,1,Luis Suárez,Barcelona,54,confirmed,
+1960,men,2,Ferenc Puskás,Real Madrid,37,confirmed,
+1960,men,3,Uwe Seeler,Hamburger SV,33,confirmed,
+1961,men,1,Omar Sívori,Juventus,46,confirmed,"MISMATCH — 2nd, Suárez, club: Inter Milan carried; Wikipedia prints Barcelona / Internazionale."
+1961,men,2,Luis Suárez,Inter Milan,40,confirmed,"MISMATCH — 2nd, Suárez, club: Inter Milan carried; Wikipedia prints Barcelona / Internazionale."
+1961,men,3,Johnny Haynes,Fulham,22,confirmed,"MISMATCH — 2nd, Suárez, club: Inter Milan carried; Wikipedia prints Barcelona / Internazionale."
+1962,men,1,Josef Masopust,Dukla Prague,65,confirmed,
+1962,men,2,Eusébio,Benfica,53,confirmed,
+1962,men,3,Karl-Heinz Schnellinger,1. FC Köln,33,confirmed,
+1963,men,1,Lev Yashin,Dynamo Moscow,73,confirmed,"MISMATCH — 2nd, Rivera, points: 55 carried; France Football's printed edition reports 56. MISMATCH — 3rd, Greaves, points: 50 carried; France Football's printed edition reports 51."
+1963,men,2,Gianni Rivera,Milan,55,confirmed,"MISMATCH — 2nd, Rivera, points: 55 carried; France Football's printed edition reports 56. MISMATCH — 3rd, Greaves, points: 50 carried; France Football's printed edition reports 51."
+1963,men,3,Jimmy Greaves,Tottenham Hotspur,50,confirmed,"MISMATCH — 2nd, Rivera, points: 55 carried; France Football's printed edition reports 56. MISMATCH — 3rd, Greaves, points: 50 carried; France Football's printed edition reports 51."
+1964,men,1,Denis Law,Manchester United,61,confirmed,
+1964,men,2,Luis Suárez,Inter Milan,43,confirmed,
+1964,men,3,Amancio,Real Madrid,38,confirmed,
+1965,men,1,Eusébio,Benfica,67,confirmed,
+1965,men,2,Giacinto Facchetti,Inter Milan,59,confirmed,
+1965,men,3,Luis Suárez,Inter Milan,45,confirmed,
+1966,men,1,Bobby Charlton,Manchester United,81,confirmed,
+1966,men,2,Eusébio,Benfica,80,confirmed,
+1966,men,3,Franz Beckenbauer,Bayern Munich,59,confirmed,
+1967,men,1,Flórián Albert,Ferencváros,68,confirmed,
+1967,men,2,Bobby Charlton,Manchester United,40,confirmed,
+1967,men,3,Jimmy Johnstone,Celtic,39,confirmed,
+1968,men,1,George Best,Manchester United,61,confirmed,
+1968,men,2,Bobby Charlton,Manchester United,53,confirmed,
+1968,men,3,Dragan Džajić,Red Star Belgrade,46,confirmed,
+1969,men,1,Gianni Rivera,Milan,83,confirmed,
+1969,men,2,Luigi Riva,Cagliari,79,confirmed,
+1969,men,3,Gerd Müller,Bayern Munich,38,confirmed,
+1970,men,1,Gerd Müller,Bayern Munich,77,confirmed,"MISMATCH / CONTESTED (packet label) — 2nd, Moore, points: 70 carried; France Football itself reports 69."
+1970,men,2,Bobby Moore,West Ham United,70,confirmed,"MISMATCH / CONTESTED (packet label) — 2nd, Moore, points: 70 carried; France Football itself reports 69."
+1970,men,3,Luigi Riva,Cagliari,65,confirmed,"MISMATCH / CONTESTED (packet label) — 2nd, Moore, points: 70 carried; France Football itself reports 69."
+1971,men,1,Johan Cruyff,Ajax,116,confirmed,
+1971,men,2,Sandro Mazzola,Inter Milan,57,confirmed,
+1971,men,3,George Best,Manchester United,56,confirmed,
+1972,men,1,Franz Beckenbauer,Bayern Munich,81,confirmed,
+1972,men,2,Gerd Müller,Bayern Munich,79,confirmed,
+1972,men,3,Günter Netzer,Borussia Mönchengladbach,79,confirmed,
+1973,men,1,Johan Cruyff,Barcelona,96,confirmed,"MISMATCH — 1st, Cruyff, club: Barcelona carried; Wikipedia year article prints Ajax / Barcelona."
+1973,men,2,Dino Zoff,Juventus,47,confirmed,"MISMATCH — 1st, Cruyff, club: Barcelona carried; Wikipedia year article prints Ajax / Barcelona."
+1973,men,3,Gerd Müller,Bayern Munich,44,confirmed,"MISMATCH — 1st, Cruyff, club: Barcelona carried; Wikipedia year article prints Ajax / Barcelona."
+1974,men,1,Johan Cruyff,Barcelona,116,confirmed,
+1974,men,2,Franz Beckenbauer,Bayern Munich,105,confirmed,
+1974,men,3,Kazimierz Deyna,Legia Warsaw,35,confirmed,
+1975,men,1,Oleg Blokhin,Dynamo Kyiv,122,confirmed,
+1975,men,2,Franz Beckenbauer,Bayern Munich,42,confirmed,
+1975,men,3,Johan Cruyff,Barcelona,27,confirmed,
+1976,men,1,Franz Beckenbauer,Bayern Munich,91,confirmed,
+1976,men,2,Rob Rensenbrink,Anderlecht,75,confirmed,
+1976,men,3,Ivo Viktor,Dukla Prague,52,confirmed,
+1977,men,1,Allan Simonsen,Borussia Mönchengladbach,74,confirmed,"Contested cell, club presentation only (packet label) — 2nd, Keegan, club: Hamburger SV carried (RSSSF and the podium layer agree); Wikipedia year article lists Liverpool and Hamburger SV."
+1977,men,2,Kevin Keegan,Hamburger SV,71,confirmed,"Contested cell, club presentation only (packet label) — 2nd, Keegan, club: Hamburger SV carried (RSSSF and the podium layer agree); Wikipedia year article lists Liverpool and Hamburger SV."
+1977,men,3,Michel Platini,Nancy,70,confirmed,"Contested cell, club presentation only (packet label) — 2nd, Keegan, club: Hamburger SV carried (RSSSF and the podium layer agree); Wikipedia year article lists Liverpool and Hamburger SV."
+1978,men,1,Kevin Keegan,Hamburger SV,87,confirmed,
+1978,men,2,Hans Krankl,Barcelona,81,confirmed,
+1978,men,3,Rob Rensenbrink,Anderlecht,50,confirmed,
+1979,men,1,Kevin Keegan,Hamburger SV,118,confirmed,
+1979,men,2,Karl-Heinz Rummenigge,Bayern Munich,52,confirmed,
+1979,men,3,Ruud Krol,Ajax,41,confirmed,
+1980,men,1,Karl-Heinz Rummenigge,Bayern Munich,122,confirmed,
+1980,men,2,Bernd Schuster,Barcelona,34,confirmed,
+1980,men,3,Michel Platini,Saint-Étienne,33,confirmed,
+1981,men,1,Karl-Heinz Rummenigge,Bayern Munich,106,confirmed,
+1981,men,2,Paul Breitner,Bayern Munich,64,confirmed,
+1981,men,3,Bernd Schuster,Barcelona,39,confirmed,
+1982,men,1,Paolo Rossi,Juventus,115,confirmed,"CONTESTED PENDING RULING — 3rd, Boniek, points: 53 carried (RSSSF); variant 39 (Wikipedia). MISMATCH — 2nd, Giresse, points: 64 carried (recount figure); France Football's own published total was 68."
+1982,men,2,Alain Giresse,Bordeaux,64,confirmed,"CONTESTED PENDING RULING — 3rd, Boniek, points: 53 carried (RSSSF); variant 39 (Wikipedia). MISMATCH — 2nd, Giresse, points: 64 carried (recount figure); France Football's own published total was 68."
+1982,men,3,Zbigniew Boniek,Juventus,53,contested,"CONTESTED PENDING RULING — 3rd, Boniek, points: 53 carried (RSSSF); variant 39 (Wikipedia). MISMATCH — 2nd, Giresse, points: 64 carried (recount figure); France Football's own published total was 68."
+1983,men,1,Michel Platini,Juventus,110,confirmed,
+1983,men,2,Kenny Dalglish,Liverpool,26,confirmed,
+1983,men,3,Allan Simonsen,Vejle,25,confirmed,
+1984,men,1,Michel Platini,Juventus,128,contested,"CONTESTED PENDING RULING — 1st, Platini, points: 128 carried (RSSSF); variant 110 (Wikipedia main-table lineage)."
+1984,men,2,Jean Tigana,Bordeaux,57,confirmed,"CONTESTED PENDING RULING — 1st, Platini, points: 128 carried (RSSSF); variant 110 (Wikipedia main-table lineage)."
+1984,men,3,Preben Elkjær,Hellas Verona,48,confirmed,"CONTESTED PENDING RULING — 1st, Platini, points: 128 carried (RSSSF); variant 110 (Wikipedia main-table lineage)."
+1985,men,1,Michel Platini,Juventus,127,confirmed,
+1985,men,2,Preben Elkjær,Hellas Verona,71,confirmed,
+1985,men,3,Bernd Schuster,Barcelona,46,confirmed,
+1986,men,1,Igor Belanov,Dynamo Kyiv,84,confirmed,
+1986,men,2,Gary Lineker,Barcelona,62,confirmed,
+1986,men,3,Emilio Butragueño,Real Madrid,59,confirmed,
+1987,men,1,Ruud Gullit,Milan,106,confirmed,"MISMATCH — 2nd, Futre, club: Atlético Madrid carried; Wikipedia 1987 article lists Porto / Atlético Madrid."
+1987,men,2,Paulo Futre,Atlético Madrid,91,confirmed,"MISMATCH — 2nd, Futre, club: Atlético Madrid carried; Wikipedia 1987 article lists Porto / Atlético Madrid."
+1987,men,3,Emilio Butragueño,Real Madrid,61,confirmed,"MISMATCH — 2nd, Futre, club: Atlético Madrid carried; Wikipedia 1987 article lists Porto / Atlético Madrid."
+1988,men,1,Marco van Basten,Milan,129,confirmed,
+1988,men,2,Ruud Gullit,Milan,88,confirmed,
+1988,men,3,Frank Rijkaard,Milan,45,confirmed,
+1989,men,1,Marco van Basten,Milan,119,contested,"CONTESTED PENDING RULING — 1st, Van Basten, points: 119 carried (RSSSF); variant 129 (Wikipedia main-table lineage)."
+1989,men,2,Franco Baresi,Milan,80,confirmed,"CONTESTED PENDING RULING — 1st, Van Basten, points: 119 carried (RSSSF); variant 129 (Wikipedia main-table lineage)."
+1989,men,3,Frank Rijkaard,Milan,43,confirmed,"CONTESTED PENDING RULING — 1st, Van Basten, points: 119 carried (RSSSF); variant 129 (Wikipedia main-table lineage)."
+1990,men,1,Lothar Matthäus,Inter Milan,137,confirmed,"MISMATCH — 1st, Matthäus, nationality: West Germany carried (podium layer); Wikipedia and RSSSF both print Germany. MISMATCH — 3rd, Brehme, nationality: same."
+1990,men,2,Salvatore Schillaci,Juventus,84,confirmed,"MISMATCH — 1st, Matthäus, nationality: West Germany carried (podium layer); Wikipedia and RSSSF both print Germany. MISMATCH — 3rd, Brehme, nationality: same."
+1990,men,3,Andreas Brehme,Inter Milan,68,confirmed,"MISMATCH — 1st, Matthäus, nationality: West Germany carried (podium layer); Wikipedia and RSSSF both print Germany. MISMATCH — 3rd, Brehme, nationality: same."
+1991,men,1,Jean-Pierre Papin,Marseille,141,confirmed,"Note (packet, not a mismatch): 2nd place is a three-way tie on 42 points as published by both sources; there is no 3rd or 4th place in 1991."
+1991,men,2,Dejan Savićević,Red Star Belgrade,42,confirmed,"Note (packet, not a mismatch): 2nd place is a three-way tie on 42 points as published by both sources; there is no 3rd or 4th place in 1991. Three-way tie for 2nd."
+1991,men,2,Darko Pančev,Red Star Belgrade,42,confirmed,"Note (packet, not a mismatch): 2nd place is a three-way tie on 42 points as published by both sources; there is no 3rd or 4th place in 1991. Three-way tie for 2nd."
+1991,men,2,Lothar Matthäus,Inter Milan,42,confirmed,"Note (packet, not a mismatch): 2nd place is a three-way tie on 42 points as published by both sources; there is no 3rd or 4th place in 1991. Three-way tie for 2nd."
+1992,men,1,Marco van Basten,Milan,98,confirmed,
+1992,men,2,Hristo Stoichkov,Barcelona,80,confirmed,
+1992,men,3,Dennis Bergkamp,Ajax,53,confirmed,
+1993,men,1,Roberto Baggio,Juventus,142,confirmed,
+1993,men,2,Dennis Bergkamp,Inter Milan,83,confirmed,
+1993,men,3,Eric Cantona,Manchester United,34,confirmed,
+1994,men,1,Hristo Stoichkov,Barcelona,210,confirmed,
+1994,men,2,Roberto Baggio,Juventus,136,confirmed,
+1994,men,3,Paolo Maldini,Milan,109,confirmed,
+1995,men,1,George Weah,Milan,144,mismatch,"MISMATCH — 1st, Weah, club: Milan carried; Wikipedia prints Paris Saint-Germain / Milan. MISMATCH — 2nd, Klinsmann, club: Bayern Munich carried; Wikipedia prints Tottenham Hotspur / Bayern Munich."
+1995,men,2,Jürgen Klinsmann,Bayern Munich,108,mismatch,"MISMATCH — 1st, Weah, club: Milan carried; Wikipedia prints Paris Saint-Germain / Milan. MISMATCH — 2nd, Klinsmann, club: Bayern Munich carried; Wikipedia prints Tottenham Hotspur / Bayern Munich."
+1995,men,3,Jari Litmanen,Ajax,67,confirmed,"MISMATCH — 1st, Weah, club: Milan carried; Wikipedia prints Paris Saint-Germain / Milan. MISMATCH — 2nd, Klinsmann, club: Bayern Munich carried; Wikipedia prints Tottenham Hotspur / Bayern Munich."
+1996,men,1,Matthias Sammer,Borussia Dortmund,144,confirmed,"MISMATCH — 2nd, Ronaldo, club: Barcelona carried; Wikipedia prints PSV Eindhoven / Barcelona, RSSSF prints Internazionale. MISMATCH — 2nd, Ronaldo, points: 143 carried (recount); France Football's printed total is 141. MISMATCH — 3rd, Shearer, club: Newcastle United carried; Wikipedia prints Blackburn Rovers / Newcastle United. MISMATCH — 3rd, Shearer, points: 107 carried (recount); France Football's printed total is 109."
+1996,men,2,Ronaldo,Barcelona,143,mismatch,"MISMATCH — 2nd, Ronaldo, club: Barcelona carried; Wikipedia prints PSV Eindhoven / Barcelona, RSSSF prints Internazionale. MISMATCH — 2nd, Ronaldo, points: 143 carried (recount); France Football's printed total is 141. MISMATCH — 3rd, Shearer, club: Newcastle United carried; Wikipedia prints Blackburn Rovers / Newcastle United. MISMATCH — 3rd, Shearer, points: 107 carried (recount); France Football's printed total is 109."
+1996,men,3,Alan Shearer,Newcastle United,107,mismatch,"MISMATCH — 2nd, Ronaldo, club: Barcelona carried; Wikipedia prints PSV Eindhoven / Barcelona, RSSSF prints Internazionale. MISMATCH — 2nd, Ronaldo, points: 143 carried (recount); France Football's printed total is 141. MISMATCH — 3rd, Shearer, club: Newcastle United carried; Wikipedia prints Blackburn Rovers / Newcastle United. MISMATCH — 3rd, Shearer, points: 107 carried (recount); France Football's printed total is 109."
+1997,men,1,Ronaldo,Inter Milan,222,mismatch,"MISMATCH — 1st, Ronaldo, club: Inter Milan carried; Wikipedia prints Barcelona / Internazionale. MISMATCH — 2nd, Mijatović, points: 68 carried (recount); France Football's printed total is 72."
+1997,men,2,Predrag Mijatović,Real Madrid,68,mismatch,"MISMATCH — 1st, Ronaldo, club: Inter Milan carried; Wikipedia prints Barcelona / Internazionale. MISMATCH — 2nd, Mijatović, points: 68 carried (recount); France Football's printed total is 72."
+1997,men,3,Zinedine Zidane,Juventus,63,confirmed,"MISMATCH — 1st, Ronaldo, club: Inter Milan carried; Wikipedia prints Barcelona / Internazionale. MISMATCH — 2nd, Mijatović, points: 68 carried (recount); France Football's printed total is 72."
+1998,men,1,Zinedine Zidane,Juventus,244,confirmed,
+1998,men,2,Davor Šuker,Real Madrid,68,confirmed,
+1998,men,3,Ronaldo,Inter Milan,66,confirmed,
+1999,men,1,Rivaldo,Barcelona,219,confirmed,"MISMATCH — 3rd, Shevchenko, club: Milan carried; Wikipedia prints Dynamo Kyiv / Milan."
+1999,men,2,David Beckham,Manchester United,154,confirmed,"MISMATCH — 3rd, Shevchenko, club: Milan carried; Wikipedia prints Dynamo Kyiv / Milan."
+1999,men,3,Andriy Shevchenko,Milan,64,mismatch,"MISMATCH — 3rd, Shevchenko, club: Milan carried; Wikipedia prints Dynamo Kyiv / Milan."
+2000,men,1,Luís Figo,Real Madrid,197,mismatch,"MISMATCH — 1st, Figo, club: Real Madrid carried; Wikipedia prints Barcelona / Real Madrid."
+2000,men,2,Zinedine Zidane,Juventus,181,confirmed,"MISMATCH — 1st, Figo, club: Real Madrid carried; Wikipedia prints Barcelona / Real Madrid."
+2000,men,3,Andriy Shevchenko,Milan,85,confirmed,"MISMATCH — 1st, Figo, club: Real Madrid carried; Wikipedia prints Barcelona / Real Madrid."
+2001,men,1,Michael Owen,Liverpool,176,confirmed,
+2001,men,2,Raúl,Real Madrid,140,confirmed,
+2001,men,3,Oliver Kahn,Bayern Munich,114,confirmed,
+2002,men,1,Ronaldo,Real Madrid,169,mismatch,"MISMATCH — 1st, Ronaldo, points: 169 carried (recount); France Football's printed total was 171. MISMATCH — 1st, Ronaldo, club: Real Madrid carried; Wikipedia prints Internazionale / Real Madrid. MISMATCH — 3rd, Kahn, points: 110 carried (recount); France Football's printed total was 114."
+2002,men,2,Roberto Carlos,Real Madrid,145,confirmed,"MISMATCH — 1st, Ronaldo, points: 169 carried (recount); France Football's printed total was 171. MISMATCH — 1st, Ronaldo, club: Real Madrid carried; Wikipedia prints Internazionale / Real Madrid. MISMATCH — 3rd, Kahn, points: 110 carried (recount); France Football's printed total was 114."
+2002,men,3,Oliver Kahn,Bayern Munich,110,mismatch,"MISMATCH — 1st, Ronaldo, points: 169 carried (recount); France Football's printed total was 171. MISMATCH — 1st, Ronaldo, club: Real Madrid carried; Wikipedia prints Internazionale / Real Madrid. MISMATCH — 3rd, Kahn, points: 110 carried (recount); France Football's printed total was 114."
+2003,men,1,Pavel Nedvěd,Juventus,190,confirmed,
+2003,men,2,Thierry Henry,Arsenal,128,confirmed,
+2003,men,3,Paolo Maldini,Milan,123,confirmed,
+2004,men,1,Andriy Shevchenko,Milan,175,confirmed,"MISMATCH — 2nd, Deco, club: Barcelona carried; Wikipedia prints Porto / Barcelona."
+2004,men,2,Deco,Barcelona,139,mismatch,"MISMATCH — 2nd, Deco, club: Barcelona carried; Wikipedia prints Porto / Barcelona."
+2004,men,3,Ronaldinho,Barcelona,133,confirmed,"MISMATCH — 2nd, Deco, club: Barcelona carried; Wikipedia prints Porto / Barcelona."
+2005,men,1,Ronaldinho,Barcelona,225,confirmed,
+2005,men,2,Frank Lampard,Chelsea,148,confirmed,
+2005,men,3,Steven Gerrard,Liverpool,142,confirmed,
+2006,men,1,Fabio Cannavaro,Real Madrid,173,mismatch,"MISMATCH — 1st, Cannavaro, club: Real Madrid carried; both full lists print Juventus / Real Madrid."
+2006,men,2,Gianluigi Buffon,Juventus,124,confirmed,"MISMATCH — 1st, Cannavaro, club: Real Madrid carried; both full lists print Juventus / Real Madrid."
+2006,men,3,Thierry Henry,Arsenal,121,confirmed,"MISMATCH — 1st, Cannavaro, club: Real Madrid carried; both full lists print Juventus / Real Madrid."
+2007,men,1,Kaká,Milan,444,confirmed,
+2007,men,2,Cristiano Ronaldo,Manchester United,277,confirmed,
+2007,men,3,Lionel Messi,Barcelona,255,confirmed,
+2008,men,1,Cristiano Ronaldo,Manchester United,446,confirmed,
+2008,men,2,Lionel Messi,Barcelona,281,confirmed,
+2008,men,3,Fernando Torres,Liverpool,179,confirmed,
+2009,men,1,Lionel Messi,Barcelona,473,confirmed,
+2009,men,2,Cristiano Ronaldo,Real Madrid,233,confirmed,
+2009,men,3,Xavi,Barcelona,170,confirmed,
+2010,men,1,Lionel Messi,Barcelona,22.65%,confirmed,
+2010,men,2,Andrés Iniesta,Barcelona,17.36%,confirmed,
+2010,men,3,Xavi,Barcelona,16.48%,confirmed,
+2011,men,1,Lionel Messi,Barcelona,47.88%,confirmed,
+2011,men,2,Cristiano Ronaldo,Real Madrid,21.60%,confirmed,
+2011,men,3,Xavi,Barcelona,9.23%,confirmed,
+2012,men,1,Lionel Messi,Barcelona,41.60%,confirmed,
+2012,men,2,Cristiano Ronaldo,Real Madrid,23.68%,confirmed,
+2012,men,3,Andrés Iniesta,Barcelona,10.91%,confirmed,
+2013,men,1,Cristiano Ronaldo,Real Madrid,27.99%,confirmed,
+2013,men,2,Lionel Messi,Barcelona,24.72%,confirmed,
+2013,men,3,Franck Ribéry,Bayern Munich,23.36%,confirmed,
+2014,men,1,Cristiano Ronaldo,Real Madrid,37.66%,confirmed,
+2014,men,2,Lionel Messi,Barcelona,15.76%,confirmed,
+2014,men,3,Manuel Neuer,Bayern Munich,15.72%,confirmed,
+2015,men,1,Lionel Messi,Barcelona,41.33%,confirmed,
+2015,men,2,Cristiano Ronaldo,Real Madrid,27.76%,confirmed,
+2015,men,3,Neymar,Barcelona,7.86%,confirmed,
+2016,men,1,Cristiano Ronaldo,Real Madrid,745,confirmed,
+2016,men,2,Lionel Messi,Barcelona,316,confirmed,
+2016,men,3,Antoine Griezmann,Atlético Madrid,198,confirmed,
+2017,men,1,Cristiano Ronaldo,Real Madrid,946,confirmed,
+2017,men,2,Lionel Messi,Barcelona,670,confirmed,
+2017,men,3,Neymar,Paris Saint-Germain,361,confirmed,
+2018,men,1,Luka Modrić,Real Madrid,753,confirmed,"CONTESTED PENDING RULING — 2nd, Cristiano Ronaldo, points: 478 carried (RSSSF); variant 476 (Wikipedia)."
+2018,men,2,Cristiano Ronaldo,Juventus,478,contested,"CONTESTED PENDING RULING — 2nd, Cristiano Ronaldo, points: 478 carried (RSSSF); variant 476 (Wikipedia)."
+2018,men,3,Antoine Griezmann,Atlético Madrid,414,confirmed,"CONTESTED PENDING RULING — 2nd, Cristiano Ronaldo, points: 478 carried (RSSSF); variant 476 (Wikipedia)."
+2019,men,1,Lionel Messi,Barcelona,686,confirmed,
+2019,men,2,Virgil van Dijk,Liverpool,679,confirmed,
+2019,men,3,Cristiano Ronaldo,Juventus,476,confirmed,
+2020,men,,NOT AWARDED,,,not_awarded,"The 2020 Ballon d'Or was not awarded (cancelled by France Football due to the COVID-19 pandemic), as both 2020 year packets record."
+2021,men,1,Lionel Messi,Paris Saint-Germain,613,confirmed,
+2021,men,2,Robert Lewandowski,Bayern Munich,580,confirmed,
+2021,men,3,Jorginho,Chelsea,460,confirmed,
+2022,men,1,Karim Benzema,Real Madrid,549,confirmed,"MISMATCH — 2nd, Mané, club: Bayern Munich carried (podium layer); Wikipedia year article and RSSSF Top-5 print Liverpool."
+2022,men,2,Sadio Mané,Bayern Munich,193,confirmed,"MISMATCH — 2nd, Mané, club: Bayern Munich carried (podium layer); Wikipedia year article and RSSSF Top-5 print Liverpool."
+2022,men,3,Kevin De Bruyne,Manchester City,175,confirmed,"MISMATCH — 2nd, Mané, club: Bayern Munich carried (podium layer); Wikipedia year article and RSSSF Top-5 print Liverpool."
+2023,men,1,Lionel Messi,Inter Miami,462,confirmed,
+2023,men,2,Erling Haaland,Manchester City,357,confirmed,
+2023,men,3,Kylian Mbappé,Paris Saint-Germain,270,confirmed,
+2024,men,1,Rodri,Manchester City,1170,confirmed,
+2024,men,2,Vinícius Júnior,Real Madrid,1129,confirmed,
+2024,men,3,Jude Bellingham,Real Madrid,917,confirmed,
+2025,men,1,Ousmane Dembélé,Paris Saint-Germain,1380,confirmed,
+2025,men,2,Lamine Yamal,Barcelona,1059,confirmed,
+2025,men,3,Vitinha,Paris Saint-Germain,703,confirmed,
+2026,men,1,Harry Kane,Bayern Munich,1055,confirmed,
+2026,men,2,Kylian Mbappé,Real Madrid,1027,confirmed,
+2026,men,3,Lamine Yamal,Barcelona,881,confirmed,
+2018,women,1,Ada Hegerberg,Lyon,136,confirmed,
+2018,women,2,Pernille Harder,VfL Wolfsburg,130,confirmed,
+2018,women,3,Dzsenifer Marozsán,Lyon,86,confirmed,
+2019,women,1,Megan Rapinoe,Reign FC,230,confirmed,
+2019,women,2,Lucy Bronze,Lyon,94,confirmed,
+2019,women,3,Alex Morgan,Orlando Pride,68,confirmed,
+2020,women,,NOT AWARDED,,,not_awarded,"The 2020 Ballon d'Or was not awarded (cancelled by France Football due to the COVID-19 pandemic), as both 2020 year packets record."
+2021,women,1,Alexia Putellas,Barcelona,186,confirmed,
+2021,women,2,Jenni Hermoso,Barcelona,84,confirmed,
+2021,women,3,Sam Kerr,Chelsea,46,confirmed,
+2022,women,1,Alexia Putellas,Barcelona,178,confirmed,
+2022,women,2,Beth Mead,Arsenal,152,confirmed,
+2022,women,3,Sam Kerr,Chelsea,74,confirmed,
+2023,women,1,Aitana Bonmatí,Barcelona,266,confirmed,
+2023,women,2,Sam Kerr,Chelsea,87,confirmed,
+2023,women,3,Salma Paralluelo,Barcelona,49,confirmed,
+2024,women,1,Aitana Bonmatí,Barcelona,675,confirmed,"MISMATCH — 2nd, Graham Hansen, nationality: Norway carried (governing figure); variant Denmark printed in Football Women's summary winners table."
+2024,women,2,Caroline Graham Hansen,Barcelona,392,confirmed,"MISMATCH — 2nd, Graham Hansen, nationality: Norway carried (governing figure); variant Denmark printed in Football Women's summary winners table."
+2024,women,3,Salma Paralluelo,Barcelona,246,confirmed,"MISMATCH — 2nd, Graham Hansen, nationality: Norway carried (governing figure); variant Denmark printed in Football Women's summary winners table."
+2025,women,1,Aitana Bonmatí,Barcelona,506,confirmed,
+2025,women,2,Mariona Caldentey,Arsenal,478,confirmed,
+2025,women,3,Alessia Russo,Arsenal,420,confirmed,
+2026,women,1,Alexia Putellas,Barcelona,618,confirmed,
+2026,women,2,Ewa Pajor,Barcelona,532,confirmed,
+2026,women,3,Khadija Shaw,Manchester City,344,confirmed,

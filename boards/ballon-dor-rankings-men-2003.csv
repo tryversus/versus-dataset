@@ -1,0 +1,30 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2003 final standings (men) | As of: 2003 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2003
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2003.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Pavel Nedvěd,Czech Republic,Juventus,190,confirmed,
+2,Thierry Henry,France,Arsenal,128,confirmed,
+3,Paolo Maldini,Italy,Milan,123,confirmed,
+4,Andriy Shevchenko,Ukraine,Milan,67,confirmed,
+5,Zinedine Zidane,France,Real Madrid,64,confirmed,
+6,Ruud van Nistelrooy,Netherlands,Manchester United,61,confirmed,
+7,Raúl,Spain,Real Madrid,32,confirmed,
+8,Roberto Carlos,Brazil,Real Madrid,27,confirmed,
+9,Gianluigi Buffon,Italy,Juventus,19,confirmed,
+10,David Beckham,England,Manchester United / Real Madrid,17,mismatch,"Cell marked [MISMATCH] in the packet. Place 10, David Beckham, Club cell MISMATCH: printed Manchester United / Real Madrid (Wikipedia — 2003 Ballon d'Or); RSSSF europa-poy03 prints Real Madrid only."
+11,Ronaldo,Brazil,Real Madrid,11,confirmed,
+12,Henrik Larsson,Sweden,Celtic,6,confirmed,
+13,Alessandro Del Piero,Italy,Juventus,4,confirmed,
+13,Dida,Brazil,Milan,4,confirmed,
+13,Roy Makaay,Netherlands,Deportivo La Coruña / Bayern Munich,4,mismatch,"Cell marked [MISMATCH] in the packet. Place 13, Roy Makaay, Club cell MISMATCH: printed Deportivo La Coruña / Bayern Munich (Wikipedia — 2003 Ballon d'Or); RSSSF europa-poy03 prints Bayern Munich only."
+13,Alessandro Nesta,Italy,Milan,4,confirmed,
+13,Deco,Portugal,Porto,4,confirmed,
+18,Nihat Kahveci,Turkey,Real Sociedad,3,confirmed,
+18,Francesco Totti,Italy,Roma,3,confirmed,
+20,Michael Ballack,Germany,Bayern Munich,2,confirmed,
+20,Zlatan Ibrahimović,Sweden,Ajax,2,confirmed,
+22,Filippo Inzaghi,Italy,Milan,1,mismatch,"Cell marked [MISMATCH] in the packet. Place 22, Filippo Inzaghi, Club cell MISMATCH: printed Milan (Wikipedia — 2003 Ballon d'Or); RSSSF europa-poy03 prints Juventus."
+22,Jan Koller,Czech Republic,Borussia Dortmund,1,confirmed,
+22,Adrian Mutu,Romania,Parma / Chelsea,1,mismatch,"Cell marked [MISMATCH] in the packet. Place 22, Adrian Mutu, Club cell MISMATCH: printed Parma / Chelsea (Wikipedia — 2003 Ballon d'Or); RSSSF europa-poy03 prints Chelsea only."
+22,Ronaldinho,Brazil,Paris Saint-Germain / Barcelona,1,mismatch,"Cell marked [MISMATCH] in the packet. Place 22, Ronaldinho, Club cell MISMATCH: printed Paris Saint-Germain / Barcelona (Wikipedia — 2003 Ballon d'Or); RSSSF europa-poy03 prints FC Barcelona only."
+22,Francesco Toldo,Italy,Internazionale,1,confirmed,

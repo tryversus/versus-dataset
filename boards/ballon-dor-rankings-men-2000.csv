@@ -1,0 +1,34 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2000 final standings (men) | As of: 2000 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2000
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2000.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Luís Figo,Portugal,Real Madrid,197,mismatch,"Cell marked [MISMATCH] in the packet. Place 1, Luís Figo, Club cell MISMATCH: printed Real Madrid (podium layer JSON; RSSSF europa-poy00 also prints Real Madrid only); Wikipedia — 2000 Ballon d'Or prints Barcelona / Real Madrid. Podium figure carried exactly per the JSON as instructed."
+2,Zinedine Zidane,France,Juventus,181,confirmed,
+3,Andriy Shevchenko,Ukraine,Milan,85,confirmed,
+4,Thierry Henry,France,Arsenal,57,confirmed,
+5,Alessandro Nesta,Italy,Lazio,39,mismatch,"Place 6, Rivaldo, Place/Points cell MISMATCH: printed 6th on 39 points (Wikipedia — 2000 Ballon d'Or, which numbers Nesta 5th and Rivaldo 6th on the same 39 points); RSSSF europa-poy00 lists Rivaldo as tied 5th on 39 points. Points (39) agree in both sources; only the placing of the tied player differs."
+6,Rivaldo,Brazil,Barcelona,39,mismatch,"Cell marked [MISMATCH] in the packet. Place 6, Rivaldo, Place/Points cell MISMATCH: printed 6th on 39 points (Wikipedia — 2000 Ballon d'Or, which numbers Nesta 5th and Rivaldo 6th on the same 39 points); RSSSF europa-poy00 lists Rivaldo as tied 5th on 39 points. Points (39) agree in both sources; only the placing of the tied player differs."
+7,Gabriel Batistuta,Argentina,Roma,26,confirmed,
+8,Gaizka Mendieta,Spain,Valencia,22,confirmed,
+9,Raúl,Spain,Real Madrid,18,confirmed,
+10,Paolo Maldini,Italy,Milan,10,confirmed,
+10,David Beckham,England,Manchester United,10,confirmed,
+12,Zlatko Zahovič,Slovenia,Olympiacos / Valencia,8,mismatch,"Cell marked [MISMATCH] in the packet. Place 12, Zlatko Zahovič, Club cell MISMATCH: printed Olympiacos / Valencia (Wikipedia — 2000 Ballon d'Or); RSSSF europa-poy00 prints Valencia CF only."
+12,Fabien Barthez,France,Manchester United,8,confirmed,
+14,Francesco Toldo,Italy,Fiorentina,7,confirmed,
+14,Francesco Totti,Italy,Roma,7,confirmed,
+14,Roberto Carlos,Brazil,Real Madrid,7,confirmed,
+17,Patrick Kluivert,Netherlands,Barcelona,6,confirmed,
+18,Edgar Davids,Netherlands,Juventus,5,confirmed,
+18,Hakan Şükür,Turkey,Internazionale,5,confirmed,
+18,Mário Jardel,Brazil,Galatasaray,5,confirmed,
+18,Fernando Redondo,Argentina,Real Madrid / Milan,5,mismatch,"Cell marked [MISMATCH] in the packet. Place 18, Fernando Redondo, Club cell MISMATCH: printed Real Madrid / Milan (Wikipedia — 2000 Ballon d'Or); RSSSF europa-poy00 prints Milan AC only."
+22,Pavel Nedvěd,Czech Republic,Lazio,4,confirmed,
+22,David Trezeguet,France,Juventus,4,confirmed,
+24,Marcel Desailly,France,Chelsea,2,confirmed,
+24,Oliver Kahn,Germany,Bayern Munich,2,confirmed,
+24,Rui Costa,Portugal,Fiorentina,2,confirmed,
+27,Laurent Blanc,France,Internazionale,1,confirmed,
+27,Claudio López,Argentina,Valencia / Lazio,1,mismatch,"Cell marked [MISMATCH] in the packet. Place 27, Claudio López, Club cell MISMATCH: printed Valencia / Lazio (Wikipedia — 2000 Ballon d'Or); RSSSF europa-poy00 prints Lazio Roma only."
+27,Roy Keane,Republic of Ireland,Manchester United,1,confirmed,
+27,Juan Sebastián Verón,Argentina,Lazio,1,confirmed,

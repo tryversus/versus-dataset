@@ -1,0 +1,19 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Fantasy points — quarterbacks (all-time) | As of: 2026-10-27 | Board page: https://tryversus.io/most-fantasy-points-quarterbacks-all-time/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,fantasy_points,points_per_game,best_season,detail,sourcing_state,note
+1,Tom Brady,"5,947.4",17.8,2007 · 390.0,335 games · 23 seasons,confirmed,
+2,Drew Brees,"5,185.9",18.1,2011 · 391.6,287 games · 20 seasons,confirmed,
+3,Aaron Rodgers,"5,154.6",19.1,2011 · 397.4,270 games · 22 seasons,confirmed,
+4,Peyton Manning,"4,683.1",17.6,2013 · 410.0,266 games · 18 seasons,confirmed,
+5,Brett Favre,"4,410.2",14.6,1995 · 330.6,302 games · 20 seasons,confirmed,
+6,Matthew Stafford,"4,159.9",17.0,2025 · 350.4,245 games · 18 seasons,confirmed,
+7,Ben Roethlisberger,"4,020.6",16.1,2018 · 340.9,249 games · 18 seasons,confirmed,
+8,Philip Rivers,"3,845.0",15.6,2013 · 287.4,247 games · 18 seasons,confirmed,
+9,Matt Ryan,"3,835.1",16.4,2018 · 355.0,234 games · 15 seasons,confirmed,
+10,Russell Wilson,"3,760.5",18.3,2020 · 359.8,205 games · 14 seasons,confirmed,
+11,Dan Marino,"3,667.5",15.2,1984 · 360.7,242 games · 17 seasons,confirmed,
+12,John Elway,"3,316.8",14.2,1993 · 256.5,234 games · 16 seasons,confirmed,
+13,Fran Tarkenton,"3,275.5",13.3,1967 · 244.1,246 games · 18 seasons,confirmed,
+14,Eli Manning,"3,259.6",13.8,2015 · 287.4,236 games · 16 seasons,confirmed,
+15,Kirk Cousins,"2,992.5",16.6,2020 · 306.2,180 games · 15 seasons,confirmed,

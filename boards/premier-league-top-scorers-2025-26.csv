@@ -1,0 +1,23 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Premier League top scorers 2025/26 (closed season) | As of: 2026-12-03 | Board page: https://tryversus.io/premier-league-top-scorers-2025-26
+# Source: files/board-premier-league-top-scorers-2025-26.md | Data by Versus (tryversus.io), verified against two sources.
+section,section_rank,name,club,games,goals,sourcing_state,note
+confirmed,1,Erling Haaland,,35,27,confirmed,club: Manchester City
+confirmed,2,Igor Thiago,,38,22,confirmed,club: Brentford FC
+confirmed,3,Antoine Semenyo,,37,17,confirmed,club: Bournemouth and Manchester City (two clubs)
+confirmed,4,Ollie Watkins,,37,16,confirmed,club: Aston Villa
+confirmed,5,João Pedro,,35,15,confirmed,club: Chelsea FC
+confirmed,6,Morgan Gibbs-White,,37,15,confirmed,club: Nottingham Forest
+confirmed,7,Viktor Gyökeres,,36,14,confirmed,club: Arsenal FC
+confirmed,8,Dominic Calvert-Lewin,,35,14,confirmed,club: Leeds United
+confirmed,9,Danny Welbeck,,37,13,confirmed,club: Brighton & Hove Albion
+confirmed,10,Junior Kroupi,,33,13,confirmed,club: AFC Bournemouth
+confirmed,11,Jean-Philippe Mateta,,32,12,confirmed,club: Crystal Palace
+confirmed,12,Richarlison,,32,11,confirmed,club: Tottenham Hotspur
+confirmed,13,Hugo Ekitiké,,28,11,confirmed,club: Liverpool FC
+confirmed,14,Bryan Mbeumo,,33,11,confirmed,club: Manchester United
+confirmed,15,Benjamin Šeško,,30,11,confirmed,club: Manchester United
+confirmed,16,Zian Flemming,,29,11,confirmed,club: Burnley FC
+confirmed,17,Morgan Rogers,,37,10,confirmed,club: Aston Villa
+confirmed,18,Harry Wilson,,36,10,confirmed,club: Fulham FC
+confirmed,19,Enzo Fernández,,36,10,confirmed,club: Chelsea FC

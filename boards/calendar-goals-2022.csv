@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most goals in calendar year 2022 (men) | As of: 2022-12-31 | Board page: https://tryversus.io/leaderboards/calendar-year/goals/2022
+# Source: files/board-calendar-goals-2022.md | Data by Versus (tryversus.io), verified against two sources.
+rank,player,nation_club,goals,games,sourcing_state,variant_note
+1,Kylian Mbappé,France / Paris Saint-Germain,56,56,confirmed,
+=2,Erling Haaland,"Norway / Borussia Dortmund, Manchester City",46,43,confirmed,
+=2,Bergson,Brazil / Johor Darul Ta'zim,46,36,confirmed,
+4,Germán Cano,Argentina / Fluminense,44,70,confirmed,
+5,Robert Lewandowski,"Poland / Bayern Munich, Barcelona",42,51,confirmed,
+6,Boris Kopitović,Montenegro / Tampines Rovers,41,35,confirmed,
+7,Kodai Tanaka,Japan / Albirex Niigata (S),39,32,confirmed,
+=8,Mehdi Taremi,Iran / Porto,37,51,mismatch,"Taremi 37 in 51 — MISMATCH (games only). Goals: UEFA 37 + Transfermarkt 37 agree — the goals figure is confirmed on two lineages. Games: UEFA publishes 51 (adopted, as the official federation record); Transfermarkt's split (Porto 34 in 46 + Iran 3 in 7) sums to 53. Both games figures are carried here; the board prints 51. World Cup component: 2 (v Wales), inside the Iran component on both chains."
+=8,Christopher Nkunku,France / RB Leipzig,37,58,confirmed,
+=10,Lionel Messi,Argentina / Paris Saint-Germain,35,51,confirmed,
+=10,Ricardo Gomes,Cape Verde / Partizan Belgrade,35,51,cannot_verify,
+=10,Harry Kane,England / Tottenham Hotspur,35,62,confirmed,

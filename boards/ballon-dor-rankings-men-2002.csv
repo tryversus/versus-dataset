@@ -1,0 +1,30 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 2002 final standings (men) | As of: 2002 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/2002
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-2002.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Ronaldo,Brazil,Real Madrid,169,mismatch,"Cell marked [MISMATCH] in the packet. Place 1, Ronaldo, Points cell MISMATCH: printed 169 (recount figure used by Wikipedia — 2002 Ballon d'Or, the RSSSF europa-poy02 table and the podium layer JSON); France Football's own printed total was 171 — both Wikipedia's notes and the RSSSF europa-poy02 note record that France Football reported 171 and that a recount of the individual votes (the Scottish vote appears to have been counted backwards) gives 169. Place 1, Ronaldo, Club cell MISMATCH: printed Real Madrid (podium layer JSON; RSSSF europa-poy02 also prints Real Madrid only); Wikipedia — 2002 Ballon d'Or prints Internazionale / Real Madrid. Podium figure carried exactly per the JSON as instructed. Place 3, Oliver Kahn, Points cell MISMATCH: printed 110 (recount figure used by Wikipedia — 2002 Ballon d'Or, the RSSSF europa-poy02 table and the podium layer JSON); France Football's own printed total was 114, per the notes in both sources (same reversed-Scottish-vote recount as Ronaldo above)."
+2,Roberto Carlos,Brazil,Real Madrid,145,confirmed,
+3,Oliver Kahn,Germany,Bayern Munich,110,mismatch,"Cell marked [MISMATCH] in the packet. Place 3, Oliver Kahn, Points cell MISMATCH: printed 110 (recount figure used by Wikipedia — 2002 Ballon d'Or, the RSSSF europa-poy02 table and the podium layer JSON); France Football's own printed total was 114, per the notes in both sources (same reversed-Scottish-vote recount as Ronaldo above)."
+4,Zinedine Zidane,France,Real Madrid,78,confirmed,
+5,Michael Ballack,Germany,Bayern Munich,71,mismatch,"Cell marked [MISMATCH] in the packet. Place 5, Michael Ballack, Points cell MISMATCH: printed 71 (recount figure used by Wikipedia — 2002 Ballon d'Or, the RSSSF europa-poy02 table and the podium layer JSON); France Football's own printed total was 67, per the notes in both sources (same recount as above). Place 5, Michael Ballack, Club cell MISMATCH: printed Bayern Munich (podium layer JSON; RSSSF europa-poy02 also prints Bayern Munich only); Wikipedia — 2002 Ballon d'Or prints Bayer Leverkusen / Bayern Munich. Podium figure carried exactly per the JSON as instructed."
+6,Thierry Henry,France,Arsenal,54,confirmed,
+7,Raúl,Spain,Real Madrid,38,confirmed,
+8,Rivaldo,Brazil,Barcelona / Milan,31,mismatch,"Cell marked [MISMATCH] in the packet. Place 8, Rivaldo, Points cell MISMATCH: printed 31 (recount figure used by Wikipedia — 2002 Ballon d'Or and the RSSSF europa-poy02 table); France Football's own printed total was 29, per the notes in both sources (same recount as above). Place 8, Rivaldo, Club cell MISMATCH: printed Barcelona / Milan (Wikipedia — 2002 Ballon d'Or); RSSSF europa-poy02 prints Milan AC only."
+9,Yıldıray Baştürk,Turkey,Bayer Leverkusen,13,confirmed,
+10,Alessandro Del Piero,Italy,Juventus,12,confirmed,
+11,Hasan Şaş,Turkey,Galatasaray,10,confirmed,
+12,Ronaldinho,Brazil,Paris Saint-Germain,8,confirmed,
+13,Michael Owen,England,Liverpool,5,confirmed,
+13,Ruud van Nistelrooy,Netherlands,Manchester United,5,confirmed,
+15,Bernd Schneider,Germany,Bayer Leverkusen,4,confirmed,
+15,Juan Carlos Valerón,Spain,Deportivo La Coruña,4,confirmed,
+15,Cafu,Brazil,Roma,4,confirmed,
+15,Patrick Vieira,France,Arsenal,4,confirmed,
+19,Lúcio,Brazil,Bayer Leverkusen,3,confirmed,
+19,Luís Figo,Portugal,Real Madrid,3,confirmed,
+21,Papa Bouba Diop,Senegal,Lens,2,confirmed,
+21,El Hadji Diouf,Senegal,Lens / Liverpool,2,mismatch,"Cell marked [MISMATCH] in the packet. Place 21, El Hadji Diouf, Club cell MISMATCH: printed Lens / Liverpool (Wikipedia — 2002 Ballon d'Or); RSSSF europa-poy02 prints Liverpool only."
+21,Rio Ferdinand,England,Leeds United / Manchester United,2,mismatch,"Cell marked [MISMATCH] in the packet. Place 21, Rio Ferdinand, Club cell MISMATCH: printed Leeds United / Manchester United (Wikipedia — 2002 Ballon d'Or); RSSSF europa-poy02 prints Manchester United only."
+24,Rubén Baraja,Spain,Valencia,1,confirmed,
+24,Filippo Inzaghi,Italy,Milan,1,confirmed,
+24,Roy Makaay,Netherlands,Deportivo La Coruña,1,confirmed,

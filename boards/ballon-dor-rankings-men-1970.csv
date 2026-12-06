@@ -1,0 +1,33 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1970 final standings (men) | As of: 1970 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1970
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1970.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Gerd Müller,West Germany,Bayern Munich,77,confirmed,
+2,Bobby Moore,England,West Ham United,70,contested,"MISMATCH / CONTESTED — Place 2, Bobby Moore, Points (PODIUM): podium layer (governing, carried from the verified JSON) prints 70 points, agreeing with the Wikipedia table and the RSSSF table; RSSSF notes France Football itself reports Moore with 69 points."
+3,Luigi Riva,Italy,Cagliari,65,confirmed,
+4,Franz Beckenbauer,West Germany,Bayern Munich,32,confirmed,
+5,Wolfgang Overath,West Germany,1. FC Köln,29,confirmed,
+6,Dragan Džajić,Yugoslavia,Red Star Belgrade,24,confirmed,
+7,Johan Cruyff,Netherlands,Ajax,13,confirmed,
+8,Gordon Banks,England,Stoke City,8,confirmed,
+8,Sandro Mazzola,Italy,Internazionale,8,confirmed,
+10,Rinus Israël,Netherlands,Feyenoord,7,mismatch,"MISMATCH — Place 10, Albert Shesternyov, Club: Wikipedia (governing) prints ""CSKA Moscow""; RSSSF prints ""Torpedo Moskva"". Nationality (Soviet Union), place (tied 10th) and points (7) agree."
+10,Gianni Rivera,Italy,Milan,7,mismatch,"MISMATCH — Place 10, Albert Shesternyov, Club: Wikipedia (governing) prints ""CSKA Moscow""; RSSSF prints ""Torpedo Moskva"". Nationality (Soviet Union), place (tied 10th) and points (7) agree."
+10,Uwe Seeler,West Germany,Hamburger SV,7,mismatch,"MISMATCH — Place 10, Albert Shesternyov, Club: Wikipedia (governing) prints ""CSKA Moscow""; RSSSF prints ""Torpedo Moskva"". Nationality (Soviet Union), place (tied 10th) and points (7) agree."
+10,Albert Shesternyov,Soviet Union,CSKA Moscow,7,mismatch,"MISMATCH — Place 10, Albert Shesternyov, Club: Wikipedia (governing) prints ""CSKA Moscow""; RSSSF prints ""Torpedo Moskva"". Nationality (Soviet Union), place (tied 10th) and points (7) agree."
+14,Angelo Domenghini,Italy,Cagliari,4,confirmed,
+14,Ove Kindvall,Sweden,Feyenoord,4,confirmed,
+14,Francis Lee,England,Manchester City,4,confirmed,
+14,Willem van Hanegem,Netherlands,Feyenoord,4,confirmed,
+18,Alan Ball,England,Everton,3,confirmed,
+18,Terry Cooper,England,Leeds United,3,confirmed,
+18,Giacinto Facchetti,Italy,Internazionale,3,confirmed,
+18,Geoff Hurst,England,West Ham United,3,confirmed,
+22,Eusébio,Portugal,Benfica,2,confirmed,
+22,Josip Skoblar,Yugoslavia,Marseille,2,confirmed,
+24,Cornel Dinu,Romania,Dinamo București,1,mismatch,"MISMATCH — Place 24, Jean Djorkaeff, Club: Wikipedia (governing) prints ""Paris Saint-Germain""; RSSSF prints ""Paris FC"". Nationality (France), place (tied 24th) and points (1) agree. MISMATCH — Place 24, Hans-Jürgen Kreische, Player name: Wikipedia (governing) prints ""Hans-Jürgen Kreische""; RSSSF prints ""Johan Kreische"". Club (Dynamo Dresden), nationality (East Germany), place (tied 24th) and points (1) agree."
+24,Jean Djorkaeff,France,Paris Saint-Germain,1,mismatch,"MISMATCH — Place 24, Jean Djorkaeff, Club: Wikipedia (governing) prints ""Paris Saint-Germain""; RSSSF prints ""Paris FC"". Nationality (France), place (tied 24th) and points (1) agree. MISMATCH — Place 24, Hans-Jürgen Kreische, Player name: Wikipedia (governing) prints ""Hans-Jürgen Kreische""; RSSSF prints ""Johan Kreische"". Club (Dynamo Dresden), nationality (East Germany), place (tied 24th) and points (1) agree."
+24,Florea Dumitrache,Romania,Dinamo București,1,mismatch,"MISMATCH — Place 24, Jean Djorkaeff, Club: Wikipedia (governing) prints ""Paris Saint-Germain""; RSSSF prints ""Paris FC"". Nationality (France), place (tied 24th) and points (1) agree. MISMATCH — Place 24, Hans-Jürgen Kreische, Player name: Wikipedia (governing) prints ""Hans-Jürgen Kreische""; RSSSF prints ""Johan Kreische"". Club (Dynamo Dresden), nationality (East Germany), place (tied 24th) and points (1) agree."
+24,Franz Hasil,Austria,Feyenoord,1,mismatch,"MISMATCH — Place 24, Jean Djorkaeff, Club: Wikipedia (governing) prints ""Paris Saint-Germain""; RSSSF prints ""Paris FC"". Nationality (France), place (tied 24th) and points (1) agree. MISMATCH — Place 24, Hans-Jürgen Kreische, Player name: Wikipedia (governing) prints ""Hans-Jürgen Kreische""; RSSSF prints ""Johan Kreische"". Club (Dynamo Dresden), nationality (East Germany), place (tied 24th) and points (1) agree."
+24,Hans-Jürgen Kreische,East Germany,Dynamo Dresden,1,mismatch,"MISMATCH — Place 24, Jean Djorkaeff, Club: Wikipedia (governing) prints ""Paris Saint-Germain""; RSSSF prints ""Paris FC"". Nationality (France), place (tied 24th) and points (1) agree. MISMATCH — Place 24, Hans-Jürgen Kreische, Player name: Wikipedia (governing) prints ""Hans-Jürgen Kreische""; RSSSF prints ""Johan Kreische"". Club (Dynamo Dresden), nationality (East Germany), place (tied 24th) and points (1) agree."
+24,Carles Rexach,Spain,Barcelona,1,mismatch,"MISMATCH — Place 24, Jean Djorkaeff, Club: Wikipedia (governing) prints ""Paris Saint-Germain""; RSSSF prints ""Paris FC"". Nationality (France), place (tied 24th) and points (1) agree. MISMATCH — Place 24, Hans-Jürgen Kreische, Player name: Wikipedia (governing) prints ""Hans-Jürgen Kreische""; RSSSF prints ""Johan Kreische"". Club (Dynamo Dresden), nationality (East Germany), place (tied 24th) and points (1) agree."

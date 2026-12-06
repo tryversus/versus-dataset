@@ -1,0 +1,31 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1972 final standings (men) | As of: 1972 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1972
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1972.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Franz Beckenbauer,West Germany,Bayern Munich,81,confirmed,
+2,Gerd Müller,West Germany,Bayern Munich,79,contested,"PRESENTATION VARIANT (not a mismatch, not contested) — Places 2–3, Gerd Müller and Günter Netzer, both 79 points: podium layer (governing, carried from the verified JSON) prints Müller 2nd and Netzer 3rd; Wikipedia shows Netzer as joint 2nd; RSSSF lists Netzer under 2nd place on the same 79 points. Points, players, clubs and nationalities agree; only the presentation of the tie differs."
+3,Günter Netzer,West Germany,Borussia Mönchengladbach,79,contested,"PRESENTATION VARIANT (not a mismatch, not contested) — Places 2–3, Gerd Müller and Günter Netzer, both 79 points: podium layer (governing, carried from the verified JSON) prints Müller 2nd and Netzer 3rd; Wikipedia shows Netzer as joint 2nd; RSSSF lists Netzer under 2nd place on the same 79 points. Points, players, clubs and nationalities agree; only the presentation of the tie differs."
+4,Johan Cruyff,Netherlands,Ajax,73,confirmed,
+5,Piet Keizer,Netherlands,Ajax,13,confirmed,
+6,Kazimierz Deyna,Poland,Legia Warsaw,6,confirmed,
+7,Gordon Banks,England,Stoke City,4,confirmed,
+7,Barry Hulshoff,Netherlands,Ajax,4,confirmed,
+7,Włodzimierz Lubański,Poland,Górnik Zabrze,4,confirmed,
+7,Bobby Moore,England,West Ham United,4,confirmed,
+11,Hristo Bonev,Bulgaria,Lokomotiv Plovdiv,3,mismatch,"MISMATCH — Place 11, Hristo Bonev, Club: Wikipedia (governing) prints ""Lokomotiv Plovdiv""; RSSSF prints ""CSKA Sofia"". Nationality (Bulgaria), place (tied 11th) and points (3) agree."
+11,Murtaz Khurtsilava,Soviet Union,Dinamo Tbilisi,3,mismatch,"MISMATCH — Place 11, Hristo Bonev, Club: Wikipedia (governing) prints ""Lokomotiv Plovdiv""; RSSSF prints ""CSKA Sofia"". Nationality (Bulgaria), place (tied 11th) and points (3) agree."
+11,Gerrie Mühren,Netherlands,Ajax,3,mismatch,"MISMATCH — Place 11, Hristo Bonev, Club: Wikipedia (governing) prints ""Lokomotiv Plovdiv""; RSSSF prints ""CSKA Sofia"". Nationality (Bulgaria), place (tied 11th) and points (3) agree."
+11,Paul Van Himst,Belgium,Anderlecht,3,mismatch,"MISMATCH — Place 11, Hristo Bonev, Club: Wikipedia (governing) prints ""Lokomotiv Plovdiv""; RSSSF prints ""CSKA Sofia"". Nationality (Bulgaria), place (tied 11th) and points (3) agree."
+15,Antal Dunai,Hungary,Újpest,2,confirmed,
+15,Eusébio,Portugal,Benfica,2,confirmed,
+15,Sandro Mazzola,Italy,Internazionale,2,confirmed,
+18,Amancio,Spain,Real Madrid,1,confirmed,
+18,Paul Breitner,West Germany,Bayern Munich,1,confirmed,
+18,Giorgio Chinaglia,Italy,Lazio,1,confirmed,
+18,Dragan Džajić,Yugoslavia,Red Star Belgrade,1,confirmed,
+18,Johnny Giles,Republic of Ireland,Leeds United,1,confirmed,
+18,John Greig,Scotland,Rangers,1,confirmed,
+18,Johan Neeskens,Netherlands,Ajax,1,confirmed,
+18,Gianni Rivera,Italy,Milan,1,confirmed,
+18,Yevhen Rudakov,Soviet Union,Dynamo Kyiv,1,confirmed,
+18,Marius Trésor,France,Marseille,1,confirmed,

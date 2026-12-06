@@ -1,0 +1,11 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most Gold Cup Titles by Nation | As of: 2026-11-28 | Board page: https://tryversus.io/most-gold-cup-titles/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,titles,detail,sourcing_state,note
+1,Mexico,13,1965 · 1971 · 1977 · 1993 · 1996 · 1998 · 2003 · 2009 · 2011 · 2015 · 2019 · 2023 · 2025,confirmed,
+2,USA,7,1991 · 2002 · 2005 · 2007 · 2013 · 2017 · 2021,confirmed,
+3,Costa Rica,3,1963 · 1969 · 1989,confirmed,
+4,Canada,2,1985 · 2000,confirmed,
+=5,Guatemala,1,1967,confirmed,
+=5,Haiti,1,1973,confirmed,
+=5,Honduras,1,1981,confirmed,

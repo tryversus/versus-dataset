@@ -1,0 +1,14 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most European Championship Titles by Nation | As of: 2026-11-28 | Board page: https://tryversus.io/most-european-championship-titles/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,titles,detail,sourcing_state,note
+1,Spain,4,1964 · 2008 · 2012 · 2024,confirmed,
+2,Germany,3,1972 · 1980 · 1996,confirmed,
+=3,France,2,1984 · 2000,confirmed,
+=3,Italy,2,1968 · 2020,confirmed,
+=5,Czechia,1,1976,confirmed,
+=5,Denmark,1,1992,confirmed,
+=5,Greece,1,2004,confirmed,
+=5,Netherlands,1,1988,confirmed,
+=5,Portugal,1,2016,confirmed,
+=5,Russia,1,1960,confirmed,

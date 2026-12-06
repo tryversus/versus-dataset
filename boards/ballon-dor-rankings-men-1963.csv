@@ -1,0 +1,29 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1963 final standings (men) | As of: 1963 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1963
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1963.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Lev Yashin,Soviet Union,Dynamo Moscow,73,confirmed,
+2,Gianni Rivera,Italy,Milan,55,mismatch,"MISMATCH — Place 2, Gianni Rivera, Points: governing figure 55, printed in both the Wikipedia table and the RSSSF main table; the RSSSF 1963 page notes the printed edition of France Football reports Rivera with 56 points."
+3,Jimmy Greaves,England,Tottenham Hotspur,50,mismatch,"MISMATCH — Place 3, Jimmy Greaves, Points: governing figure 50, printed in both the Wikipedia table and the RSSSF main table; the RSSSF 1963 page notes the printed edition of France Football reports Greaves with 51 points."
+4,Denis Law,Scotland,Manchester United,45,confirmed,
+5,Eusébio,Portugal,Benfica,19,confirmed,
+6,Karl-Heinz Schnellinger,West Germany,1. FC Köln / Mantova,16,mismatch,"MISMATCH — Place 6, Karl-Heinz Schnellinger, Club: Wikipedia (governing) prints ""1. FC Köln / Mantova""; RSSSF prints ""Mantova"" only."
+7,Uwe Seeler,West Germany,Hamburger SV,9,confirmed,
+8,Bobby Charlton,England,Manchester United,5,confirmed,
+8,Luis Suárez,Spain,Inter Milan,5,confirmed,
+8,Giovanni Trapattoni,Italy,Milan,5,confirmed,
+11,José Altafini,Brazil,Milan,4,mismatch,"MISMATCH — Place 11, José Altafini, Nationality: Wikipedia (governing) prints ""Brazil""; RSSSF prints ""Italy"". Club (Milan) and points (4) agree. Note: this cell is below the podium; the JSON podium layer is unaffected."
+11,Paul Van Himst,Belgium,Anderlecht,4,mismatch,"MISMATCH — Place 11, Paul Van Himst, Points: governing figure 4, printed in both the Wikipedia table and the RSSSF main table; the RSSSF 1963 page notes the printed edition of France Football reports Van Himst with 3 points."
+13,Flórián Albert,Hungary,Ferencváros,3,confirmed,
+13,Harry Bild,Sweden,IFK Norrköping,3,confirmed,
+13,Josef Masopust,Czechoslovakia,Dukla Prague,3,confirmed,
+13,Omar Sívori,Argentina,Juventus,3,mismatch,"MISMATCH — Place 13, Omar Sívori, Nationality: Wikipedia (governing) prints ""Argentina""; RSSSF prints ""Italy"". Club (Juventus) and points (3) agree. Note: this cell is below the podium; the JSON podium layer is unaffected."
+17,Robert Herbin,France,Saint-Étienne,2,confirmed,
+17,Jef Jurion,Belgium,Anderlecht,2,confirmed,
+17,Cesare Maldini,Italy,Milan,2,confirmed,
+17,Károly Sándor,Hungary,MTK Budapest,2,confirmed,
+21,Mário Coluna,Portugal,Benfica,1,confirmed,
+21,Åke Johansson,Sweden,IFK Norrköping,1,confirmed,
+21,Manfred Kaiser,East Germany,Wismut Aue,1,confirmed,
+21,Metin Oktay,Turkey,Galatasaray,1,confirmed,
+21,Svatopluk Pluskal,Czechoslovakia,Dukla Prague,1,confirmed,

@@ -1,0 +1,13 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most AFC Asian Cup Titles by Nation | As of: 2026-11-28 | Board page: https://tryversus.io/most-afc-asian-cup-titles/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,titles,detail,sourcing_state,note
+1,Japan,4,1992 · 2000 · 2004 · 2011,confirmed,
+=2,Iran,3,1968 · 1972 · 1976,confirmed,
+=2,Saudi Arabia,3,1984 · 1988 · 1996,confirmed,
+=4,Qatar,2,2019 · 2023,confirmed,
+=4,South Korea,2,1956 · 1960,confirmed,
+=6,Australia,1,2015,confirmed,
+=6,Iraq,1,2007,confirmed,
+=6,Israel,1,1964,confirmed,
+=6,Kuwait,1,1980,confirmed,

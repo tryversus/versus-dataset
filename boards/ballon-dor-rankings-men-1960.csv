@@ -1,0 +1,30 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Ballon d'Or 1960 final standings (men) | As of: 1960 | Board page: https://tryversus.io/leaderboards/ballon-dor/men/1960
+# Source: files/ballon-dor-rankings/ballon-dor-rankings-men-1960.md | Data by Versus (tryversus.io), verified against two sources.
+place,player,nationality,club,points,sourcing_state,note
+1,Luis Suárez,Spain,Barcelona,54,confirmed,
+2,Ferenc Puskás,Hungary,Real Madrid,37,confirmed,
+3,Uwe Seeler,West Germany,Hamburger SV,33,confirmed,
+4,Alfredo Di Stéfano,Spain,Real Madrid,32,confirmed,
+5,Lev Yashin,Soviet Union,Dynamo Moscow,28,confirmed,
+6,Raymond Kopa,France,Stade Reims,14,confirmed,
+7,John Charles,Wales,Juventus,11,confirmed,
+7,Bobby Charlton,England,Manchester United,11,confirmed,
+9,Omar Sívori,Italy,Juventus,9,confirmed,
+9,Horst Szymaniak,West Germany,Karlsruher SC,9,confirmed,
+11,Paco Gento,Spain,Real Madrid,8,confirmed,
+12,Bora Kostić,Yugoslavia,Red Star Belgrade,7,confirmed,
+13,Joseph Ujlaki,France,RC Paris,5,confirmed,
+14,Kurt Hamrin,Sweden,Fiorentina,4,confirmed,
+14,Bobby Smith,England,Tottenham Hotspur,4,confirmed,
+16,Luis del Sol,Spain,Real Madrid,3,confirmed,"Club-form variants (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): Luis del Sol (Real Madrid vs Real Betis / Real Madrid), Agne Simonsson (Real Madrid vs Örgryte IS / Real Madrid)."
+16,Jimmy Greaves,England,Chelsea,3,confirmed,
+16,Ivan Kolev,Bulgaria,CDNA Sofia,3,confirmed,
+19,János Göröcs,Hungary,Újpest,2,confirmed,
+19,Károly Sándor,Hungary,MTK Budapest,2,confirmed,
+19,Dragoslav Šekularac,Yugoslavia,Red Star Belgrade,2,confirmed,
+19,Agne Simonsson,Sweden,Real Madrid,2,confirmed,"Club-form variants (single club at vote in RSSSF governing list vs all calendar-year clubs in Wikipedia; no points/place difference): Luis del Sol (Real Madrid vs Real Betis / Real Madrid), Agne Simonsson (Real Madrid vs Örgryte IS / Real Madrid)."
+23,Antonio Angelillo,Italy,Inter Milan,1,confirmed,
+23,Gerhard Hanappi,Austria,Rapid Wien,1,confirmed,
+23,Erich Hof,Austria,Wiener SC,1,confirmed,
+23,Blagoje Vidinić,Yugoslavia,Red Star Belgrade,1,mismatch,"MISMATCH — Place 23, Blagoje Vidinić, Club: governing (RSSSF) Red Star Belgrade (Crvena Zvezda); Wikipedia prints Radnički Belgrade. Player, nationality (Yugoslavia) and points (1) agree."

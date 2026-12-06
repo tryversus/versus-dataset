@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most points in an MLS season | As of: 2026-11-08 | Board page: https://tryversus.io/most-points-in-an-mls-season/
+# Source: files/api-v0/data/store.json | Data by Versus (tryversus.io), verified against two sources.
+rank,name,season,points,games,sourcing_state,note
+1,Nashville SC,2026,77,34,confirmed,VERIFIED
+2,Inter Miami CF,2024,74,34,confirmed,VERIFIED
+3,New England Revolution,2021,73,34,confirmed,VERIFIED
+4,LAFC,2019,72,34,confirmed,VERIFIED
+5,New York Red Bulls,2018,71,34,confirmed,VERIFIED
+=6,Atlanta United,2018,69,34,confirmed,VERIFIED
+=6,FC Cincinnati,2023,69,34,confirmed,VERIFIED
+=6,Toronto FC,2017,69,34,confirmed,VERIFIED
+9,LA Galaxy,1998,68,32,confirmed,VERIFIED
+=10,LA Galaxy,2011,67,34,confirmed,VERIFIED
+=10,LAFC,2022,67,34,confirmed,VERIFIED
+=10,Philadelphia Union,2022,67,34,confirmed,VERIFIED

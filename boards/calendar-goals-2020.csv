@@ -1,0 +1,16 @@
+# Versus dataset, release 2026.12.03 (v1). Free to use with attribution under the Versus dataset licence (see LICENSE). Data by Versus (tryversus.io), verified against two sources.
+# Board: Most goals in calendar year 2020 (men) | As of: 2020-12-31 | Board page: https://tryversus.io/leaderboards/calendar-year/goals/2020
+# Source: files/board-calendar-goals-2020.md | Data by Versus (tryversus.io), verified against two sources.
+rank,player,nation_club,goals,games,sourcing_state,variant_note
+1,Robert Lewandowski,Poland / Bayern Munich,47,44,confirmed,
+2,Cristiano Ronaldo,Portugal / Juventus,44,45,confirmed,
+3,Romelu Lukaku,Belgium / Inter Milan,40,52,confirmed,
+4,Erling Haaland,Norway / Borussia Dortmund,39,37,confirmed,
+5,Júnior Negrão,Brazil / Ulsan Hyundai,35,41,confirmed,
+6,Ciro Immobile,Italy / Lazio,34,42,confirmed,
+=7,Jean-Pierre Nsamé,Cameroon / Young Boys,33,38,confirmed,
+=7,Rauno Sappinen,Estonia / Flora Tallinn,33,42,confirmed,
+9,Elías Már Ómarsson,Iceland / Excelsior Rotterdam,31,29,cannot_verify,
+=10,Marcel Hernández,Cuba / Cartaginés,30,37,mismatch,"Marcel Hernández 30 — MISMATCH. Two lineages disagree on goals: Soccer365 prints 30 in 37 games (all club), and IFFHS's national top-division ranking for 2020 independently prints 30 league goals for him — the adopted figure is 30. FIFA.com's year-end hotshots feature prints 31 in 40 matches — carried here in full; the board does not harmonise it away. On either figure he sits inside the =10 tie group, so the mismatch does not move his rank band, only his printed total."
+=10,André-Pierre Gignac,France / Tigres UANL,30,38,cannot_verify,
+=10,Nikita Rukavytsya,Australia / Maccabi Haifa,30,41,confirmed,
